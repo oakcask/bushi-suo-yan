@@ -1,0 +1,44 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志 望蜀の巻",
+  "authors": [
+    "吉川英治"
+  ],
+  "year": 2013,
+  "venue": "青空文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.aozora.gr.jp/cards/001562/card52416.html",
+  "publisher": "青空文庫",
+  "source_published_at": "2013-07-11",
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T08:57:55Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "吉川英治「三国志 望蜀の巻」青空文庫。https://www.aozora.gr.jp/cards/001562/card52416.html（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式掲載ページと本文の書誌・該当箇所を確認",
+    "sources_checked": [
+      "https://www.aozora.gr.jp/cards/001562/card52416.html",
+      "https://www.aozora.gr.jp/cards/001562/files/52416_51488.html"
+    ],
+    "confidence": "high"
+  },
+  "text_url": "https://www.aozora.gr.jp/cards/001562/files/52416_51488.html",
+  "aozora_work_id": "52416",
+  "input_by": [
+    "門田裕志"
+  ],
+  "proofread_by": [
+    "仙酔ゑびす"
+  ],
+  "edition_notes": "底本：「三国志（五）」吉川英治歴史時代文庫、講談社\n　　　1989（平成元）年4月11日第1刷発行\n　　　2010（平成22）年5月6日第56刷発行\n　　　「三国志（六）」吉川英治歴史時代文庫、講談社\n　　　1989（平成元）年5月11日第1刷発行\n　　　2008（平成20）年2月1日第47刷発行\n※副題には底本では、「望蜀の巻」とルビがついています。\n入力：門田裕志\n校正：仙酔ゑびす\n2013年7月11日作成",
+  "year_note": "year は青空文庫本文の作成年。底本初刷は1989年。小説の初出年を示さない。"
+}

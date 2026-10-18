@@ -1,0 +1,306 @@
+{
+  "title": "ideas の未収録人物に関する吉川三国志の口調調査",
+  "document": "VOICES.md",
+  "accessed_at": "2026-10-18",
+  "recorded_at": "2026-10-18T09:09:21Z",
+  "method": "同日取得済みの青空文庫版全十二ファイルを再利用。名・字・外字の説明を検索し、該当箇所と前後を読んで発言者を確認。直接話法・共同発言・書簡・他者評価・地の文を区別。",
+  "volumes": [
+    {
+      "record": "url:9e52403c29991b2220682dc5cb67822f0aa781a2a1bd555d9a93b23304509193",
+      "work_id": "52409",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52409_51059.html"
+    },
+    {
+      "record": "url:6fdaa747b9e50bb7aaf565dfe710fd25e735533b98fe02453b879a8120b67416",
+      "work_id": "52410",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52410_51061.html"
+    },
+    {
+      "record": "url:c9a18a8603f7086d17373daead54f829b770571170dad6f978fdaa9eacb1e868",
+      "work_id": "52411",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52411_51062.html"
+    },
+    {
+      "record": "url:2e0ae63825c2b6add1c1f9d96f63c35158e87607934bffb1af6fbab4fd0a9149",
+      "work_id": "52412",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52412_51063.html"
+    },
+    {
+      "record": "url:707dbf4c5c3f9a8a9310c48341c79dd75621e7d37b3d0d066dffe55f3df57fe7",
+      "work_id": "52413",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52413_51064.html"
+    },
+    {
+      "record": "url:dfbc8a163601e6e95b7a973f1b575f07aaf3a39b6630b01ebfc31c44324a7560",
+      "work_id": "52414",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52414_51065.html"
+    },
+    {
+      "record": "url:0c62d2e6422e11765cc7a40222a6ba47aa839d4315e3b91807d65b55ee718e04",
+      "work_id": "52415",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52415_51066.html"
+    },
+    {
+      "record": "url:40ae28c552527f15e63545cb986eb74ec13c2686a46afc655e40aa3916e93e6d",
+      "work_id": "52416",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52416_51488.html"
+    },
+    {
+      "record": "url:0e1e223184ca1f47650f0b7578970df7c3fea576cfb28308bea3be2a21f4208b",
+      "work_id": "52417",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52417_51068.html"
+    },
+    {
+      "record": "url:29922765f67a688ab4809529d0f5037b233453e9bed47927bf982c9fa38d6f63",
+      "work_id": "52418",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52418_51069.html"
+    },
+    {
+      "record": "url:7fa757600fc77d49679b49d5131d0aee807f9e5e75cf8d008e3bdae1aff41e15",
+      "work_id": "52419",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52419_51070.html"
+    },
+    {
+      "record": "url:cadc7055f686be64a5d044a17c4ab0da0c9650d11e43eade07ffd5cc8756e90a",
+      "work_id": "52420",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52420_51071.html"
+    }
+  ],
+  "characters": [
+    {
+      "name": "董和",
+      "search_terms": [
+        "董和",
+        "幼宰"
+      ],
+      "idea_files": [
+        "ideas/chapter-03.md"
+      ],
+      "result": "直接話法未確認",
+      "relevant_work_ids": [
+        "52417"
+      ],
+      "document": "characters/董和.md"
+    },
+    {
+      "name": "黄権",
+      "search_terms": [
+        "黄権",
+        "黃權",
+        "公衡"
+      ],
+      "idea_files": [
+        "ideas/chapter-07.md"
+      ],
+      "result": "個人の会話を引用",
+      "relevant_work_ids": [
+        "52416",
+        "52417",
+        "52418"
+      ],
+      "document": "characters/黄権.md"
+    },
+    {
+      "name": "劉巴",
+      "search_terms": [
+        "劉巴",
+        "刘巴",
+        "子初"
+      ],
+      "idea_files": [
+        "ideas/chapter-07.md"
+      ],
+      "result": "個人の会話を引用",
+      "relevant_work_ids": [
+        "52417"
+      ],
+      "document": "characters/劉巴.md"
+    },
+    {
+      "name": "董允",
+      "search_terms": [
+        "董允",
+        "休昭"
+      ],
+      "idea_files": [
+        "ideas/chapter-08.md"
+      ],
+      "result": "杜瓊との共同発言を引用。個人には割り当てない",
+      "relevant_work_ids": [
+        "52418",
+        "52420"
+      ],
+      "document": "characters/董允.md"
+    },
+    {
+      "name": "郭攸之",
+      "search_terms": [
+        "郭攸之",
+        "攸之"
+      ],
+      "idea_files": [
+        "ideas/chapter-08.md"
+      ],
+      "result": "直接話法未確認。出師表の他者評価と人事に登場",
+      "relevant_work_ids": [
+        "52418"
+      ],
+      "document": "characters/郭攸之.md"
+    },
+    {
+      "name": "費禕",
+      "search_terms": [
+        "費禕",
+        "費褘",
+        "費",
+        "ころもへん＋韋"
+      ],
+      "idea_files": [
+        "ideas/chapter-08.md"
+      ],
+      "result": "外字を含む名を前後の文脈で確認。個人の会話を引用",
+      "relevant_work_ids": [
+        "52418",
+        "52419",
+        "52420"
+      ],
+      "document": "characters/費禕.md"
+    },
+    {
+      "name": "諸葛玄",
+      "search_terms": [
+        "諸葛玄",
+        "叔父の玄",
+        "叔父",
+        "玄"
+      ],
+      "idea_files": [
+        "ideas/chapter-10.md"
+      ],
+      "result": "個人の会話未確認。任命の台詞は劉表、太守争いの括弧は要約",
+      "relevant_work_ids": [
+        "52414"
+      ],
+      "document": "characters/諸葛玄.md"
+    },
+    {
+      "name": "崔州平",
+      "search_terms": [
+        "崔州平",
+        "州平"
+      ],
+      "idea_files": [
+        "ideas/chapter-11.md"
+      ],
+      "result": "個人の会話を引用",
+      "relevant_work_ids": [
+        "52414"
+      ],
+      "document": "characters/崔州平.md"
+    },
+    {
+      "name": "石韜",
+      "search_terms": [
+        "石韜",
+        "石広元",
+        "石廣元"
+      ],
+      "idea_files": [
+        "ideas/chapter-11.md"
+      ],
+      "result": "石広元と呼ばれる場面から個人の会話を引用",
+      "relevant_work_ids": [
+        "52414"
+      ],
+      "document": "characters/石韜.md"
+    },
+    {
+      "name": "孟建",
+      "search_terms": [
+        "孟建",
+        "孟公威",
+        "公威"
+      ],
+      "idea_files": [
+        "ideas/chapter-11.md"
+      ],
+      "result": "個人の会話を引用",
+      "relevant_work_ids": [
+        "52414"
+      ],
+      "document": "characters/孟建.md"
+    },
+    {
+      "name": "曹操",
+      "search_terms": [
+        "曹操",
+        "孟徳"
+      ],
+      "idea_files": [
+        "ideas/chapter-11.md"
+      ],
+      "result": "背景人物として会話を補足",
+      "relevant_work_ids": [
+        "52413"
+      ],
+      "document": "characters/曹操.md"
+    },
+    {
+      "name": "劉表",
+      "search_terms": [
+        "劉表",
+        "刘表"
+      ],
+      "idea_files": [
+        "ideas/chapter-10.md",
+        "ideas/chapter-11.md"
+      ],
+      "result": "背景人物として会話を補足",
+      "relevant_work_ids": [
+        "52414"
+      ],
+      "document": "characters/劉表.md"
+    },
+    {
+      "name": "劉璋",
+      "search_terms": [
+        "劉璋",
+        "刘璋"
+      ],
+      "idea_files": [
+        "ideas/chapter-07.md"
+      ],
+      "result": "背景人物として会話を補足",
+      "relevant_work_ids": [
+        "52416"
+      ],
+      "document": "characters/劉璋.md"
+    },
+    {
+      "name": "袁術",
+      "search_terms": [
+        "袁術",
+        "袁术"
+      ],
+      "idea_files": [
+        "ideas/chapter-10.md"
+      ],
+      "result": "背景人物として称帝後の会話を補足。諸葛玄任命の時期とは区別",
+      "relevant_work_ids": [
+        "52413"
+      ],
+      "document": "characters/袁術.md"
+    },
+    {
+      "name": "架空の古参従者",
+      "search_terms": [],
+      "idea_files": [
+        "ideas/chapter-10.md"
+      ],
+      "result": "本作独自の人物で対応する用例なし",
+      "relevant_work_ids": [],
+      "document": "characters/架空の古参従者.md"
+    }
+  ],
+  "character_index": "characters/README.md"
+}

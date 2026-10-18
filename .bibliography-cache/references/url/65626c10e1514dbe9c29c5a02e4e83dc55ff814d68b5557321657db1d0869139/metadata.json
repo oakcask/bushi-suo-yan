@@ -1,0 +1,40 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "華陽國志 四庫全書本 卷7 劉後主志",
+  "authors": [
+    "常璩"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T07:14:07Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "常璩『華陽國志 四庫全書本 卷7 劉後主志』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07)（確認日：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "電子本文を閲覧。陳寿本文・裴松之注・注引書を区別し、必要箇所をSOURCES.mdに摘録。刊本の校勘は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07",
+      "https://zh.wikisource.org/w/index.php?title=%E8%8F%AF%E9%99%BD%E5%9C%8B%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707&oldid=570930"
+    ],
+    "confidence": "medium"
+  },
+  "edition_note": "書物の成立年とウェブ版の公開年は区別し、未確認の書誌年は空欄。",
+  "revision_url": "https://zh.wikisource.org/w/index.php?title=%E8%8F%AF%E9%99%BD%E5%9C%8B%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707&oldid=570930",
+  "related_sections": [
+    "S02",
+    "S04"
+  ]
+}

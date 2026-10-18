@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 巻七・呂布伝裴注所引英雄記",
+  "authors": [
+    "陳寿",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:19:15Z",
+  "valid_until": "2027-01-16",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[三國志 巻七・呂布伝裴注所引英雄記](https://zh.wikisource.org/wiki/三國志/卷07)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開原文の該当記事を確認",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷07"
+    ],
+    "confidence": "high"
+  }
+}

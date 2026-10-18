@@ -1,0 +1,22 @@
+{
+  "original_query": "IDEA.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
+  "normalized_query": "IDEA.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
+  "language": [
+    "ja",
+    "zh"
+  ],
+  "filters": {
+    "preference": "古典史料の原文、本文と裴注の区別"
+  },
+  "requested_output_style": "Markdown 引用とリンク",
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T07:14:07Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "queries_used": [
+    "site.zh.wikisource.org 三國志 卷35 諸葛亮 玄 豫章",
+    "site.zh.wikisource.org 三國志 卷37 法正 趙雲 別傳",
+    "site.zh.wikisource.org 三國志 卷40 李嚴 九錫",
+    "蜀科 諸葛亮 法正 伊籍 劉巴 李嚴 三國志 伊籍傳"
+  ]
+}

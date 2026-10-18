@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "南史 巻四十八・陸厥伝",
+  "authors": [
+    "李延壽"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/zh/南史/卷48",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:31:24.139820Z",
+  "valid_until": "2027-01-16",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[南史 巻四十八・陸厥伝](https://zh.wikisource.org/zh/南史/卷48)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "web search and source text inspection",
+    "sources_checked": [
+      "https://zh.wikisource.org/zh/南史/卷48"
+    ],
+    "confidence": "medium"
+  }
+}

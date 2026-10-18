@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "教育部《國語辭典簡編本》「平仄」",
+  "authors": [
+    "中華民國教育部"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=3355&la=0&powerMode=0",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:31:24.139820Z",
+  "valid_until": "2027-01-16",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[教育部《國語辭典簡編本》「平仄」](https://dict.concised.moe.edu.tw/dictView.jsp?ID=3355&la=0&powerMode=0)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "web search and source text inspection",
+    "sources_checked": [
+      "https://dict.concised.moe.edu.tw/dictView.jsp?ID=3355&la=0&powerMode=0"
+    ],
+    "confidence": "medium"
+  }
+}

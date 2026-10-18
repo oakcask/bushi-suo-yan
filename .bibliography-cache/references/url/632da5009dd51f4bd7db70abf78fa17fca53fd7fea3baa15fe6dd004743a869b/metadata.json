@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "後漢書 巻二十七・王良伝",
+  "authors": [
+    "范曄"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/後漢書/卷27",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:24:19Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "後漢書 巻二十七・王良伝。維基文庫掲載本文。https://zh.wikisource.org/wiki/後漢書/卷27（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開原典本文の該当記述を閲読。電子翻刻であり版本画像との校合は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/後漢書/卷27"
+    ],
+    "confidence": "high"
+  }
+}

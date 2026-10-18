@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志カラー版COLTが彩色を担当！デジタル出版スタート",
+  "authors": [
+    "COLT"
+  ],
+  "year": 2021,
+  "venue": "COLT",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.colt-manga.jp/sangokushi/",
+  "publisher": "COLT",
+  "source_published_at": "2021-01-30",
+  "source_updated_at": "2021-01-30",
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T08:57:55Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "COLT「三国志カラー版COLTが彩色を担当！デジタル出版スタート」COLT。https://www.colt-manga.jp/sangokushi/（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式掲載ページと本文の書誌・該当箇所を確認",
+    "sources_checked": [
+      "https://www.colt-manga.jp/sangokushi/"
+    ],
+    "confidence": "high"
+  }
+}

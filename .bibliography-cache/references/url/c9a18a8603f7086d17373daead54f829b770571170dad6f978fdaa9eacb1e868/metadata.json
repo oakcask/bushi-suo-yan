@@ -1,0 +1,44 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志 群星の巻",
+  "authors": [
+    "吉川英治"
+  ],
+  "year": 2013,
+  "venue": "青空文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.aozora.gr.jp/cards/001562/card52411.html",
+  "publisher": "青空文庫",
+  "source_published_at": "2013-07-11",
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:09:21Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "吉川英治「三国志 群星の巻」青空文庫。https://www.aozora.gr.jp/cards/001562/card52411.html（確認：2026年10月18日）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "同日取得済みの青空文庫図書カードと本文を再利用して書誌・人物名を確認",
+    "sources_checked": [
+      "https://www.aozora.gr.jp/cards/001562/card52411.html",
+      "https://www.aozora.gr.jp/cards/001562/files/52411_51062.html"
+    ],
+    "confidence": "high"
+  },
+  "text_url": "https://www.aozora.gr.jp/cards/001562/files/52411_51062.html",
+  "aozora_work_id": "52411",
+  "input_by": [
+    "門田裕志"
+  ],
+  "proofread_by": [
+    "仙酔ゑびす"
+  ],
+  "edition_notes": "底本：「三国志（一）」吉川英治歴史時代文庫、講談社\n　　　1989（平成元）年4月11日第1刷発行\n　　　2009（平成21）年2月2日第62刷発行\n　　　「三国志（二）」吉川英治歴史時代文庫、講談社\n　　　1989（平成元）年4月11日第1刷発行\n　　　2008（平成20）年12月22日第53刷発行\n※副題には底本では、「群星の巻」とルビがついています。\n入力：門田裕志\n校正：仙酔ゑびす\n2013年7月11日作成",
+  "year_note": "year は青空文庫本文の作成年。底本初刷は1989年。"
+}

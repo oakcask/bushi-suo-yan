@@ -1,0 +1,39 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷06 魏書六 董二袁劉傳",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:39:46.210450Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽、裴松之（注）『三國志 卷06 魏書六 董二袁劉傳』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷06)（確認日：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "電子本文の人物の字の記載を確認。刊本の校勘は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷06"
+    ],
+    "confidence": "medium"
+  },
+  "courtesy_names_checked_at": "2026-10-18",
+  "courtesy_names_sections": [
+    "劉表：景升（劉表伝）",
+    "袁術：公路（袁術伝）"
+  ]
+}

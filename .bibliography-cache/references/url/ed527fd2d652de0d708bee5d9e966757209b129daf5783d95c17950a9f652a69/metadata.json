@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "礼記 曲礼下",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/禮記/曲禮下",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:26:29Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "礼記 曲礼下。https://zh.wikisource.org/wiki/禮記/曲禮下（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の該当記述を確認。版本画像との校合は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/禮記/曲禮下"
+    ],
+    "confidence": "high"
+  }
+}

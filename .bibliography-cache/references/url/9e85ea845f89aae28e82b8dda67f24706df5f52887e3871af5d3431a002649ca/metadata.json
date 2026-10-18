@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "春秋左傳・桓公六年",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ctext.org/chun-qiu-zuo-zhuan/huan-gong-liu-nian/zhs",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:31:24.139820Z",
+  "valid_until": "2027-01-16",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[春秋左傳・桓公六年](https://ctext.org/chun-qiu-zuo-zhuan/huan-gong-liu-nian/zhs)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "web search and source text inspection",
+    "sources_checked": [
+      "https://ctext.org/chun-qiu-zuo-zhuan/huan-gong-liu-nian/zhs"
+    ],
+    "confidence": "medium"
+  }
+}

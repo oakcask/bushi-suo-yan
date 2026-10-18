@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志 呉書・周泰伝（裴注所引江表伝）",
+  "authors": [
+    "陳寿",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ctext.org/text.pl?if=gb&node=604262&remap=gb",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T09:26:29Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "三国志 呉書・周泰伝（裴注所引江表伝）。https://ctext.org/text.pl?if=gb&node=604262&remap=gb（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の該当記述を確認。版本画像との校合は未実施。",
+    "sources_checked": [
+      "https://ctext.org/text.pl?if=gb&node=604262&remap=gb"
+    ],
+    "confidence": "high"
+  }
+}

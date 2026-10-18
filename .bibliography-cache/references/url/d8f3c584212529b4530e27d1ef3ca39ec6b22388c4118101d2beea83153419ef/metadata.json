@@ -1,0 +1,48 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷37 蜀書七 龐統法正傳",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T07:14:07Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽、裴松之（注）『三國志 卷37 蜀書七 龐統法正傳』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷37)（確認日：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "電子本文を閲覧。陳寿本文・裴松之注・注引書を区別し、必要箇所をSOURCES.mdに摘録。刊本の校勘は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷37",
+      "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B737&oldid=2583384"
+    ],
+    "confidence": "medium"
+  },
+  "edition_note": "書物の成立年とウェブ版の公開年は区別し、未確認の書誌年は空欄。",
+  "revision_url": "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B737&oldid=2583384",
+  "related_sections": [
+    "S09",
+    "S16",
+    "S19",
+    "S30"
+  ],
+  "courtesy_names_checked_at": "2026-10-18",
+  "courtesy_names_sections": [
+    "法正：孝直（法正伝）",
+    "龐統：士元（龐統伝）"
+  ]
+}

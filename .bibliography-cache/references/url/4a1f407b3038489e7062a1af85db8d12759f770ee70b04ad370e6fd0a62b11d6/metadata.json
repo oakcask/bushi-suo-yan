@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "秋季展示『三国志』の世界",
+  "authors": [
+    "青梅市吉川英治記念館"
+  ],
+  "year": 2022,
+  "venue": "青梅市吉川英治記念館",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ome-yoshikawaeiji.net/events/event-6764",
+  "publisher": "青梅市吉川英治記念館",
+  "source_published_at": "2022-09-27",
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T08:57:55Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "青梅市吉川英治記念館「秋季展示『三国志』の世界」青梅市吉川英治記念館。https://ome-yoshikawaeiji.net/events/event-6764（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式掲載ページと本文の書誌・該当箇所を確認",
+    "sources_checked": [
+      "https://ome-yoshikawaeiji.net/events/event-6764"
+    ],
+    "confidence": "high"
+  }
+}
