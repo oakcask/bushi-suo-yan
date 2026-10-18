@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "「古代高速公路」之褒斜栈道的演变史",
+  "authors": [
+    "漢中市漢台区人民政府"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.htq.gov.cn/hzshtqzf/zjht/lswh/201607/2ea52170cfa2137d702a25c8df08ba7c.shtml",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T13:33:04.793273Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "『「古代高速公路」之褒斜栈道的演变史』。[資料](https://www.htq.gov.cn/hzshtqzf/zjht/lswh/201607/2ea52170cfa2137d702a25c8df08ba7c.shtml)（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "斜峪口は眉県西南、褒谷口は漢中北方。褒水・斜水の河谷を結ぶ褒斜道の説明を本文閲覧で確認。",
+    "sources_checked": [
+      "https://www.htq.gov.cn/hzshtqzf/zjht/lswh/201607/2ea52170cfa2137d702a25c8df08ba7c.shtml"
+    ],
+    "confidence": "medium"
+  }
+}

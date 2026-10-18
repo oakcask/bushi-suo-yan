@@ -1,0 +1,12 @@
+{
+  "title": "第二章 義士の場面設計の史料確認",
+  "accessed_at": "2026-10-18",
+  "records": [
+    "references/url/b0c1bf34ad4d79403d148a305cd936526801681d62220746d60983922088fd51",
+    "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+    "references/url/5aea25af7cb6124bc12850d97c10c7128711434b8856112ae89f995391727d6d"
+  ],
+  "scope": "巻32の集団形成と流転、巻35の魚水と夏口、巻36の関張と趙雲、裴注の初期経歴",
+  "design": "scenes/chapter-02.md",
+  "limits": "電子翻刻の確認。191年固定、本文と別伝の同一視を避け、214年以後の記事を本章に前倒ししない。"
+}

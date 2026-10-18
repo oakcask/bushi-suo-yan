@@ -1,0 +1,12 @@
+{
+  "title": "第一章 遺命の場面設計の史料確認",
+  "accessed_at": "2026-10-18",
+  "records": [
+    "references/url/b0c1bf34ad4d79403d148a305cd936526801681d62220746d60983922088fd51",
+    "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+    "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069"
+  ],
+  "scope": "巻32の到着と死去、巻35の託孤・詔・227年上疏、巻40の李厳の共同受託と軍事権限",
+  "design": "scenes/chapter-01.md",
+  "limits": "公開電子翻刻の確認。刊本間の校勘、器物・宮殿配置・天候の史実認定は行っていない。"
+}

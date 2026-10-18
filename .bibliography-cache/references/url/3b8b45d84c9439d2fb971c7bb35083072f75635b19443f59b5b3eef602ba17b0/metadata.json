@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "故宫学背景下的中国中古文物文献整理研究",
+  "authors": [
+    "王素"
+  ],
+  "year": 2024,
+  "venue": "故宮博物院院刊 2024年第2期（第262期）",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.dpm.org.cn/Uploads/File/2024/02/21/u65d55dc7ba663.pdf",
+  "publisher": "故宮博物院",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T10:07:34.439021Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "王素『故宫学背景下的中国中古文物文献整理研究』、故宮博物院院刊 2024年第2期（第262期）。https://www.dpm.org.cn/Uploads/File/2024/02/21/u65d55dc7ba663.pdf（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "原史料の公開翻刻、または著者所属機関が公開する研究論文PDFを閲覧して関連箇所を確認。",
+    "sources_checked": [
+      "https://www.dpm.org.cn/Uploads/File/2024/02/21/u65d55dc7ba663.pdf"
+    ],
+    "confidence": "high"
+  }
+}

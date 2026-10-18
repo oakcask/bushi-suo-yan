@@ -2,28 +2,30 @@
 
 章別の構想を分離した目次である。執筆時は対象章のファイルを個別に開くことで、後の章の構想をコンテキストに含めずに参照できる。
 
+各章の「場面設計」は、章のアイデアを約10000字の本文へ展開するための資料。
+
 ## 第一部　忠臣
 
-- [第一章　遺命](ideas/chapter-01.md)
-- [第二章　義士](ideas/chapter-02.md)
-- [第三章　法](ideas/chapter-03.md)
+- [第一章　遺命](ideas/chapter-01.md) · [場面設計](scenes/chapter-01.md)
+- [第二章　義士](ideas/chapter-02.md) · [場面設計](scenes/chapter-02.md)
+- [第三章　法](ideas/chapter-03.md) · [場面設計](scenes/chapter-03.md)
 
 ## 第二部　沈黙
 
-- [第四章　国賊](ideas/chapter-04.md)
-- [第五章　孝直](ideas/chapter-05.md)
-- [第六章　白帝](ideas/chapter-06.md)
+- [第四章　国賊](ideas/chapter-04.md) · [場面設計](scenes/chapter-04.md)
+- [第五章　孝直](ideas/chapter-05.md) · [場面設計](scenes/chapter-05.md)
+- [第六章　白帝](ideas/chapter-06.md) · [場面設計](scenes/chapter-06.md)
 
 ## 第三部　王国
 
-- [第七章　蜀人](ideas/chapter-07.md)
-- [第八章　父子](ideas/chapter-08.md)
-- [第九章　国器](ideas/chapter-09.md)
+- [第七章　蜀人](ideas/chapter-07.md) · [場面設計](scenes/chapter-07.md)
+- [第八章　父子](ideas/chapter-08.md) · [場面設計](scenes/chapter-08.md)
+- [第九章　国器](ideas/chapter-09.md) · [場面設計](scenes/chapter-09.md)
 
 ## 第四部　臣本布衣
-- [第十章　故郷](ideas/chapter-10.md)
-- [第十一章　臥龍](ideas/chapter-11.md)
-- [第十二章　不臣](ideas/chapter-12.md)
+- [第十章　故郷](ideas/chapter-10.md) · [場面設計](scenes/chapter-10.md)
+- [第十一章　臥龍](ideas/chapter-11.md) · [場面設計](scenes/chapter-11.md)
+- [第十二章　不臣](ideas/chapter-12.md) · [場面設計](scenes/chapter-12.md)
 
 ## 終章
 

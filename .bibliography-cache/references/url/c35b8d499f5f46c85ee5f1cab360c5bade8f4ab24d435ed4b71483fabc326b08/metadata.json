@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷十四 魏書 劉放傳",
+  "authors": [
+    "陳壽",
+    "裴松之"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T10:07:34.439021Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽・裴松之『三國志 卷十四 魏書 劉放傳』、維基文庫。https://zh.wikisource.org/wiki/三國志/卷14（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "原史料の公開翻刻、または著者所属機関が公開する研究論文PDFを閲覧して関連箇所を確認。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷14"
+    ],
+    "confidence": "high"
+  }
+}

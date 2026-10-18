@@ -1,10 +1,10 @@
 {
   "cache_schema": "bibliography-cache/v1",
   "source_type": "url",
-  "title": "三國志 卷35 蜀書五 諸葛亮傳",
+  "title": "三國志 卷三十五 蜀書 諸葛亮傳",
   "authors": [
     "陳壽",
-    "裴松之（注）"
+    "裴松之"
   ],
   "year": null,
   "venue": "維基文庫",
@@ -16,42 +16,19 @@
   "source_published_at": null,
   "source_updated_at": null,
   "accessed_at": "2026-10-18",
-  "fetched_at": "2026-10-18T07:14:07Z",
+  "fetched_at": "2026-10-18T10:07:34.439021Z",
   "valid_until": "2027-04-16",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽、裴松之（注）『三國志 卷35 蜀書五 諸葛亮傳』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷35)（確認日：2026-10-18）。",
+    "markdown": "陳壽・裴松之『三國志 卷三十五 蜀書 諸葛亮傳』、維基文庫。https://zh.wikisource.org/wiki/三國志/卷35（確認：2026-10-18）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "電子本文を閲覧。陳寿本文・裴松之注・注引書を区別し、必要箇所をSOURCES.mdに摘録。刊本の校勘は未実施。",
+    "method": "原史料の公開翻刻、または著者所属機関が公開する研究論文PDFを閲覧して関連箇所を確認。",
     "sources_checked": [
-      "https://zh.wikisource.org/wiki/三國志/卷35",
-      "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735&oldid=2115776"
+      "https://zh.wikisource.org/wiki/三國志/卷35"
     ],
-    "confidence": "medium"
-  },
-  "edition_note": "書物の成立年とウェブ版の公開年は区別し、未確認の書誌年は空欄。",
-  "revision_url": "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735&oldid=2115776",
-  "related_sections": [
-    "S01",
-    "S02",
-    "S03",
-    "S12",
-    "S24",
-    "S27",
-    "S28",
-    "S29",
-    "S30"
-  ],
-  "courtesy_names_checked_at": "2026-10-18",
-  "courtesy_names_sections": [
-    "諸葛亮：孔明（諸葛亮伝）",
-    "徐庶：元直（諸葛亮伝本文・裴注所引『魏略』）",
-    "崔州平：州平（諸葛亮伝本文・裴注所引『崔氏譜』）",
-    "石韜：広元（諸葛亮伝裴注所引『魏略』）",
-    "孟建：公威（諸葛亮伝裴注所引『魏略』・裴松之の補記）",
-    "諸葛玄：未詳（諸葛亮伝本文・裴注所引『献帝春秋』）"
-  ]
+    "confidence": "high"
+  }
 }

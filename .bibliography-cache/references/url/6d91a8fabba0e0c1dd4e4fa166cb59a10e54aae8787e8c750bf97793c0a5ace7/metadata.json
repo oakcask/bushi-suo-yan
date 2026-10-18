@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "史記 卷八 高祖本紀",
+  "authors": [
+    "司馬遷"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/史記/卷008",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T13:31:20.737386Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "司馬遷『史記』巻八・高祖本紀、維基文庫。[原文](https://zh.wikisource.org/wiki/史記/卷008)（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子原文の漢王元年四月・八月の記事を閲覧。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/史記/卷008"
+    ],
+    "confidence": "high"
+  }
+}
