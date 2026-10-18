@@ -1,0 +1,4 @@
+interface:
+  display_name: "リポジトリのガードレール"
+  short_description: "短編集リポジトリの規則を適切な場所へ追加・整理します"
+  default_prompt: "Use $repo-guardrails to add or review the smallest effective guardrail for this repository."
