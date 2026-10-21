@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "後漢末に於ける益州人士の動向と蜀漢政権の對應",
+  "authors": [],
+  "year": 1994,
+  "venue": "歴史読本スペシャル 46号（大学サイト転載）",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www2.ic.daito.ac.jp/oukodou/tyosaku/ekishuu.html",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T08:38:29.321308Z",
+  "valid_until": "2027-04-17",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "「後漢末に於ける益州人士の動向と蜀漢政権の對應」、歴史読本スペシャル 46号（大学サイト転載）、1994年。[後漢末に於ける益州人士の動向と蜀漢政権の對應](https://www2.ic.daito.ac.jp/oukodou/tyosaku/ekishuu.html)（参照日：2026-10-19）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "大学サイトの転載本文と冒頭の刊行情報を確認",
+    "sources_checked": [
+      "https://www2.ic.daito.ac.jp/oukodou/tyosaku/ekishuu.html"
+    ],
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "全十二章・108場面の政務実務と職掌レビュー",
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T08:38:29.321308Z",
+  "records": [
+    "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+    "references/url/5aea25af7cb6124bc12850d97c10c7128711434b8856112ae89f995391727d6d",
+    "references/url/d8f3c584212529b4530e27d1ef3ca39ec6b22388c4118101d2beea83153419ef",
+    "references/url/3f8e5ca2d3a1cc4784471da221f6e671896ed050896bf672002be1e8cbefcd49",
+    "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+    "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+    "references/url/0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+    "references/url/02b24e2895e5daefd991501cc9d6c5c9886bf138f06060b9a4dfc74a1bd2f2a7",
+    "references/url/dac3ca6bce861af3798eb165cf09770700fca81fb2812c51383abb2d0f6252c4",
+    "references/url/9d1a7ec9b8febef98049271bde2e0ed2436482c058dbbf90b502e4c87c039a25"
+  ],
+  "review": "scenes/historical-review.md",
+  "designs": [
+    "scenes/chapter-01.md",
+    "scenes/chapter-02.md",
+    "scenes/chapter-03.md",
+    "scenes/chapter-04.md",
+    "scenes/chapter-05.md",
+    "scenes/chapter-06.md",
+    "scenes/chapter-07.md",
+    "scenes/chapter-08.md",
+    "scenes/chapter-09.md",
+    "scenes/chapter-10.md",
+    "scenes/chapter-11.md",
+    "scenes/chapter-12.md"
+  ],
+  "scope": "官職・所在地・判断の根拠・実施者。第一〜十章および第十二章の実務場面を修正。第十一章は現状維持。",
+  "limits": "公開電子本文・裴注と研究文献の確認。刊本校勘と蜀の官制・文書規程の全面復元は未実施。通常業務と上位判断の分け方は史料に沿わせた創作上の選択。"
+}

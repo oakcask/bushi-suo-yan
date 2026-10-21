@@ -46,7 +46,7 @@
 
 章の末尾で、出師表を執筆する現在に戻る。
 
-諸葛亮は出師表の最後に「臨表涕零、不知所言」と書く。[出師表](https://ja.wikisource.org/wiki/%E5%87%BA%E5%B8%AB%E8%A1%A8?utm_source=chatgpt.com)
+諸葛亮は出師表の最後に「臨表涕零、不知所言」と書く。[出師表](https://ja.wikisource.org/wiki/%E5%87%BA%E5%B8%AB%E8%A1%A8)
 
 涙を拭い、文章を読み直す。
 

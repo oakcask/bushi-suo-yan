@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "舂米画像砖",
+  "authors": [],
+  "year": null,
+  "venue": "中国国家博物館",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251926.shtml",
+  "publisher": "中国国家博物館",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-18",
+  "fetched_at": "2026-10-18T13:59:14.968493Z",
+  "valid_until": "2027-04-16",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "舂米画像砖、中国国家博物館。[本文](https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251926.shtml)（確認：2026-10-18）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式掲載ページの本文・展示解説または公開電子翻刻を閲覧。刊本・原物の実見ではない。",
+    "sources_checked": [
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251926.shtml"
+    ],
+    "confidence": "medium"
+  }
+}

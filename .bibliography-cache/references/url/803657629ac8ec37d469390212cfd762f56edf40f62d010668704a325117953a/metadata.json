@@ -15,17 +15,17 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-18",
-  "fetched_at": "2026-10-18T09:19:15Z",
-  "valid_until": "2027-01-16",
+  "accessed_at": "2026-10-20",
+  "fetched_at": "2026-10-20T14:52:58.652228Z",
+  "valid_until": "2027-04-18",
   "freshness_policy": "web-page",
   "citation_styles": {
-    "markdown": "[三國志 巻三十八・麋竺伝](https://zh.wikisource.org/wiki/三國志/卷38)",
+    "markdown": "陳壽撰・裴松之注『三國志 巻三十八・麋竺伝』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷38)（確認：2026-10-20）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "公開原文の該当記事を確認",
+    "method": "既存キャッシュを参照後、公開電子本文・関係裴注を再閲覧。確認範囲は scene-administrative-review-2026-10-20 コレクションに記録。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷38"
     ],

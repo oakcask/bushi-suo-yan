@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "Die Chinesischen Handschriften- und sonstigen Kleinfunde Sven Hedins in Lou-lan",
+  "authors": [
+    "August Conrady"
+  ],
+  "year": 1920,
+  "venue": "Stockholm: Generalstabens Litografiska Anstalt",
+  "doi": "10.20676/00000227",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dsr.nii.ac.jp/toyobunko/VIII-5-B3-k-2/V-1/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T06:42:27.350679+00:00",
+  "valid_until": "2027-04-17",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "Die Chinesischen Handschriften- und sonstigen Kleinfunde Sven Hedins in Lou-lan。Stockholm: Generalstabens Litografiska Anstalt。https://dsr.nii.ac.jp/toyobunko/VIII-5-B3-k-2/V-1/（確認：2026-10-19）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "デジタル刊本の写真・釈文、または研究機関公開資料を照合。資料別の確認範囲はnotesに記載。",
+    "sources_checked": [
+      "https://dsr.nii.ac.jp/toyobunko/VIII-5-B3-k-2/V-1/"
+    ],
+    "confidence": "high"
+  }
+}

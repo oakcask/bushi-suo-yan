@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "「第一屆簡帛學術討論會」側記",
+  "authors": [],
+  "year": 2000,
+  "venue": "漢學研究通訊 19巻2期、245–252頁",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ccsndb.ncl.edu.tw/nclccs/pdf/02_019_002_02_02.pdf",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T06:42:27.350679+00:00",
+  "valid_until": "2027-04-17",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "「第一屆簡帛學術討論會」側記。漢學研究通訊 19巻2期、245–252頁。https://ccsndb.ncl.edu.tw/nclccs/pdf/02_019_002_02_02.pdf（確認：2026-10-19）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "デジタル刊本の写真・釈文、または研究機関公開資料を照合。資料別の確認範囲はnotesに記載。",
+    "sources_checked": [
+      "https://ccsndb.ncl.edu.tw/nclccs/pdf/02_019_002_02_02.pdf"
+    ],
+    "confidence": "medium"
+  }
+}

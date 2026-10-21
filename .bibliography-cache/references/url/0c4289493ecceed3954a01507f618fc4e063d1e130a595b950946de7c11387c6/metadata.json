@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "詩經・小雅・祈父",
+  "authors": [],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/詩經/祈父",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-21",
+  "fetched_at": "2026-10-20T15:07:33.442932Z",
+  "valid_until": "2027-04-19",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "詩經・小雅・祈父、維基文庫。[電子本文](https://zh.wikisource.org/wiki/詩經/祈父)（確認：2026-10-21）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子本文の当該句と周辺文脈を確認。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/詩經/祈父"
+    ],
+    "confidence": "high"
+  }
+}

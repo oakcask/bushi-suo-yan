@@ -26,7 +26,7 @@
 
 劉備は自分の力量を過信していない。
 
-「孤不度徳量力」と自ら述べ、失敗を認め、それでも志は終わっていないと語る。これは『諸葛亮伝』に記録された隆中対冒頭の劉備の発言である。[三国志 卷35 · 三国志](https://www.chinese-classics.org/read/history/san-guo-zhi/san-guo-zhi-035?utm_source=chatgpt.com)
+「孤不度徳量力」と自ら述べ、失敗を認め、それでも志は終わっていないと語る。これは『諸葛亮伝』に記録された隆中対冒頭の劉備の発言である。[三国志 卷35 · 三国志](https://www.chinese-classics.org/read/history/san-guo-zhi/san-guo-zhi-035)
 
 諸葛亮は、その瞬間に心を動かされた。
 

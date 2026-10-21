@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "後漢書 宦者列傳 蔡倫",
+  "authors": [
+    "范曄"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ctext.org/hou-han-shu/huan-zhe-lie-zhuan/zh",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T03:55:44.645829+00:00",
+  "valid_until": "2027-04-17",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "范曄『後漢書 宦者列傳 蔡倫』。https://ctext.org/hou-han-shu/huan-zhe-lie-zhuan/zh（確認：2026-10-19）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開翻刻の関連記述を確認。取得上の制限はnotesに記載。",
+    "sources_checked": [
+      "https://ctext.org/hou-han-shu/huan-zhe-lie-zhuan/zh"
+    ],
+    "confidence": "high"
+  }
+}

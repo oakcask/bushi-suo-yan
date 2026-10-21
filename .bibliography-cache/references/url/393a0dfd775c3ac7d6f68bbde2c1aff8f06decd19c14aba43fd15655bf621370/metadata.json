@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "西域簡牘文書の発見",
+  "authors": [],
+  "year": null,
+  "venue": "国立情報学研究所 ディジタル・シルクロード",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dsr.nii.ac.jp/narratives/discovery/05/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-19",
+  "fetched_at": "2026-10-19T06:42:27.350679+00:00",
+  "valid_until": "2027-04-17",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "西域簡牘文書の発見。国立情報学研究所 ディジタル・シルクロード。https://dsr.nii.ac.jp/narratives/discovery/05/（確認：2026-10-19）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "デジタル刊本の写真・釈文、または研究機関公開資料を照合。資料別の確認範囲はnotesに記載。",
+    "sources_checked": [
+      "https://dsr.nii.ac.jp/narratives/discovery/05/"
+    ],
+    "confidence": "medium"
+  }
+}

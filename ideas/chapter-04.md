@@ -14,7 +14,7 @@
 
 諸葛亮も東征の危険を理解している。しかし劉備との正面衝突を避け、反対論を自らの言葉として引き受けない。
 
-趙雲の諫言は『趙雲別伝』、劉備が多くの諫言を受け入れなかったことは『法正伝』による。諸葛亮の沈黙とその動機は創作である。[赵云](https://zh.wikipedia.org/wiki/%E8%B5%B5%E4%BA%91?utm_source=chatgpt.com) [三国志 卷37 · 三国志](https://www.chinese-classics.org/read/history/san-guo-zhi/san-guo-zhi-037?utm_source=chatgpt.com)
+趙雲の諫言は『趙雲別伝』、劉備が多くの諫言を受け入れなかったことは『法正伝』による。諸葛亮の沈黙とその動機は創作である。[赵云](https://zh.wikipedia.org/wiki/%E8%B5%B5%E4%BA%91) [三国志 卷37 · 三国志](https://www.chinese-classics.org/read/history/san-guo-zhi/san-guo-zhi-037)
 
 **主要人物**
 

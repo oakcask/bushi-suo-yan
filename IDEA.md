@@ -23,13 +23,13 @@
 - [第九章　国器](ideas/chapter-09.md) · [場面設計](scenes/chapter-09.md)
 
 ## 第四部　臣本布衣
-- [第十章　故郷](ideas/chapter-10.md) · [場面設計](scenes/chapter-10.md)
+- [第十章　流転](ideas/chapter-10.md) · [場面設計](scenes/chapter-10.md)
 - [第十一章　臥龍](ideas/chapter-11.md) · [場面設計](scenes/chapter-11.md)
 - [第十二章　不臣](ideas/chapter-12.md) · [場面設計](scenes/chapter-12.md)
 
 ## 終章
 
-- [終章　出師](ideas/epilogue.md)
+- [終章　諸軍を率いて祁山を攻む](ideas/epilogue.md)
 
 ## 全体設計・資料
 

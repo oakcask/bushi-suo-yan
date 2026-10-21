@@ -1,0 +1,84 @@
+{
+  "title": "全十二章・108場面の政務実務と立場の追加検証",
+  "accessed_at": "2026-10-20",
+  "fetched_at": "2026-10-20T14:52:58.652228Z",
+  "valid_until": "2027-04-18",
+  "freshness_policy": "scholarly-default",
+  "records": [
+    {
+      "record": "references/url/b0c1bf34ad4d79403d148a305cd936526801681d62220746d60983922088fd51",
+      "checked": "称帝・東征・永安への移動、223年の召請・死去。"
+    },
+    {
+      "record": "references/url/346fc8c66f9eba32908edde8dc3831dfc3e03dbf6824d52bad8302b8a4ea1175",
+      "checked": "劉禅即位、224年の農事、225年の南征、226年の江州移屯。裴注『諸葛亮集』所引227年三月の詔の授権と、出師表推敲との先後・兵数の実数性を区別。"
+    },
+    {
+      "record": "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "checked": "軍師中郎将・軍師将軍・丞相の任官順、録尚書事・假節、託孤、開府・益州牧、出師表。"
+    },
+    {
+      "record": "references/url/5aea25af7cb6124bc12850d97c10c7128711434b8856112ae89f995391727d6d",
+      "checked": "趙雲の初期経歴・長坂・江州留督と227年の漢中随行。本文と雲別伝を区別。"
+    },
+    {
+      "record": "references/url/d8f3c584212529b4530e27d1ef3ca39ec6b22388c4118101d2beea83153419ef",
+      "checked": "法正の擅殺・亮への抑制要求、漢中・尚書令・死去、龐氏との交友。"
+    },
+    {
+      "record": "references/url/803657629ac8ec37d469390212cfd762f56edf40f62d010668704a325117953a",
+      "checked": "蜀科の五人による共造、秦宓の諫言と投獄。"
+    },
+    {
+      "record": "references/url/3f8e5ca2d3a1cc4784471da221f6e671896ed050896bf672002be1e8cbefcd49",
+      "checked": "董和の並署府事、劉巴の公務、出師表時点の董允・費禕・郭攸之の宮中での役割。"
+    },
+    {
+      "record": "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "checked": "李厳の任官・共同受託・永安留鎮・江州移屯と陳到への統属。創作の訪問中の代理任命の根拠にはしない。"
+    },
+    {
+      "record": "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "checked": "楊洪の発兵相談・太子への啓、向朗の225年留統と227年随行、向寵の宿衛、張裔の留府長史。"
+    },
+    {
+      "record": "references/url/1ad0e5aa6e275d2fe6f1e6dd994ce852dc9ba19330e99ede1262f89729b4d2cd",
+      "checked": "224年の益州牧就任、杜微への書面と劉禅18歳の記載。"
+    },
+    {
+      "record": "references/url/0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "checked": "黄権の帰順・偏将軍、漢中王時の劉備の益州牧兼任、東征時の配置と家族の処遇。"
+    },
+    {
+      "record": "references/url/02b24e2895e5daefd991501cc9d6c5c9886bf138f06060b9a4dfc74a1bd2f2a7",
+      "checked": "蔣琬の参軍・張裔との統留府事、費禕の黄門侍郎・同乗・使呉・侍中・参軍の異動。"
+    },
+    {
+      "record": "references/url/6af18e10a658950e09252b60639b92b03b7f8f73ecc0ae11fd37be5690401dfc",
+      "checked": "21〜22頁の章武年間の州牧と州属官。前回修正の再検証。"
+    },
+    {
+      "record": "references/url/dac3ca6bce861af3798eb165cf09770700fca81fb2812c51383abb2d0f6252c4",
+      "checked": "23〜25頁の都護等の序列と職掌確定の限界。公開PDFを再閲覧。"
+    }
+  ],
+  "review": "scenes/historical-review.md",
+  "changed_designs": [
+    "scenes/chapter-04.md",
+    "scenes/chapter-08.md",
+    "scenes/chapter-09.md",
+    "scenes/chapter-12.md"
+  ],
+  "unchanged_designs": [
+    "scenes/chapter-01.md",
+    "scenes/chapter-02.md",
+    "scenes/chapter-03.md",
+    "scenes/chapter-05.md",
+    "scenes/chapter-06.md",
+    "scenes/chapter-07.md",
+    "scenes/chapter-10.md",
+    "scenes/chapter-11.md"
+  ],
+  "scope": "官職・所在・授権・判断と実行の分担・不在時の連絡。既存修正を含めて点検。",
+  "limits": "電子翻刻と研究論文の関係箇所を確認。刊本校勘と制度全体の復元は未実施。相談・申し送り・個別配分の手順は創作。"
+}
