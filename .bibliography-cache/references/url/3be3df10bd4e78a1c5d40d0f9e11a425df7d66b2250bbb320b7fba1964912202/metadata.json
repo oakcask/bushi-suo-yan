@@ -1,0 +1,35 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷四十五 鄧張宗楊傳 電子翻刻",
+  "authors": [
+    "陳壽",
+    "裴松之"
+  ],
+  "year": null,
+  "venue": "電子翻刻（GitHub Pages）",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ancient-china-books.github.io/sanguozhi/OEBPS/Text/045.htm",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-23",
+  "fetched_at": "2026-10-22T16:56:22Z",
+  "valid_until": "2027-04-21",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽撰・裴松之注『三國志』巻45、電子翻刻。[本文](https://ancient-china-books.github.io/sanguozhi/OEBPS/Text/045.htm)（確認：2026-10-23）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "楊戲伝の賴厷に続く裴注『襄陽記』の楊顒記事を電子本文で確認。巻45の維基文庫版を先に参照したが、必要な注が取得表示に見えないため補助翻刻を使用。刊本校勘ではない。",
+    "sources_checked": [
+      "https://ancient-china-books.github.io/sanguozhi/OEBPS/Text/045.htm",
+      "https://zh.wikisource.org/wiki/三國志/卷45"
+    ],
+    "confidence": "medium"
+  }
+}

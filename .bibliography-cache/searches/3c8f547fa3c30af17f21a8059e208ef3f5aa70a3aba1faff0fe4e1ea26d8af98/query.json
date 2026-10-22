@@ -1,0 +1,11 @@
+{
+  "query": "\"楊顒\" \"簿書\" 三國志",
+  "language": "zh",
+  "filters": {},
+  "requested_citation_style": "markdown",
+  "accessed_at": "2026-10-23",
+  "fetched_at": "2026-10-22T16:56:22Z",
+  "valid_until": "2027-04-21",
+  "freshness_policy": "scholarly-default",
+  "normalized_query": "楊顒 簿書 三国志"
+}

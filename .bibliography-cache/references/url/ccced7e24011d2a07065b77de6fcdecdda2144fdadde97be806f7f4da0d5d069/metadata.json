@@ -15,22 +15,21 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-21",
-  "fetched_at": "2026-10-20T15:04:37.255779Z",
-  "valid_until": "2027-04-19",
+  "accessed_at": "2026-10-23",
+  "fetched_at": "2026-10-22T16:25:23.165305Z",
+  "valid_until": "2027-04-21",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志 卷40 蜀書十 劉彭廖李劉魏楊傳』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷40)（確認：2026-10-20）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻40、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷40)（確認：2026-10-23）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "既存キャッシュを参照後、公開電子本文・関係裴注を再閲覧。確認範囲は scene-administrative-review-2026-10-20 コレクションに記録。",
+    "method": "既存キャッシュを確認後、公開電子本文の関係記事を再閲覧。今回の範囲は scene-office-review-2026-10-23 コレクションを参照。刊本校勘ではない。",
     "sources_checked": [
-      "https://zh.wikisource.org/wiki/三國志/卷40",
-      "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B740&oldid=2583390"
+      "https://zh.wikisource.org/wiki/三國志/卷40"
     ],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "edition_note": "書物の成立年とウェブ版の公開年は区別し、未確認の書誌年は空欄。",
   "revision_url": "https://zh.wikisource.org/w/index.php?title=%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B740&oldid=2583390",
@@ -45,5 +44,6 @@
     "李厳：正方（李厳伝）",
     "郭攸之：演長（廖立伝の「中郎郭演長」）"
   ],
-  "chapter_title_checked_at": "2026-10-21"
+  "chapter_title_checked_at": "2026-10-21",
+  "office_review_checked_at": "2026-10-23"
 }

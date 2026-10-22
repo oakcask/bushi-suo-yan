@@ -15,17 +15,17 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-18",
-  "fetched_at": "2026-10-18T07:53:02Z",
-  "valid_until": "2027-04-16",
+  "accessed_at": "2026-10-23",
+  "fetched_at": "2026-10-22T16:56:22Z",
+  "valid_until": "2027-04-21",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽、裴松之（注）『三國志 卷1 魏書一 武帝紀』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷01)（確認日：2026-10-18）。",
+    "markdown": "陳壽、裴松之（注）『三國志 卷1 魏書一 武帝紀』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷01)（確認日：2026-10-23）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "維基文庫の電子本文を閲覧し、TIMELINE.md の関連する編年・改元を照合。刊本間の校勘、旧暦から西暦への日単位の換算は未実施。",
+    "method": "既存キャッシュと年表を参照し、官位・職掌レビューの背景記事として電子本文を閲覧。刊本校勘ではない。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷01"
     ],

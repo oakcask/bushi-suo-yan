@@ -1,0 +1,81 @@
+{
+  "title": "全章構想の官位・職掌と案件の規模の再考証",
+  "accessed_at": "2026-10-23",
+  "fetched_at": "2026-10-22T16:56:22Z",
+  "valid_until": "2027-04-21",
+  "freshness_policy": "scholarly-default",
+  "records": [
+    {
+      "record": "references/url/02b24e2895e5daefd991501cc9d6c5c9886bf138f06060b9a4dfc74a1bd2f2a7",
+      "checked": "蔣琬の参軍・統留府事、費禕の黄門侍郎・同乗・使呉・侍中・参軍の順序。"
+    },
+    {
+      "record": "references/url/0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "checked": "黄権の廣漢長から偏将軍・護軍・治中従事・鎮北将軍への異動、降魏と家族処遇。"
+    },
+    {
+      "record": "references/url/1ad0e5aa6e275d2fe6f1e6dd994ce852dc9ba19330e99ede1262f89729b4d2cd",
+      "checked": "224年の益州牧就任、杜微への書面と劉禅18歳の記載。"
+    },
+    {
+      "record": "references/url/346fc8c66f9eba32908edde8dc3831dfc3e03dbf6824d52bad8302b8a4ea1175",
+      "checked": "劉禅の即位と年齢、益州牧兼任の年次、農事・南征・江州移屯、227年三月の授権。"
+    },
+    {
+      "record": "references/url/389e4c35629115542f71dff9c36100c3e1308bfb17c086810ceca74917f9636a",
+      "checked": "楊戲伝裴注『襄陽記』の楊顒による簿書点検への諫言と亮の応答。詳年未詳。陳到の経歴。"
+    },
+    {
+      "record": "references/url/3f8e5ca2d3a1cc4784471da221f6e671896ed050896bf672002be1e8cbefcd49",
+      "checked": "董和の劉璋期の経歴と並署府事、劉巴の尚書令への継任、董允・郭攸之・費禕の宮中官職。"
+    },
+    {
+      "record": "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "checked": "夏口出使と赤壁後の任官、軍師将軍と丞相期の区別、司隸校尉兼任、開府・政務集中、出師表。"
+    },
+    {
+      "record": "references/url/5aea25af7cb6124bc12850d97c10c7128711434b8856112ae89f995391727d6d",
+      "checked": "趙雲の主騎・牙門・翊軍・中護軍・征南・鎮東の任官順、江州留督、漢中随行。関張の初期の役割。"
+    },
+    {
+      "record": "references/url/803657629ac8ec37d469390212cfd762f56edf40f62d010668704a325117953a",
+      "checked": "蜀科の共造、秦宓の諫言・投獄・224年の官職。"
+    },
+    {
+      "record": "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "checked": "向朗の225年留守と227年随行、向寵の宿衛、張裔の留府長史、楊洪の発兵相談。"
+    },
+    {
+      "record": "references/url/b0c1bf34ad4d79403d148a305cd936526801681d62220746d60983922088fd51",
+      "checked": "称王・称帝、張飛死去、永安での召請・託孤・死去、皇帝の奏事と遺詔。"
+    },
+    {
+      "record": "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "checked": "李厳の尚書令・中都護・前将軍と永安・江州の所在、陳到の統属、督運の後年への区別。"
+    },
+    {
+      "record": "references/url/d8f3c584212529b4530e27d1ef3ca39ec6b22388c4118101d2beea83153419ef",
+      "checked": "法正の蜀郡太守・謀主・尚書令・護軍将軍、擅殺の抑制要求、生前の協働。龐氏交友。"
+    },
+    {
+      "record": "references/url/7a47c7a639a0dc643694cdcc3095f4522184acfd4b9a219c7e9150ca843d6c79",
+      "checked": "曹操の時期別の官爵。207年以前へ丞相・魏王を遡らせない。"
+    },
+    {
+      "record": "references/url/c9c60da528d1392c71e508a6cf4c67d051e9d29984a5d3fc8b77f277d5dd9f9b",
+      "checked": "劉表の荊州支配と袁術の称帝・署任の時期を区別する背景。"
+    },
+    {
+      "record": "references/url/25053f03ab5702fe97168ea6c9c23eceb654b3f40e62422e9b1affdfc11b4909",
+      "checked": "劉璋の益州牧としての招請と降伏、旧臣との関係。"
+    },
+    {
+      "record": "references/url/3be3df10bd4e78a1c5d40d0f9e11a425df7d66b2250bbb320b7fba1964912202",
+      "checked": "楊顒の分任の諫言。詳年を確定せず、細務関与を一律の史実違反にしない。"
+    }
+  ],
+  "review": "scenes/office-review.md",
+  "scope": "全十二章108場面、ideasの全十二章・終章・全体構想。史実の不整合と、職務の規模・関与理由の不足を区別。",
+  "changes": "全十二章108場面の官位・職掌を再判定。構想・人物25名と補助人物・場面設計・年表・史料集へ採用案を反映。創作C01〜C12を台帳化。",
+  "limits": "公開電子翻刻の関係記事を確認。刊本校勘・官制の全面復元は未実施。"
+}
