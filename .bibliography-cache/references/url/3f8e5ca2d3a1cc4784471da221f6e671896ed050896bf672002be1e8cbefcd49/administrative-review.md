@@ -4,4 +4,4 @@
 
 董和の並署府事、董允の宮省の補佐を確認。後世の人物評から特定の会話を史実にしない。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

@@ -25,13 +25,13 @@
     "bibtex": ""
   },
   "verification": {
-    "method": "維基文庫の電子本文を閲覧し、TIMELINE.md の関連する編年・改元を照合。刊本間の校勘、旧暦から西暦への日単位の換算は未実施。",
+    "method": "維基文庫の電子本文を閲覧し、docs/timeline/README.md の関連する編年・改元を照合。刊本間の校勘、旧暦から西暦への日単位の換算は未実施。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷03"
     ],
     "confidence": "medium"
   },
   "related_documents": [
-    "TIMELINE.md"
+    "docs/timeline/README.md"
   ]
 }

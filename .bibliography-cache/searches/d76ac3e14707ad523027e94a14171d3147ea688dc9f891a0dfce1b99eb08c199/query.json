@@ -1,6 +1,6 @@
 {
-  "original_query": "IDEA.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
-  "normalized_query": "IDEA.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
+  "original_query": "docs/ideas/README.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
+  "normalized_query": "docs/ideas/README.md 不知所言 諸葛亮 出師表 託孤 趙雲別伝 法正 李厳 蜀科 諸葛玄 三顧",
   "language": [
     "ja",
     "zh"

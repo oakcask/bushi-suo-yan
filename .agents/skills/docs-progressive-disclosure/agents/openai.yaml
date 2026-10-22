@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Inputs Organization"
+  short_description: "Organize plans, scenes, sources, voices, and timelines for focused reading"
+  default_prompt: "Use $docs-progressive-disclosure to organize this novel's writing inputs and update routes under docs/."

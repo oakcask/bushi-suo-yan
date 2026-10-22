@@ -62,22 +62,22 @@
       "checked": "23〜25頁の都護等の序列と職掌確定の限界。公開PDFを再閲覧。"
     }
   ],
-  "review": "scenes/historical-review.md",
+  "review": "docs/scenes/historical-review.md",
   "changed_designs": [
-    "scenes/chapter-04.md",
-    "scenes/chapter-08.md",
-    "scenes/chapter-09.md",
-    "scenes/chapter-12.md"
+    "docs/scenes/chapter-04.md",
+    "docs/scenes/chapter-08.md",
+    "docs/scenes/chapter-09.md",
+    "docs/scenes/chapter-12.md"
   ],
   "unchanged_designs": [
-    "scenes/chapter-01.md",
-    "scenes/chapter-02.md",
-    "scenes/chapter-03.md",
-    "scenes/chapter-05.md",
-    "scenes/chapter-06.md",
-    "scenes/chapter-07.md",
-    "scenes/chapter-10.md",
-    "scenes/chapter-11.md"
+    "docs/scenes/chapter-01.md",
+    "docs/scenes/chapter-02.md",
+    "docs/scenes/chapter-03.md",
+    "docs/scenes/chapter-05.md",
+    "docs/scenes/chapter-06.md",
+    "docs/scenes/chapter-07.md",
+    "docs/scenes/chapter-10.md",
+    "docs/scenes/chapter-11.md"
   ],
   "scope": "官職・所在・授権・判断と実行の分担・不在時の連絡。既存修正を含めて点検。",
   "limits": "電子翻刻と研究論文の関係箇所を確認。刊本校勘と制度全体の復元は未実施。相談・申し送り・個別配分の手順は創作。"

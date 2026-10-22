@@ -4,4 +4,4 @@
 
 李厳の222年尚書令、223年中都護、226年江州移屯と陳到の統属を確認。統内外軍事の具体的範囲は未確定。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

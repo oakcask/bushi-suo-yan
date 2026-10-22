@@ -1,6 +1,6 @@
 {
   "title": "ideas の未収録人物に関する吉川三国志の口調調査",
-  "document": "VOICES.md",
+  "document": "docs/voices/README.md",
   "accessed_at": "2026-10-18",
   "recorded_at": "2026-10-18T09:09:21Z",
   "method": "同日取得済みの青空文庫版全十二ファイルを再利用。名・字・外字の説明を検索し、該当箇所と前後を読んで発言者を確認。直接話法・共同発言・書簡・他者評価・地の文を区別。",
@@ -74,13 +74,13 @@
         "幼宰"
       ],
       "idea_files": [
-        "ideas/chapter-03.md"
+        "docs/ideas/chapter-03.md"
       ],
       "result": "直接話法未確認",
       "relevant_work_ids": [
         "52417"
       ],
-      "document": "characters/董和.md"
+      "document": "docs/characters/董和.md"
     },
     {
       "name": "黄権",
@@ -90,7 +90,7 @@
         "公衡"
       ],
       "idea_files": [
-        "ideas/chapter-07.md"
+        "docs/ideas/chapter-07.md"
       ],
       "result": "個人の会話を引用",
       "relevant_work_ids": [
@@ -98,7 +98,7 @@
         "52417",
         "52418"
       ],
-      "document": "characters/黄権.md"
+      "document": "docs/characters/黄権.md"
     },
     {
       "name": "劉巴",
@@ -108,13 +108,13 @@
         "子初"
       ],
       "idea_files": [
-        "ideas/chapter-07.md"
+        "docs/ideas/chapter-07.md"
       ],
       "result": "個人の会話を引用",
       "relevant_work_ids": [
         "52417"
       ],
-      "document": "characters/劉巴.md"
+      "document": "docs/characters/劉巴.md"
     },
     {
       "name": "董允",
@@ -123,14 +123,14 @@
         "休昭"
       ],
       "idea_files": [
-        "ideas/chapter-08.md"
+        "docs/ideas/chapter-08.md"
       ],
       "result": "杜瓊との共同発言を引用。個人には割り当てない",
       "relevant_work_ids": [
         "52418",
         "52420"
       ],
-      "document": "characters/董允.md"
+      "document": "docs/characters/董允.md"
     },
     {
       "name": "郭攸之",
@@ -139,13 +139,13 @@
         "攸之"
       ],
       "idea_files": [
-        "ideas/chapter-08.md"
+        "docs/ideas/chapter-08.md"
       ],
       "result": "直接話法未確認。出師表の他者評価と人事に登場",
       "relevant_work_ids": [
         "52418"
       ],
-      "document": "characters/郭攸之.md"
+      "document": "docs/characters/郭攸之.md"
     },
     {
       "name": "費禕",
@@ -156,7 +156,7 @@
         "ころもへん＋韋"
       ],
       "idea_files": [
-        "ideas/chapter-08.md"
+        "docs/ideas/chapter-08.md"
       ],
       "result": "外字を含む名を前後の文脈で確認。個人の会話を引用",
       "relevant_work_ids": [
@@ -164,7 +164,7 @@
         "52419",
         "52420"
       ],
-      "document": "characters/費禕.md"
+      "document": "docs/characters/費禕.md"
     },
     {
       "name": "諸葛玄",
@@ -175,13 +175,13 @@
         "玄"
       ],
       "idea_files": [
-        "ideas/chapter-10.md"
+        "docs/ideas/chapter-10.md"
       ],
       "result": "個人の会話未確認。任命の台詞は劉表、太守争いの括弧は要約",
       "relevant_work_ids": [
         "52414"
       ],
-      "document": "characters/諸葛玄.md"
+      "document": "docs/characters/諸葛玄.md"
     },
     {
       "name": "崔州平",
@@ -190,13 +190,13 @@
         "州平"
       ],
       "idea_files": [
-        "ideas/chapter-11.md"
+        "docs/ideas/chapter-11.md"
       ],
       "result": "個人の会話を引用",
       "relevant_work_ids": [
         "52414"
       ],
-      "document": "characters/崔州平.md"
+      "document": "docs/characters/崔州平.md"
     },
     {
       "name": "石韜",
@@ -206,13 +206,13 @@
         "石廣元"
       ],
       "idea_files": [
-        "ideas/chapter-11.md"
+        "docs/ideas/chapter-11.md"
       ],
       "result": "石広元と呼ばれる場面から個人の会話を引用",
       "relevant_work_ids": [
         "52414"
       ],
-      "document": "characters/石韜.md"
+      "document": "docs/characters/石韜.md"
     },
     {
       "name": "孟建",
@@ -222,13 +222,13 @@
         "公威"
       ],
       "idea_files": [
-        "ideas/chapter-11.md"
+        "docs/ideas/chapter-11.md"
       ],
       "result": "個人の会話を引用",
       "relevant_work_ids": [
         "52414"
       ],
-      "document": "characters/孟建.md"
+      "document": "docs/characters/孟建.md"
     },
     {
       "name": "曹操",
@@ -237,13 +237,13 @@
         "孟徳"
       ],
       "idea_files": [
-        "ideas/chapter-11.md"
+        "docs/ideas/chapter-11.md"
       ],
       "result": "背景人物として会話を補足",
       "relevant_work_ids": [
         "52413"
       ],
-      "document": "characters/曹操.md"
+      "document": "docs/characters/曹操.md"
     },
     {
       "name": "劉表",
@@ -252,14 +252,14 @@
         "刘表"
       ],
       "idea_files": [
-        "ideas/chapter-10.md",
-        "ideas/chapter-11.md"
+        "docs/ideas/chapter-10.md",
+        "docs/ideas/chapter-11.md"
       ],
       "result": "背景人物として会話を補足",
       "relevant_work_ids": [
         "52414"
       ],
-      "document": "characters/劉表.md"
+      "document": "docs/characters/劉表.md"
     },
     {
       "name": "劉璋",
@@ -268,13 +268,13 @@
         "刘璋"
       ],
       "idea_files": [
-        "ideas/chapter-07.md"
+        "docs/ideas/chapter-07.md"
       ],
       "result": "背景人物として会話を補足",
       "relevant_work_ids": [
         "52416"
       ],
-      "document": "characters/劉璋.md"
+      "document": "docs/characters/劉璋.md"
     },
     {
       "name": "袁術",
@@ -283,24 +283,24 @@
         "袁术"
       ],
       "idea_files": [
-        "ideas/chapter-10.md"
+        "docs/ideas/chapter-10.md"
       ],
       "result": "背景人物として称帝後の会話を補足。諸葛玄任命の時期とは区別",
       "relevant_work_ids": [
         "52413"
       ],
-      "document": "characters/袁術.md"
+      "document": "docs/characters/袁術.md"
     },
     {
       "name": "架空の古参従者",
       "search_terms": [],
       "idea_files": [
-        "ideas/chapter-10.md"
+        "docs/ideas/chapter-10.md"
       ],
       "result": "本作独自の人物で対応する用例なし",
       "relevant_work_ids": [],
-      "document": "characters/架空の古参従者.md"
+      "document": "docs/characters/蕭定.md"
     }
   ],
-  "character_index": "characters/README.md"
+  "character_index": "docs/characters/README.md"
 }

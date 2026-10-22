@@ -25,20 +25,20 @@
     "references/url/db8f960964758a009ddad17052c33ee031791acb5cf69764ce8b1f7a2b81c986"
   ],
   "designs": [
-    "scenes/chapter-01.md",
-    "scenes/chapter-02.md",
-    "scenes/chapter-03.md",
-    "scenes/chapter-04.md",
-    "scenes/chapter-05.md",
-    "scenes/chapter-06.md",
-    "scenes/chapter-07.md",
-    "scenes/chapter-08.md",
-    "scenes/chapter-09.md",
-    "scenes/chapter-10.md",
-    "scenes/chapter-11.md",
-    "scenes/chapter-12.md"
+    "docs/scenes/chapter-01.md",
+    "docs/scenes/chapter-02.md",
+    "docs/scenes/chapter-03.md",
+    "docs/scenes/chapter-04.md",
+    "docs/scenes/chapter-05.md",
+    "docs/scenes/chapter-06.md",
+    "docs/scenes/chapter-07.md",
+    "docs/scenes/chapter-08.md",
+    "docs/scenes/chapter-09.md",
+    "docs/scenes/chapter-10.md",
+    "docs/scenes/chapter-11.md",
+    "docs/scenes/chapter-12.md"
   ],
-  "review": "scenes/historical-review.md",
+  "review": "docs/scenes/historical-review.md",
   "scope": "年代・所在地・役職・史料と創作の区別、および文書、輸送、衣食住、農事、季節。",
   "limits": "公開電子翻刻と公式解説の確認。刊本校勘、考古資料の原物実見、蜀の行政様式の復元は未実施。徐州出発は作者指定の創作設定として保持。"
 }

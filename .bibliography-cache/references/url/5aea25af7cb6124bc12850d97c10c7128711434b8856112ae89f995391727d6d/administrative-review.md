@@ -4,4 +4,4 @@
 
 208年の趙雲の見聞と227年の随行を確認。架空の照会や装具の扱いから全軍兵站の担当を新設しない。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

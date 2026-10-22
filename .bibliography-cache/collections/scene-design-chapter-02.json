@@ -7,6 +7,6 @@
     "references/url/5aea25af7cb6124bc12850d97c10c7128711434b8856112ae89f995391727d6d"
   ],
   "scope": "巻32の集団形成と流転、巻35の魚水と夏口、巻36の関張と趙雲、裴注の初期経歴",
-  "design": "scenes/chapter-02.md",
+  "design": "docs/scenes/chapter-02.md",
   "limits": "電子翻刻の確認。191年固定、本文と別伝の同一視を避け、214年以後の記事を本章に前倒ししない。"
 }

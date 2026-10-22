@@ -1,8 +1,8 @@
 # 執筆用年表の参照史料
 
-確認日：2026-10-18。成果物：[TIMELINE.md](../../TIMELINE.md)。
+確認日：2026-10-18。成果物：[docs/timeline/README.md](../../TIMELINE.md)。
 
-既存キャッシュ・SOURCES.md の確認済み摘録と、新たな帝紀・編年記事の閲覧を併用した。本文の年次、注の異伝、範囲からの推定、構想の創作を区別する。旧暦の日付は西暦日付へ換算していない。
+既存キャッシュ・docs/sources/README.md の確認済み摘録と、新たな帝紀・編年記事の閲覧を併用した。本文の年次、注の異伝、範囲からの推定、構想の創作を区別する。旧暦の日付は西暦日付へ換算していない。
 
 - [三國志/卷01](https://zh.wikisource.org/wiki/三國志/卷01)：[url:7a47c7a639a0dc643694cdcc3095f4522184acfd4b9a219c7e9150ca843d6c79](../references/url/7a47c7a639a0dc643694cdcc3095f4522184acfd4b9a219c7e9150ca843d6c79/metadata.json)
 - [三國志/卷02](https://zh.wikisource.org/wiki/三國志/卷02)：[url:cd3133cc2c42e32c890ceead252000cc75c91b49bc4efe504e94defcaeb603e8](../references/url/cd3133cc2c42e32c890ceead252000cc75c91b49bc4efe504e94defcaeb603e8/metadata.json)

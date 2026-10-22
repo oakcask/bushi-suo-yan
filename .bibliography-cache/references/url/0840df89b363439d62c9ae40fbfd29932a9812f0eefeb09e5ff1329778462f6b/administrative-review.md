@@ -4,4 +4,4 @@
 
 黄権の帰順後の仮偏将軍を確認。架空の軍事連絡は郡県の戸口・租税事務と区別。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

@@ -4,4 +4,4 @@
 
 楊洪への発兵相談と蜀郡太守への表任、張裔の署府事と留府長史、向朗の南征時の留統後事、向寵の宿衛を確認。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

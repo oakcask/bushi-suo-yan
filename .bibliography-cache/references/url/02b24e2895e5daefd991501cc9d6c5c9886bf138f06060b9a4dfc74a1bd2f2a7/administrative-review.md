@@ -4,4 +4,4 @@
 
 227年の張裔と蔣琬による統留府事を確認。蔣琬の後年の長史就任を先取りしない。
 
-場面の修正と留保は scenes/historical-review.md を参照。
+場面の修正と留保は docs/scenes/historical-review.md を参照。

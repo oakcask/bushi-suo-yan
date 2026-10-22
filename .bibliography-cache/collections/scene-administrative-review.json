@@ -14,20 +14,20 @@
     "references/url/dac3ca6bce861af3798eb165cf09770700fca81fb2812c51383abb2d0f6252c4",
     "references/url/9d1a7ec9b8febef98049271bde2e0ed2436482c058dbbf90b502e4c87c039a25"
   ],
-  "review": "scenes/historical-review.md",
+  "review": "docs/scenes/historical-review.md",
   "designs": [
-    "scenes/chapter-01.md",
-    "scenes/chapter-02.md",
-    "scenes/chapter-03.md",
-    "scenes/chapter-04.md",
-    "scenes/chapter-05.md",
-    "scenes/chapter-06.md",
-    "scenes/chapter-07.md",
-    "scenes/chapter-08.md",
-    "scenes/chapter-09.md",
-    "scenes/chapter-10.md",
-    "scenes/chapter-11.md",
-    "scenes/chapter-12.md"
+    "docs/scenes/chapter-01.md",
+    "docs/scenes/chapter-02.md",
+    "docs/scenes/chapter-03.md",
+    "docs/scenes/chapter-04.md",
+    "docs/scenes/chapter-05.md",
+    "docs/scenes/chapter-06.md",
+    "docs/scenes/chapter-07.md",
+    "docs/scenes/chapter-08.md",
+    "docs/scenes/chapter-09.md",
+    "docs/scenes/chapter-10.md",
+    "docs/scenes/chapter-11.md",
+    "docs/scenes/chapter-12.md"
   ],
   "scope": "官職・所在地・判断の根拠・実施者。第一〜十章および第十二章の実務場面を修正。第十一章は現状維持。",
   "limits": "公開電子本文・裴注と研究文献の確認。刊本校勘と蜀の官制・文書規程の全面復元は未実施。通常業務と上位判断の分け方は史料に沿わせた創作上の選択。"

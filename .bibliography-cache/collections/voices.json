@@ -1,162 +1,162 @@
 {
   "title": "不知所言 登場人物口調資料の参考文献",
-  "document": "VOICES.md",
+  "document": "docs/voices/README.md",
   "accessed_at": "2026-10-18",
   "records": [
     {
       "record": "url:707dbf4c5c3f9a8a9310c48341c79dd75621e7d37b3d0d066dffe55f3df57fe7",
       "role": "口調用例",
       "documents": [
-        "characters/関羽.md",
-        "characters/張飛.md",
-        "characters/曹操.md",
-        "characters/袁術.md"
+        "docs/characters/関羽.md",
+        "docs/characters/張飛.md",
+        "docs/characters/曹操.md",
+        "docs/characters/袁術.md"
       ]
     },
     {
       "record": "url:dfbc8a163601e6e95b7a973f1b575f07aaf3a39b6630b01ebfc31c44324a7560",
       "role": "口調用例",
       "documents": [
-        "characters/徐庶.md",
-        "characters/崔州平.md",
-        "characters/石韜.md",
-        "characters/孟建.md",
-        "characters/劉表.md",
-        "characters/諸葛玄.md"
+        "docs/characters/徐庶.md",
+        "docs/characters/崔州平.md",
+        "docs/characters/石韜.md",
+        "docs/characters/孟建.md",
+        "docs/characters/劉表.md",
+        "docs/characters/諸葛玄.md"
       ]
     },
     {
       "record": "url:0c62d2e6422e11765cc7a40222a6ba47aa839d4315e3b91807d65b55ee718e04",
       "role": "口調用例",
       "documents": [
-        "characters/諸葛亮.md",
-        "characters/劉備.md",
-        "characters/張飛.md"
+        "docs/characters/諸葛亮.md",
+        "docs/characters/劉備.md",
+        "docs/characters/張飛.md"
       ]
     },
     {
       "record": "url:40ae28c552527f15e63545cb986eb74ec13c2686a46afc655e40aa3916e93e6d",
       "role": "口調用例",
       "documents": [
-        "characters/法正.md",
-        "characters/龐統.md",
-        "characters/黄権.md",
-        "characters/劉璋.md"
+        "docs/characters/法正.md",
+        "docs/characters/龐統.md",
+        "docs/characters/黄権.md",
+        "docs/characters/劉璋.md"
       ]
     },
     {
       "record": "url:0e1e223184ca1f47650f0b7578970df7c3fea576cfb28308bea3be2a21f4208b",
       "role": "口調用例",
       "documents": [
-        "characters/趙雲.md",
-        "characters/劉巴.md",
-        "characters/董和.md"
+        "docs/characters/趙雲.md",
+        "docs/characters/劉巴.md",
+        "docs/characters/董和.md"
       ]
     },
     {
       "record": "url:29922765f67a688ab4809529d0f5037b233453e9bed47927bf982c9fa38d6f63",
       "role": "口調用例",
       "documents": [
-        "characters/趙雲.md",
-        "characters/劉禅.md",
-        "characters/黄権.md",
-        "characters/費禕.md",
-        "characters/董允.md",
-        "characters/郭攸之.md"
+        "docs/characters/趙雲.md",
+        "docs/characters/劉禅.md",
+        "docs/characters/黄権.md",
+        "docs/characters/費禕.md",
+        "docs/characters/董允.md",
+        "docs/characters/郭攸之.md"
       ]
     },
     {
       "record": "url:7fa757600fc77d49679b49d5131d0aee807f9e5e75cf8d008e3bdae1aff41e15",
       "role": "口調用例",
       "documents": [
-        "characters/李厳.md",
-        "characters/費禕.md"
+        "docs/characters/李厳.md",
+        "docs/characters/費禕.md"
       ]
     },
     {
       "record": "url:4a1f407b3038489e7062a1af85db8d12759f770ee70b04ad370e6fd0a62b11d6",
       "role": "参照理由の背景",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:d1366b0758cfb66a580a24118ecc20e63db2116195db6071fc9d7a956c47cebd",
       "role": "参照理由の背景",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:9e52403c29991b2220682dc5cb67822f0aa781a2a1bd555d9a93b23304509193",
       "role": "追加人物調査の検索範囲",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:6fdaa747b9e50bb7aaf565dfe710fd25e735533b98fe02453b879a8120b67416",
       "role": "追加人物調査の検索範囲",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:c9a18a8603f7086d17373daead54f829b770571170dad6f978fdaa9eacb1e868",
       "role": "追加人物調査の検索範囲",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:2e0ae63825c2b6add1c1f9d96f63c35158e87607934bffb1af6fbab4fd0a9149",
       "role": "追加人物調査の検索範囲",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:cadc7055f686be64a5d044a17c4ab0da0c9650d11e43eade07ffd5cc8756e90a",
       "role": "追加人物調査の検索範囲",
       "documents": [
-        "VOICES.md"
+        "docs/voices/README.md"
       ]
     },
     {
       "record": "url:5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
       "role": "石韜・石広元、孟建・孟公威の名と字の対応",
       "documents": [
-        "characters/石韜.md"
+        "docs/characters/石韜.md"
       ]
     }
   ],
   "documents": [
-    "VOICES.md",
-    "characters/README.md",
-    "characters/諸葛亮.md",
-    "characters/劉備.md",
-    "characters/趙雲.md",
-    "characters/法正.md",
-    "characters/李厳.md",
-    "characters/関羽.md",
-    "characters/張飛.md",
-    "characters/劉禅.md",
-    "characters/徐庶.md",
-    "characters/龐統.md",
-    "characters/黄権.md",
-    "characters/劉巴.md",
-    "characters/費禕.md",
-    "characters/崔州平.md",
-    "characters/石韜.md",
-    "characters/孟建.md",
-    "characters/董允.md",
-    "characters/曹操.md",
-    "characters/劉表.md",
-    "characters/劉璋.md",
-    "characters/袁術.md",
-    "characters/董和.md",
-    "characters/郭攸之.md",
-    "characters/諸葛玄.md",
-    "characters/架空の古参従者.md"
+    "docs/voices/README.md",
+    "docs/characters/README.md",
+    "docs/characters/諸葛亮.md",
+    "docs/characters/劉備.md",
+    "docs/characters/趙雲.md",
+    "docs/characters/法正.md",
+    "docs/characters/李厳.md",
+    "docs/characters/関羽.md",
+    "docs/characters/張飛.md",
+    "docs/characters/劉禅.md",
+    "docs/characters/徐庶.md",
+    "docs/characters/龐統.md",
+    "docs/characters/黄権.md",
+    "docs/characters/劉巴.md",
+    "docs/characters/費禕.md",
+    "docs/characters/崔州平.md",
+    "docs/characters/石韜.md",
+    "docs/characters/孟建.md",
+    "docs/characters/董允.md",
+    "docs/characters/曹操.md",
+    "docs/characters/劉表.md",
+    "docs/characters/劉璋.md",
+    "docs/characters/袁術.md",
+    "docs/characters/董和.md",
+    "docs/characters/郭攸之.md",
+    "docs/characters/諸葛玄.md",
+    "docs/characters/蕭定.md"
   ]
 }
