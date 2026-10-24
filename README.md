@@ -2,6 +2,8 @@
 
 正史三国志を題材にした歴史小説の執筆プロジェクト。
 
+[小説本文](manuscript/README.md)は `manuscript/` に章ごとに格納する。本文の作成・改稿では[本文配置の規則](manuscript/AGENTS.md)に従う。
+
 本文執筆の入力となる構想・場面設計・人物・史料・口調・年表は、[資料の入口](docs/README.md)から目的別に参照する。
 
 資料の追加・分割・移動では[資料整理の方針](docs/reference/documentation-authoring.md)を参照する。
