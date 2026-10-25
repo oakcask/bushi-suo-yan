@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "横山三国志 諸葛亮 孔明 4",
+  "authors": [
+    "kemoxxxxx"
+  ],
+  "year": 2016,
+  "venue": "kemoxxxxxの日記",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://kemoxxxxx.hatenablog.com/entry/2016/02/21/150153",
+  "publisher": "kemoxxxxxの日記",
+  "source_published_at": "2016-02-21",
+  "source_updated_at": null,
+  "accessed_at": "2026-10-24",
+  "fetched_at": "2026-10-24T17:13:40Z",
+  "valid_until": "2027-01-22",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "kemoxxxxx「横山三国志 諸葛亮 孔明 4」kemoxxxxxの日記。https://kemoxxxxx.hatenablog.com/entry/2016/02/21/150153",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "記事本文と掲載コマ画像を確認。",
+    "sources_checked": [
+      "https://kemoxxxxx.hatenablog.com/entry/2016/02/21/150153"
+    ],
+    "confidence": "high"
+  }
+}

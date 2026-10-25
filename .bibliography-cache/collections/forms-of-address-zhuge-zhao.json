@@ -1,0 +1,19 @@
+{
+  "title": "諸葛亮と趙雲の呼称の確認",
+  "accessed_at": "2026-10-25",
+  "fetched_at": "2026-10-24T17:24:16Z",
+  "record": "url:7fa757600fc77d49679b49d5131d0aee807f9e5e75cf8d008e3bdae1aff41e15",
+  "text_url": "https://www.aozora.gr.jp/cards/001562/files/52419_51070.html#midashi1140",
+  "section": "五丈原の巻「馬謖を斬る」一",
+  "method": "既存の書誌キャッシュを参照し、青空文庫本文を新規取得。ルビを除いた検索と該当箇所の前後の読解で話者・相手を確認。",
+  "observations": [
+    "孔明が趙雲を出迎え、将軍と呼びかけて撤退の働きをねぎらう。",
+    "趙雲は恩賞を辞退する返答で孔明を丞相と呼ぶ。"
+  ],
+  "limits": "228年の敗軍帰還後の場面。平時一般の呼称や史実の対面呼称を証明しない。227年以前の出来事として転用しない。",
+  "adoption": "日常の用務でも肩書による敬意を保つのは本作の表現上の選択。呼称の採用判断は docs/voices/forms-of-address.md を参照。",
+  "documents": [
+    "docs/characters/諸葛亮.md",
+    "docs/voices/forms-of-address.md"
+  ]
+}

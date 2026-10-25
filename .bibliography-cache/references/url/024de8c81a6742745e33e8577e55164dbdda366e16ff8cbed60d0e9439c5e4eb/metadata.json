@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志 赤壁の巻",
+  "authors": [
+    "吉川英治"
+  ],
+  "year": null,
+  "venue": "青空文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.aozora.gr.jp/cards/001562/files/52415_51066.html",
+  "publisher": "青空文庫",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-24",
+  "fetched_at": "2026-10-24T17:13:40Z",
+  "valid_until": "2027-01-22",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "吉川英治「三国志 赤壁の巻」青空文庫。https://www.aozora.gr.jp/cards/001562/files/52415_51066.html",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開本文を取得し、ルビを除いて孔明の直接の呼びかけを確認。",
+    "sources_checked": [
+      "https://www.aozora.gr.jp/cards/001562/files/52415_51066.html"
+    ],
+    "confidence": "high"
+  }
+}
