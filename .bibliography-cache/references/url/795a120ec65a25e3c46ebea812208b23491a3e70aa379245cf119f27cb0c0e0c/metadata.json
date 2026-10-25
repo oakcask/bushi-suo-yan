@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志・卷20・曹沖傳",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷20",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-26",
+  "fetched_at": "2026-10-25T16:00:37.082852Z",
+  "valid_until": "2027-04-24",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽、裴松之（注）。三國志・卷20・曹沖傳。https://zh.wikisource.org/wiki/三國志/卷20",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "原典公開本文、または大学書誌・検索抽出による照合。詳細はnotes参照。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷20"
+    ],
+    "confidence": "high"
+  }
+}

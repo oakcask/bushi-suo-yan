@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "資治通鑑考異 巻3",
+  "authors": [
+    "司馬光"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/資治通鑑考異/卷03",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "司馬光『資治通鑑考異 巻3』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/資治通鑑考異/卷03)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "accessed_at": "2026-10-26",
+  "fetched_at": "2026-10-25T17:22:57.761104Z",
+  "valid_until": "2027-04-24",
+  "freshness_policy": "scholarly-default",
+  "verification": {
+    "method": "公開電子原文の関係記事を確認。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/資治通鑑考異/卷03"
+    ],
+    "confidence": "high"
+  }
+}

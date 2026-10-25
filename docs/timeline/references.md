@@ -22,5 +22,9 @@
 - 同書 [巻36・関張馬黄趙伝](https://zh.wikisource.org/wiki/三國志/卷36)、[巻37・龐統法正伝](https://zh.wikisource.org/wiki/三國志/卷37)：古参集団、趙雲の別伝、法正の政治・軍事活動。
 - 同書 [巻38・許麋孫簡伊秦伝](https://zh.wikisource.org/wiki/三國志/卷38)、[巻39・董劉馬陳董呂伝](https://zh.wikisource.org/wiki/三國志/卷39)、[巻40・劉彭廖李劉魏楊伝](https://zh.wikisource.org/wiki/三國志/卷40)：蜀科、董和・劉巴・董允、李厳の経歴と書簡。
 - 同書 [巻41・霍王向張楊費伝](https://zh.wikisource.org/wiki/三國志/卷41)、[巻42・杜周杜許孟来尹李譙郤伝](https://zh.wikisource.org/wiki/三國志/卷42)、[巻43・黄李呂馬王張伝](https://zh.wikisource.org/wiki/三國志/卷43)、[巻44・蔣琬費禕姜維伝](https://zh.wikisource.org/wiki/三國志/卷44)：後方行政、劉禅への評価、黄権・李恢、宮中人事。
+- 同書 [巻46・孫策伝](https://zh.wikisource.org/wiki/三國志/卷46)、[巻49・劉繇伝](https://zh.wikisource.org/wiki/三國志/卷49)：孫策の江東進出、劉繇の豫章退避、朱皓・笮融・諸葛玄の紛争。197年夏の対袁術討伐の詔を、それ以前の玄の紛争へ前倒ししない。S28参照。
 - 同書 [巻47・呉主伝](https://zh.wikisource.org/wiki/三國志/卷47)：荊州争奪、関羽の最期、黄武紀年と孫権政権。蜀側との年次・戦役叙述の差を照合する。
+- 范曄『後漢書』[巻74下・劉表伝](https://zh.wikisource.org/wiki/後漢書/卷74下#劉表)、[巻75・袁術伝](https://zh.wikisource.org/wiki/後漢書/卷75#袁術)：劉表の190年赴任、袁術の南陽支配と上奏の記事。S28参照。
+- 司馬光『資治通鑑』[巻61](https://zh.wikisource.org/wiki/資治通鑑/卷061)、『資治通鑑考異』[巻3](https://zh.wikisource.org/wiki/資治通鑑考異/卷03)：195年の劉繇敗走と玄をめぐる紛争の編年、玄の任用者に関する史料選択。独立した同時代証言と数えない。S28参照。
+- 酈道元『水経注』[巻39・贛水](https://zh.wikisource.org/wiki/水經注/39#贛水)：南昌・彭蠡・長江の水系。後漢末の特定の赴任路・水位・所要日数を確定しない。S28参照。
 - 常璩『華陽国志』[巻7・劉後主志](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07)：224年の政務、226年の江州移屯、227年二月の漢中出屯。正史本文と同一の史料層とはしない。

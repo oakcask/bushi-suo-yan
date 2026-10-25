@@ -1,0 +1,21 @@
+{
+  "cache_schema": "bibliography-cache/collection-v1",
+  "title": "諸葛玄の赴任年代・豫章の紛争の出典",
+  "records": [
+    "url:8d384f1a41ee90254123bfd354c967664786664a080219287c928633ab519f09",
+    "url:03f1876c540266ebe38407725c9e4e3d78b7949426a4eb3a1ad1428257d248a6",
+    "url:7a47c7a639a0dc643694cdcc3095f4522184acfd4b9a219c7e9150ca843d6c79",
+    "url:c9c60da528d1392c71e508a6cf4c67d051e9d29984a5d3fc8b77f277d5dd9f9b",
+    "url:5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+    "url:33ed054c5d124fe8d31b453bf134cc6b7029fb0ab466b4dc1ada1c795036b6b1",
+    "url:c0883d3feb936414512d16b0256f2f4d859202c5b01bb7ecb6264640bbb2404c",
+    "url:284cf015ce682367cdce61ed134c435f855fdd7642afb3ef53efa8946f1095c0",
+    "url:faf913712d416d56e259f85ae78883d9e58ff2d34afa0745d7a1d2e40d46bc49",
+    "url:0afed614c27ed627db83ab4d0be7f6ffa6f32c55926f1884868fd0f4562193a7"
+  ],
+  "scope": "電子原文の書誌・確認内容。採用する史料解釈はdocs/sources/s28.md、作中編年はdocs/timeline/fiction.mdを参照。",
+  "creative_reference_status": {
+    "陳舜臣": "該当作品・箇所未確認。検証済みの出典として登録しない。"
+  },
+  "accessed_at": "2026-10-26"
+}

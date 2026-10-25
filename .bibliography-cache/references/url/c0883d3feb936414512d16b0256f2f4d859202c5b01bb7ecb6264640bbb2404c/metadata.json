@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷四十九 劉繇太史慈士燮傳",
+  "authors": [
+    "陳壽",
+    "裴松之"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷49",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽・裴松之『三國志 卷四十九 劉繇太史慈士燮傳』。https://zh.wikisource.org/wiki/三國志/卷49",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子本文の該当段落を閲覧。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷49"
+    ],
+    "confidence": "high"
+  },
+  "accessed_at": "2026-10-26",
+  "fetched_at": "2026-10-25T16:11:23.431941Z",
+  "valid_until": "2027-04-24"
+}

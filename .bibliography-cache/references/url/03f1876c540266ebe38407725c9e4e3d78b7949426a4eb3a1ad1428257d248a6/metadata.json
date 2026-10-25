@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "後漢書 巻75 袁術伝",
+  "authors": [
+    "范曄"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "范曄『後漢書 巻75 袁術伝』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/後漢書/卷75)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "accessed_at": "2026-10-26",
+  "fetched_at": "2026-10-25T17:30:02.871883Z",
+  "valid_until": "2027-04-24",
+  "freshness_policy": "scholarly-default",
+  "verification": {
+    "method": "会話内で取得した公開電子原文と関係記事を照合。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/後漢書/卷75"
+    ],
+    "confidence": "high"
+  }
+}
