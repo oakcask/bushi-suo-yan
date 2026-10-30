@@ -1,0 +1,39 @@
+{
+  "title": "官署の分任を用いた六件の場面設計の改定の参照史料",
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-30T18:37:45.687493+00:00",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "scholarly-default",
+  "records": [
+    {
+      "record": "references/url/c2973f190256e45003e0a68120838747af1f827a01f04decf1b544cb94aed108",
+      "checked": "太尉府の長史・掾史・令史の分任。蜀の各曹・員数をそのまま実証しない。"
+    },
+    {
+      "record": "references/url/90a5267eb47a9ca7585723591988df4779012ab7ccc465561f5357cd6b35a463",
+      "checked": "侍中・黄門侍郎の近侍と顧問、尚書令の奏下文書の職務を比較。"
+    },
+    {
+      "record": "references/url/22859f1c9e05033066af9c656502ea1708e633e6e317b3534f55db4151d9d089",
+      "checked": "郡太守と県令長・県丞・県尉、郷・里等の役賦と調査・報告の分任を比較。"
+    },
+    {
+      "record": "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "checked": "楊洪の発兵相談、黄元討伐時の太子への啓、留府人事。"
+    },
+    {
+      "record": "references/url/3f8e5ca2d3a1cc4784471da221f6e671896ed050896bf672002be1e8cbefcd49",
+      "checked": "陳震の尚書・尚書令への異動、董允の献納と匡救、董和の並署府事。"
+    },
+    {
+      "record": "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "checked": "楊儀の225年参軍・227年随行・230年長史を区別。李厳の官歴と後年の督運を区別。"
+    },
+    {
+      "record": "references/url/0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "checked": "李恢による軍資補充と軍還後の再反乱。守備と徴発の具体年を推定しすぎない。"
+    }
+  ],
+  "source_item": "docs/sources/s33.md",
+  "limits": "三国志の任官・行為を第一の根拠とし、後漢百官志を比較材料として事務を補う。蜀の全国的決裁規程・全曹・員数を復元したものではない。"
+}

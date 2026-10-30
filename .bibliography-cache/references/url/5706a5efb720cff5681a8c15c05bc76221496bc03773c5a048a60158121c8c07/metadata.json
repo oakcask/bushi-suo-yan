@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-26",
-  "fetched_at": "2026-10-25T16:11:23.431941Z",
-  "valid_until": "2027-04-24",
+  "accessed_at": "2026-10-30",
+  "fetched_at": "2026-10-30T18:12:01.524240+00:00",
+  "valid_until": "2027-04-28",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻35、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷35)（確認：2026-10-23）。",
@@ -32,5 +32,10 @@
     "confidence": "high"
   },
   "chapter_title_checked_at": "2026-10-21",
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "manuscript_duties_review": {
+    "checked_at": "2026-10-30",
+    "scope": "定蜀後の署左将軍府事、221年の丞相・録尚書事、後主期の開府と政務集中を区別。",
+    "limits": "公開電子翻刻の関係記事を確認。刊本校勘や蜀漢の決裁規程の全面復元ではない。"
+  }
 }

@@ -5,3 +5,10 @@
 * 現在の日付を構想、人物設定、世界設定、場面設計資料にログとして残さないようにしてください。
 * 本文執筆の入力資料は `docs/` に置き、[資料の入口](docs/README.md)から必要な章・主題を選んで参照してください。
 * 資料の追加・分割・移動・統合では、[資料整理の方針](docs/reference/documentation-authoring.md)に従って索引と参照先を更新してください。
+
+作業に応じて次のスキルを使用してください。
+
+* [bibliography-fetch](.agents/skills/bibliography-fetch/SKILL.md): 文献・史料・出典・引用情報を検索・確認するとき。
+* [bibliography-cache](.agents/skills/bibliography-cache/SKILL.md): 書誌キャッシュを作成・更新・確認・正規化・検証するとき。
+* [docs-progressive-disclosure](.agents/skills/docs-progressive-disclosure/SKILL.md): `docs/` の資料を追加・移動・分割・統合したり、参照経路を変更したりするとき。通常の文章修正は対象外です。
+* [repo-guardrails](.agents/skills/repo-guardrails/SKILL.md): `AGENTS.md`、プロジェクト内スキル、検証スクリプトを追加・改訂・レビューするとき。

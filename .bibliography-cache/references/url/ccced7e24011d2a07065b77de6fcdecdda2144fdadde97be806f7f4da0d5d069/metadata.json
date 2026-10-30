@@ -15,12 +15,12 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-23",
-  "fetched_at": "2026-10-22T16:25:23.165305Z",
-  "valid_until": "2027-04-21",
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-30T18:37:45.687493+00:00",
+  "valid_until": "2027-04-29",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志』巻40、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷40)（確認：2026-10-23）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻40、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷40)（確認：2026-10-31）。",
     "apa": "",
     "bibtex": ""
   },
@@ -45,5 +45,15 @@
     "郭攸之：演長（廖立伝の「中郎郭演長」）"
   ],
   "chapter_title_checked_at": "2026-10-21",
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "manuscript_duties_review": {
+    "checked_at": "2026-10-30",
+    "scope": "李厳の中都護・前将軍・江州移屯、楊儀の225年参軍・227年漢中随行と後年の籌度糧穀を区別。",
+    "limits": "公開電子翻刻の関係記事を確認。刊本校勘や蜀漢の決裁規程の全面復元ではない。"
+  },
+  "scene_revision_verification": {
+    "checked_at": "2026-10-31",
+    "scope": "楊儀の225年参軍・227年随行・230年長史を区別。李厳の官歴と後年の督運を区別。",
+    "limits": "公開電子本文、刊本校勘なし。個別案件は創作としてdocsへ記録。"
+  }
 }

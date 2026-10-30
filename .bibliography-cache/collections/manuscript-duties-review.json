@@ -1,0 +1,47 @@
+{
+  "title": "manuscript-1 本文と場面設計の職務・権限点検",
+  "accessed_at": "2026-10-30",
+  "fetched_at": "2026-10-30T18:12:01.524240+00:00",
+  "valid_until": "2027-04-28",
+  "freshness_policy": "scholarly-default",
+  "records": [
+    {
+      "record": "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "checked": "張裔・蔣琬の留府、向朗の随行、楊洪への張裔人選相談、223年黄元討伐。"
+    },
+    {
+      "record": "references/url/3f8e5ca2d3a1cc4784471da221f6e671896ed050896bf672002be1e8cbefcd49",
+      "checked": "董允の献納・匡救、費禕の参軍異動。呂乂の徴兵・督農は年次の限界を保つ。"
+    },
+    {
+      "record": "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "checked": "李厳の中都護・前将軍・江州移屯、楊儀の225年参軍・227年漢中随行と後年の籌度糧穀を区別。"
+    },
+    {
+      "record": "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "checked": "定蜀後の署左将軍府事、221年の丞相・録尚書事、後主期の開府と政務集中を区別。"
+    },
+    {
+      "record": "references/url/b0c1bf34ad4d79403d148a305cd936526801681d62220746d60983922088fd51",
+      "checked": "劉備の左将軍任官と、敗走・再集結を官制不在と同一視できないこと。"
+    },
+    {
+      "record": "references/url/346fc8c66f9eba32908edde8dc3831dfc3e03dbf6824d52bad8302b8a4ea1175",
+      "checked": "223年南中叛乱と、227年三月の詔に記される軍事授権。"
+    },
+    {
+      "record": "references/url/02b24e2895e5daefd991501cc9d6c5c9886bf138f06060b9a4dfc74a1bd2f2a7",
+      "checked": "蔣琬の東曹掾から参軍・統留府事への経歴。"
+    }
+  ],
+  "scope": "全十二章の職務描写と対応する場面設計。本文・設計の改稿は行っていない。",
+  "findings": [
+    "C01は府内配置として可能だが、留府首脳から丞相へ上げるべき対立と判断の粒度が未設定。",
+    "第二章の兵籍・制度皆無という断定は、敗走による記録の散逸と区別が必要。",
+    "第八章の宮中官、第九章の李厳を一般的な軍資調整係として描くと、独自の職責と地位が薄れる。",
+    "第九章の一割専決基準、第十二章の交替・屯田・漢中からの折返しは、追加された創作の制度と実行可能性の点検が必要。"
+  ],
+  "limits": "個別の人員案・軍資案・面会・決裁手続は創作であり、引用巻の官職記事によって実証されない。",
+  "review_stage": "資料改定前の問題抽出。現行の採用設定を記す資料ではない。",
+  "related_source_collection": "office-scene-revision.json"
+}

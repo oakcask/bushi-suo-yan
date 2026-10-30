@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "後漢書 志第二十六 百官三",
+  "authors": [
+    "司馬彪（志）",
+    "劉昭（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/後漢書/卷116",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-30T18:37:45.687493+00:00",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "司馬彪志・劉昭注『後漢書 志第二十六 百官三』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/後漢書/卷116)（確認：2026-10-31）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の関係箇所を確認。本文と本注・劉昭注を区別し、蜀漢官制の全面復元には用いない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/後漢書/卷116"
+    ],
+    "confidence": "high"
+  }
+}

@@ -15,12 +15,12 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-23",
-  "fetched_at": "2026-10-22T16:25:23.165305Z",
-  "valid_until": "2027-04-21",
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-30T18:37:45.687493+00:00",
+  "valid_until": "2027-04-29",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志』巻43、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷43)（確認：2026-10-23）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻43、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷43)（確認：2026-10-31）。",
     "apa": "",
     "bibtex": ""
   },
@@ -31,5 +31,10 @@
     ],
     "confidence": "high"
   },
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "scene_revision_verification": {
+    "checked_at": "2026-10-31",
+    "scope": "李恢による軍資補充と軍還後の再反乱。守備と徴発の具体年を推定しすぎない。",
+    "limits": "公開電子本文、刊本校勘なし。個別案件は創作としてdocsへ記録。"
+  }
 }

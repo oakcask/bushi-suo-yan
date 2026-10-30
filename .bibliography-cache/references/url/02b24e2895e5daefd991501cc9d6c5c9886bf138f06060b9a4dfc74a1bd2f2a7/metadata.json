@@ -15,12 +15,12 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-23",
-  "fetched_at": "2026-10-22T16:25:23.165305Z",
-  "valid_until": "2027-04-21",
+  "accessed_at": "2026-10-30",
+  "fetched_at": "2026-10-30T18:12:01.524240+00:00",
+  "valid_until": "2027-04-28",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志』巻44、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷44)（確認：2026-10-23）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻44、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷44)（確認：2026-10-30）。",
     "apa": "",
     "bibtex": ""
   },
@@ -40,5 +40,10 @@
   "courtesy_names_sections": [
     "費禕：文偉（費禕伝）"
   ],
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "manuscript_duties_review": {
+    "checked_at": "2026-10-30",
+    "scope": "蔣琬の東曹掾から参軍・統留府事への経歴。",
+    "limits": "公開電子翻刻の関係記事を確認。刊本校勘や蜀漢の決裁規程の全面復元ではない。"
+  }
 }
