@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-26",
-  "fetched_at": "2026-10-25T16:00:37.082852Z",
-  "valid_until": "2027-04-24",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-10-31T17:37:28.060210+00:00",
+  "valid_until": "2027-04-30",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽、裴松之（注）。三國志・卷36・關羽傳。https://zh.wikisource.org/wiki/三國志/卷36",
@@ -30,5 +30,9 @@
       "https://zh.wikisource.org/wiki/三國志/卷36"
     ],
     "confidence": "high"
+  },
+  "epilogue_verification": {
+    "scope": "趙雲伝本文の建興五年の漢中随行と翌年の鄧芝との別行動を再確認。",
+    "limits": "公開電子本文の照合。刊本校勘ではない。"
   }
 }

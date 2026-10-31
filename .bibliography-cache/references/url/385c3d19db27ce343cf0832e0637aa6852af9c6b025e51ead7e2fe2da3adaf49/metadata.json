@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "新重庆·老地名丨奉节——永安",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://mzj.cq.gov.cn/sy_218/bmdt/mzyw/202410/t20241010_13692445.html",
+  "publisher": "重庆市民政局",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T19:12:09Z",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "[新重庆·老地名丨奉节——永安](https://mzj.cq.gov.cn/sy_218/bmdt/mzyw/202410/t20241010_13692445.html)（重庆市民政局）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開本文・検索抽出本文を確認。取得制限と解釈の区別はnotes参照",
+    "sources_checked": [
+      "https://mzj.cq.gov.cn/sy_218/bmdt/mzyw/202410/t20241010_13692445.html"
+    ],
+    "confidence": "medium"
+  }
+}

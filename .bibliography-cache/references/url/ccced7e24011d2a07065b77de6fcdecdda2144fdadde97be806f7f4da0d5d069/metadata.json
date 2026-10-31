@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-31",
-  "fetched_at": "2026-10-30T18:37:45.687493+00:00",
-  "valid_until": "2027-04-29",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-10-31T21:23:13.218087+00:00",
+  "valid_until": "2027-04-30",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻40、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷40)（確認：2026-10-31）。",
@@ -55,5 +55,15 @@
     "checked_at": "2026-10-31",
     "scope": "楊儀の225年参軍・227年随行・230年長史を区別。李厳の官歴と後年の督運を区別。",
     "limits": "公開電子本文、刊本校勘なし。個別案件は創作としてdocsへ記録。"
+  },
+  "epilogue_verification": {
+    "scope": "魏延伝本文の建興五年の督前部任用、楊儀伝本文の同年の漢中随行を再確認。",
+    "limits": "公開電子本文の照合。刊本校勘ではない。"
+  },
+  "authority_revision_verification": {
+    "checked_at": "2026-11-01",
+    "scope": "李厳の犍為太守時代の郡兵による討伐、尚書令から共同受託・中都護への任務の変化、永安留鎮・江州移屯と陳到の統属を再照合。",
+    "limits": "公開電子翻刻の確認。個別の甲の配分・傷兵後送・府務分担・儀礼の選択は本作の創作であり、全国的な専決規程の復元ではない。",
+    "interpretation_source": "docs/sources/s31.md#受任の範囲と決裁"
   }
 }

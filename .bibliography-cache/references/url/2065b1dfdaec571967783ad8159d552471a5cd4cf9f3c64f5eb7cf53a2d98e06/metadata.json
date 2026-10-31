@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "乾隆夔州府志：夔州府翼軫輿地圖",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.shidianguji.com/book/7502426976049692687/chapter/1lhqei9irmq02",
+  "publisher": "識典古籍",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T18:59:26Z",
+  "valid_until": "2027-01-29",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[乾隆夔州府志：夔州府翼軫輿地圖](https://www.shidianguji.com/book/7502426976049692687/chapter/1lhqei9irmq02)（識典古籍）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開ウェブ本文または検索抽出本文を確認。取得制限はnotesに記載。",
+    "sources_checked": [
+      "https://www.shidianguji.com/book/7502426976049692687/chapter/1lhqei9irmq02"
+    ],
+    "confidence": "medium"
+  }
+}

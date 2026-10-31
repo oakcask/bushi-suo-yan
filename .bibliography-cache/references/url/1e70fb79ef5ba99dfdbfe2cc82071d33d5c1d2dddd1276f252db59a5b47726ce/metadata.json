@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "重庆市奉节县永安镇墓群M99发掘收获",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.cqkaogu.cn/web/article/1420169638618824704/web/content_1420169638618824704.html",
+  "publisher": "重庆考古",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T19:12:09Z",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "[重庆市奉节县永安镇墓群M99发掘收获](https://www.cqkaogu.cn/web/article/1420169638618824704/web/content_1420169638618824704.html)（重庆考古）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開本文・検索抽出本文を確認。取得制限と解釈の区別はnotes参照",
+    "sources_checked": [
+      "https://www.cqkaogu.cn/web/article/1420169638618824704/web/content_1420169638618824704.html"
+    ],
+    "confidence": "medium"
+  }
+}

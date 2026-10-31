@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "中国甲冑史の概説・51頁（正式題名未確認）",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.dpm.org.cn/Uploads/File/pdf/ed/9a/26/ed9a263a82762a10d59b0efebd9952ab.pdf",
+  "publisher": "故宮博物院",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T18:04:19Z",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "故宮博物院「中国甲冑史の概説・51頁（正式題名未確認）」。https://www.dpm.org.cn/Uploads/File/pdf/ed/9a/26/ed9a263a82762a10d59b0efebd9952ab.pdf",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式サイトの検索索引とPDF本文の照合。正式題名未確認のものはその旨を明記。",
+    "sources_checked": [
+      "https://www.dpm.org.cn/Uploads/File/pdf/ed/9a/26/ed9a263a82762a10d59b0efebd9952ab.pdf"
+    ],
+    "confidence": "medium"
+  }
+}

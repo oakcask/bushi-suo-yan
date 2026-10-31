@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "青瓷武士俑",
+  "authors": [],
+  "year": 2021,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252167.shtml",
+  "publisher": "中国国家博物館",
+  "source_published_at": "2021-11-16",
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T18:06:58Z",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "中国国家博物館「青瓷武士俑」。https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252167.shtml",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式博物館の資料解説を確認",
+    "sources_checked": [
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252167.shtml"
+    ],
+    "confidence": "high"
+  }
+}

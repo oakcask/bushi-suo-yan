@@ -29,7 +29,7 @@
 
 ## 終章
 
-- [終章　諸軍を率いて祁山を攻む](epilogue.md)
+- [終章　諸軍を率いて祁山を攻む](epilogue.md) · [場面設計](../scenes/epilogue.md)
 
 ## 全体設計・資料
 

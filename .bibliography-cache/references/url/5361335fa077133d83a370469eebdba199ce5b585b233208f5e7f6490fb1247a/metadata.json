@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "千年白帝城：一砖一瓦皆是三国",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202601/t20260120_15337732.html",
+  "publisher": "重庆市地方志办公室",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T19:08:34Z",
+  "valid_until": "2027-01-29",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[千年白帝城：一砖一瓦皆是三国](https://dfz.cq.gov.cn/zqlswh/rwby_417819/202601/t20260120_15337732.html)（重庆市地方志办公室）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開ウェブ本文または検索抽出本文で数値を確認",
+    "sources_checked": [
+      "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202601/t20260120_15337732.html"
+    ],
+    "confidence": "medium"
+  }
+}

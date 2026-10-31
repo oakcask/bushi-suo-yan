@@ -1,0 +1,32 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "奉节白帝城·瞿塘峡景区",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://admin.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729050.html",
+  "publisher": "重庆市人民政府",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T18:59:26Z",
+  "valid_until": "2027-01-29",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[奉节白帝城·瞿塘峡景区](https://admin.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729050.html)（重庆市人民政府）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開ウェブ本文または検索抽出本文を確認。取得制限はnotesに記載。",
+    "sources_checked": [
+      "https://admin.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729050.html",
+      "https://ghzrzyj.cq.gov.cn/bsfw_186/dtfw/mzyt/201912/t20191226_3130499.html"
+    ],
+    "confidence": "medium"
+  }
+}

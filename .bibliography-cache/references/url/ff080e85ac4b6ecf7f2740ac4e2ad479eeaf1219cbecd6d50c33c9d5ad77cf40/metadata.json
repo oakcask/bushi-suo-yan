@@ -1,0 +1,38 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷09 魏書九 諸夏侯曹傳",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "陳壽撰・裴松之注『三國志』巻9、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷09)（確認：2026-11-01）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "freshness_policy": "scholarly-default",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-11-01T02:49:14.242323+09:00",
+  "valid_until": "2027-04-30",
+  "epilogue_ideas_verification": {
+    "scope": "曹真伝の養育、遺詔輔政、郿への配置と将士への待遇。",
+    "limits": "公開電子本文を照合。刊本校勘ではない。終章の採用方針は未決定。"
+  },
+  "verification": {
+    "method": "公開電子本文の該当列伝を確認。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷09"
+    ],
+    "confidence": "high"
+  }
+}

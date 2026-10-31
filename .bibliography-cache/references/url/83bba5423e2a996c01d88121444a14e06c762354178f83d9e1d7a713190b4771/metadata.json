@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "瞿塘峡古栈道探秘",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://epaper.cqcb.com/html/202601/07/content_513382.html",
+  "publisher": "重庆晨报",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T19:08:34Z",
+  "valid_until": "2027-01-29",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[瞿塘峡古栈道探秘](https://epaper.cqcb.com/html/202601/07/content_513382.html)（重庆晨报）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開ウェブ本文または検索抽出本文で数値を確認",
+    "sources_checked": [
+      "https://epaper.cqcb.com/html/202601/07/content_513382.html"
+    ],
+    "confidence": "medium"
+  }
+}

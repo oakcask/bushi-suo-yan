@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三峡之巅",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.bdcqtx.com/sxzd/index.jhtml",
+  "publisher": "白帝城・瞿塘峡景区",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T19:08:34Z",
+  "valid_until": "2027-01-29",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[三峡之巅](https://www.bdcqtx.com/sxzd/index.jhtml)（白帝城・瞿塘峡景区）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開ウェブ本文または検索抽出本文で数値を確認",
+    "sources_checked": [
+      "https://www.bdcqtx.com/sxzd/index.jhtml"
+    ],
+    "confidence": "medium"
+  }
+}

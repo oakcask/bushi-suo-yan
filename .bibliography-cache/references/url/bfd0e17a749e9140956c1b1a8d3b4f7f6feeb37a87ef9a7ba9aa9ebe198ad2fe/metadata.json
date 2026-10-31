@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "铁铠甲",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.admin.nywmuseum.org.cn/Collection/Details/dcjp?nid=148",
+  "publisher": "南越王博物院",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-10-31",
+  "fetched_at": "2026-10-31T18:04:19Z",
+  "valid_until": "2027-04-29",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "南越王博物院「铁铠甲」。https://www.admin.nywmuseum.org.cn/Collection/Details/dcjp?nid=148",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式サイトの検索索引とPDF本文の照合。正式題名未確認のものはその旨を明記。",
+    "sources_checked": [
+      "https://www.admin.nywmuseum.org.cn/Collection/Details/dcjp?nid=148"
+    ],
+    "confidence": "medium"
+  }
+}

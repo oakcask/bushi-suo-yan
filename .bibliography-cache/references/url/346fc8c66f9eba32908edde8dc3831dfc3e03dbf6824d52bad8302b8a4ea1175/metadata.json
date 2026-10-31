@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-30",
-  "fetched_at": "2026-10-30T18:12:01.524240+00:00",
-  "valid_until": "2027-04-28",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-10-31T21:23:13.218087+00:00",
+  "valid_until": "2027-04-30",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻33、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷33)（確認：2026-10-30）。",
@@ -45,5 +45,11 @@
     "checked_at": "2026-10-30",
     "scope": "223年南中叛乱と、227年三月の詔に記される軍事授権。",
     "limits": "公開電子翻刻の関係記事を確認。刊本校勘や蜀漢の決裁規程の全面復元ではない。"
+  },
+  "authority_revision_verification": {
+    "checked_at": "2026-11-01",
+    "scope": "227年三月の詔に記す専命之権を再照合。軍資の配分ごとに後主の別個の認可を要したという根拠にはしない。",
+    "limits": "公開電子翻刻の確認。個別の甲の配分・傷兵後送・府務分担・儀礼の選択は本作の創作であり、全国的な専決規程の復元ではない。",
+    "interpretation_source": "docs/sources/s31.md#受任の範囲と決裁"
   }
 }
