@@ -1,0 +1,35 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "華陽國志 卷四 南中志 校訂注記付き電子本文",
+  "authors": [
+    "常璩"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/華陽國志/卷四",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-11-01T06:03:14+00:00",
+  "valid_until": "2027-04-30",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "常璩『華陽国志』巻4「南中志」、維基文庫。[電子本文](https://zh.wikisource.org/wiki/華陽國志/卷四)（確認：2026-11-01）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "南征後の移住・編成・部曲・人材登用・軍資の段落を二つの電子本文で照合。刊本校勘なし。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷04",
+      "https://zh.wikisource.org/wiki/華陽國志/卷四"
+    ],
+    "confidence": "medium"
+  },
+  "edition_note": "校訂注記・補字を含む。電子ページ上の校訂者の書誌は未確認。注記を常璩の本文と同一視しない。"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "再建と北進準備の史料照合と創作候補",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-11-01T06:03:14+00:00",
+  "valid_until": "2027-04-30",
+  "freshness_policy": "scholarly-default",
+  "method": "既存キャッシュを確認後、公開電子本文の関係箇所を再照合。",
+  "records": [
+    {
+      "record": "url:346fc8c66f9eba32908edde8dc3831dfc3e03dbf6824d52bad8302b8a4ea1175",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+      "scope": "223年の修好、224年の務農殖穀、225年帰還、226年李厳の江州移駐・築城、227年漢中進駐。"
+    },
+    {
+      "record": "url:5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+      "scope": "治戎講武・兵甲已足、228年春の軍容、木牛231年・流馬と渭浜屯田234年、陳寿の集上表の総評、諸葛喬伝本文と裴注の輸送書簡。"
+    },
+    {
+      "record": "url:ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+      "scope": "李厳の226年の後事・陳到との関係、楊儀の225年参軍・227年随行・230年長史と後年の算定能力。"
+    },
+    {
+      "record": "url:9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷41",
+      "scope": "王連の財政と人材登用・南征前の死、向朗の留統後事と漢中随行、張裔の製作担当の時期と留府。"
+    },
+    {
+      "record": "url:1ad0e5aa6e275d2fe6f1e6dd994ce852dc9ba19330e99ede1262f89729b4d2cd",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷42",
+      "scope": "224年杜微宛書簡。閉境勤農・育養民物と並治甲兵の併記、不責君軍事。政策方針と実績の区別。"
+    },
+    {
+      "record": "url:0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷43",
+      "scope": "李恢の再反乱鎮圧と軍資、馬忠の225年牂牁太守と撫育、230年留府・233年都督の年次。"
+    },
+    {
+      "record": "url:02b24e2895e5daefd991501cc9d6c5c9886bf138f06060b9a4dfc74a1bd2f2a7",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+      "scope": "227年の張裔と蔣琬の留府、230年の蔣琬長史就任と足食足兵の叙述順。"
+    },
+    {
+      "record": "url:8e3b4a21d40552b38b8cc318205c42c2b2230f5d8e09946b09bc97a1ced8e05c",
+      "url": "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷04",
+      "scope": "南征後の移動・部曲・登用・軍資と翻刻の異同。"
+    },
+    {
+      "record": "url:28cf4599439b247537b04d265d2ddb040a6c03e97d50e97bb262dd0b44d1c4bc",
+      "url": "https://zh.wikisource.org/wiki/華陽國志/卷四",
+      "scope": "南征後の移動・部曲・登用・軍資と翻刻の異同。"
+    }
+  ],
+  "supplementary_consulted_urls": [
+    "https://zh.wikisource.org/wiki/三國志/卷45"
+  ],
+  "limits": "刊本校勘と軍需生産量の数量実証を含まない。採用判断はdocsの史料項目と設定案へ分離。"
+}

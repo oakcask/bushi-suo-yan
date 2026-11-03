@@ -1,0 +1,30 @@
+{
+  "title": "夷陵後の再建と北進準備",
+  "accessed_at": "2026-11-01",
+  "fetched_at": "2026-11-01T05:56:46+00:00",
+  "valid_until": "2027-04-30",
+  "freshness_policy": "scholarly-default",
+  "method": "既存キャッシュ確認後、公開電子本文の該当箇所を再閲覧。",
+  "records": [
+    {
+      "record": "url:346fc8c66f9eba32908edde8dc3831dfc3e03dbf6824d52bad8302b8a4ea1175",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+      "scope": "224年の務農殖穀・閉関息民、225年の南征と十二月の帰還、226年の李厳の移動。"
+    },
+    {
+      "record": "url:5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+      "scope": "南征後の軍資所出・国以富饒、それに続く治戎講武、227年の漢中北駐と兵甲已足。個別の改革制度・数量は記さない。"
+    },
+    {
+      "record": "url:9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷41",
+      "scope": "王連の司塩校尉としての塩鉄収益と属官登用、張裔の劉備期の司金中郎将・農戦之器製作、帰蜀後の府務と留府長史。南征後の制度新設とはしない。"
+    },
+    {
+      "record": "url:0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷43",
+      "scope": "李恢伝の帰軍後の再反乱、再鎮圧、牛馬・金銀・犀革の徴発と軍資補充。個別の実施年を227年以前と確定しない。"
+    }
+  ]
+}
