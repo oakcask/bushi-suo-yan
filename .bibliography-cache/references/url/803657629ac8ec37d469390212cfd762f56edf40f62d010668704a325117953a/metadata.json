@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-23",
-  "fetched_at": "2026-10-22T16:25:23.165305Z",
-  "valid_until": "2027-04-21",
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻38、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷38)（確認：2026-10-23）。",
@@ -31,5 +31,10 @@
     ],
     "confidence": "high"
   },
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "shuke_comparative_law_verification": {
+    "scope": "簡雍伝の旱魃時の酒禁と釀具への処罰要求・赦し、伊籍伝の五人による共造。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
+  }
 }

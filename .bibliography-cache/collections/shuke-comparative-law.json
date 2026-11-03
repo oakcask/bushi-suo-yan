@@ -1,0 +1,59 @@
+{
+  "title": "蜀科の条文仮説と後漢・魏・晋の比較考証",
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
+  "freshness_policy": "scholarly-default",
+  "records": [
+    {
+      "record": "references/url/5706a5efb720cff5681a8c15c05bc76221496bc03773c5a048a60158121c8c07",
+      "checked": "評の賞罰・服罪・虚偽への評価を確認。制定条文として扱わない。"
+    },
+    {
+      "record": "references/url/d8f3c584212529b4530e27d1ef3ca39ec6b22388c4118101d2beea83153419ef",
+      "checked": "法正の擅殺と抑制要求、亮の応答。免責の条文とはしない。"
+    },
+    {
+      "record": "references/url/803657629ac8ec37d469390212cfd762f56edf40f62d010668704a325117953a",
+      "checked": "簡雍伝の旱魃時の酒禁と釀具への処罰要求・赦し、伊籍伝の五人による共造。"
+    },
+    {
+      "record": "references/url/ccced7e24011d2a07065b77de6fcdecdda2144fdadde97be806f7f4da0d5d069",
+      "checked": "李厳の231年の運糧不継・矛盾する説明・書疏提示・廃徙、彭羕の有司への付託・処刑、劉琰の234年の妻の訴えと有司の議・棄市を照合。"
+    },
+    {
+      "record": "references/url/9c6bf58d592c10d72bc8e4b74a5510087e7951ebe5e5e3664f2e737869b38f45",
+      "checked": "馬謖の逃亡を知情不挙した向朗の免官。裴注の年代校正を含め228年と扱う。"
+    },
+    {
+      "record": "references/url/0840df89b363439d62c9ae40fbfd29932a9812f0eefeb09e5ff1329778462f6b",
+      "checked": "黄権妻子への収捕要求の不採用、街亭後の馬謖等の誅・黄襲等の兵権剝奪・王平の昇進、227年の張嶷による軍資略奪者の軍事討伐を照合。"
+    },
+    {
+      "record": "references/url/f29d4a365f14647f9973ce6fed6e225c1ce2656974a9a58690d9a38d02aac754",
+      "checked": "魏国初建時の科禁酒と徐邈の私飲・免刑。酒禁が蜀に限らない比較材料。"
+    },
+    {
+      "record": "references/url/6ec0e29a3b42a1458b7acacc668e60642553444508e394c6dd025577916a7302",
+      "checked": "建武十五年の墾田・戸口実査命令と十六年の度田不実による張伋等の下獄死。下獄死を一律の法定死刑としない。"
+    },
+    {
+      "record": "references/url/c1bc88d4c00433a911849e55d5632bbf4c5b63453b0e45763e61d6daf626569b",
+      "checked": "郭躬伝の秦彭の処刑権限、孫章の伝詔の故誤・腰斬要求と罰金の議。陳寵伝の法令整理と処罰体系も参照。"
+    },
+    {
+      "record": "references/url/160eafdfcba5eb61a910ba1de8eb6f1b83e6c5339bf74986165d1607ad346d20",
+      "checked": "魏新律序略の旧法における官物亡失・軍需不履行・擅興徭役・受財枉法・故意と失察による不挙劾。晋の律・令・故事の編纂上の区別、268年の新律頒布。蜀科に同じ分類・文言があるとはしない。"
+    },
+    {
+      "record": "references/url/11049deccb88109721ca7f9e11b2ac7c93fb03fa68155a4ac4a53d9447301740",
+      "checked": "漢代の月別穀物収支簿、館記載の簡番号を確認。後漢の特定年への限定や原簡全字の独自釈読は未実施。"
+    },
+    {
+      "record": "references/url/afd3aedfa344122307b53d423a8a7da4c60d79e4626dc4940a0ac7a5647a5e2d",
+      "checked": "典蔵番号128.1、後漢93〜95年、官物の数量・状態の定期報告という館解説を確認。穀物受渡し証書ではない。"
+    }
+  ],
+  "interpretation_source": "docs/sources/s35.md",
+  "limits": "公開電子本文と所蔵機関の解説の照合。刊本校勘・原簡の全面釈読・研究史の網羅は未実施。検索で得たが本文未取得の論文は根拠にしない。"
+}

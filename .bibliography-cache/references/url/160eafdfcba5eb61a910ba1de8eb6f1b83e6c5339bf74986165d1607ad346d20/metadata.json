@@ -1,0 +1,38 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "晉書 巻30 刑法志",
+  "authors": [
+    "房玄齡等"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/晉書/卷030",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "房玄齡等『晉書 巻30 刑法志』、維基文庫。[参照先](https://zh.wikisource.org/wiki/晉書/卷030)（確認：2026-11-03）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子原文または所蔵機関の解説の関係箇所を照合。刊本校勘・原簡の独自釈読ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/晉書/卷030"
+    ],
+    "confidence": "high"
+  },
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
+  "freshness_policy": "scholarly-default",
+  "shuke_comparative_law_verification": {
+    "scope": "魏新律序略の旧法における官物亡失・軍需不履行・擅興徭役・受財枉法・故意と失察による不挙劾。晋の律・令・故事の編纂上の区別、268年の新律頒布。蜀科に同じ分類・文言があるとはしない。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
+  }
+}

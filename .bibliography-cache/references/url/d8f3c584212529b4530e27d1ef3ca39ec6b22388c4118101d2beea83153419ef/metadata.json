@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-23",
-  "fetched_at": "2026-10-22T16:25:23.165305Z",
-  "valid_until": "2027-04-21",
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻37、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷37)（確認：2026-10-23）。",
@@ -44,5 +44,10 @@
     "法正：孝直（法正伝）",
     "龐統：士元（龐統伝）"
   ],
-  "office_review_checked_at": "2026-10-23"
+  "office_review_checked_at": "2026-10-23",
+  "shuke_comparative_law_verification": {
+    "scope": "法正の擅殺と抑制要求、亮の応答。免責の条文とはしない。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
+  }
 }

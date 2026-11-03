@@ -1,0 +1,36 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "穀物出入殘簿兩組",
+  "authors": [],
+  "year": null,
+  "venue": "中央研究院歷史語言研究所歷史文物陳列館",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://museum.sinica.edu.tw/collection/20/item/1017/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "穀物出入殘簿兩組、中央研究院歷史語言研究所歷史文物陳列館。[参照先](https://museum.sinica.edu.tw/collection/20/item/1017/)（確認：2026-11-03）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子原文または所蔵機関の解説の関係箇所を照合。刊本校勘・原簡の独自釈読ではない。",
+    "sources_checked": [
+      "https://museum.sinica.edu.tw/collection/20/item/1017/"
+    ],
+    "confidence": "high"
+  },
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
+  "freshness_policy": "scholarly-default",
+  "shuke_comparative_law_verification": {
+    "scope": "漢代の月別穀物収支簿、館記載の簡番号を確認。後漢の特定年への限定や原簡全字の独自釈読は未実施。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
+  }
+}

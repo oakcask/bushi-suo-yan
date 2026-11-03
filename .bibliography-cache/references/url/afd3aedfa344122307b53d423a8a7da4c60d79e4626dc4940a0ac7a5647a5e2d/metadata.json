@@ -1,0 +1,36 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "廣地南部永元五年至七年官兵釜磑月言及四時簿",
+  "authors": [],
+  "year": null,
+  "venue": "中央研究院歷史語言研究所歷史文物陳列館",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://museum.sinica.edu.tw/collection/20/item/33/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "廣地南部永元五年至七年官兵釜磑月言及四時簿、中央研究院歷史語言研究所歷史文物陳列館。[参照先](https://museum.sinica.edu.tw/collection/20/item/33/)（確認：2026-11-03）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子原文または所蔵機関の解説の関係箇所を照合。刊本校勘・原簡の独自釈読ではない。",
+    "sources_checked": [
+      "https://museum.sinica.edu.tw/collection/20/item/33/"
+    ],
+    "confidence": "high"
+  },
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
+  "freshness_policy": "scholarly-default",
+  "shuke_comparative_law_verification": {
+    "scope": "典蔵番号128.1、後漢93〜95年、官物の数量・状態の定期報告という館解説を確認。穀物受渡し証書ではない。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
+  }
+}

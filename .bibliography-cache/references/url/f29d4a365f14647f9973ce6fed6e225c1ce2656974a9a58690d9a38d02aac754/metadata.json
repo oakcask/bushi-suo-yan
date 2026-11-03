@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-26",
-  "fetched_at": "2026-10-25T16:00:37.082852Z",
-  "valid_until": "2027-04-24",
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽、裴松之（注）。三國志・卷27・王昶傳。https://zh.wikisource.org/wiki/三國志/卷27",
@@ -30,5 +30,10 @@
       "https://zh.wikisource.org/wiki/三國志/卷27"
     ],
     "confidence": "high"
+  },
+  "shuke_comparative_law_verification": {
+    "scope": "魏国初建時の科禁酒と徐邈の私飲・免刑。酒禁が蜀に限らない比較材料。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
   }
 }

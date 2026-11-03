@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-01",
-  "fetched_at": "2026-11-01T06:03:14+00:00",
-  "valid_until": "2027-04-30",
+  "accessed_at": "2026-11-03",
+  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
+  "valid_until": "2027-05-02",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻41、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷41)（確認：2026-11-01）。",
@@ -57,5 +57,10 @@
     "checked_at": "2026-11-01",
     "scope": "王連の財政と人材登用・南征前の死、向朗の留統後事と漢中随行、張裔の製作担当の時期と留府。",
     "limits": "公開電子翻刻で関係箇所を確認。刊本校勘・生産量の数量実証は行っていない。"
+  },
+  "shuke_comparative_law_verification": {
+    "scope": "馬謖の逃亡を知情不挙した向朗の免官。裴注の年代校正を含め228年と扱う。",
+    "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
+    "interpretation_source": "docs/sources/s35.md"
   }
 }
