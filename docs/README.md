@@ -13,7 +13,8 @@
 | 場面ごとの親密さ・信頼・緊張を選ぶ | [人物相関](scenes/relationships/README.md)の対象章 | 場面設計、人物資料、呼称表 |
 | 人物像や時期ごとの立場を確かめる | [人物索引](characters/README.md)の対象人物 | 対象章の構想と史料 |
 | 史実・異伝・推定・創作を区別する | [史料索引](sources/README.md)の対象章・S番号 | 原文、[史料集の読み方](sources/reading.md) |
-| 三人称の描写と孔明の視点を合わせる | [共通の執筆指示](scenes/narration.md) | 対象章の場面設計、[地の文と会話の呼称](voices/forms-of-address.md#呼びかけと語りの区別) |
+| 語彙・実務・情景の描き方を選ぶ | [全章共通の執筆指示](scenes/narration.md) | 対象章の場面設計 |
+| 三人称の描写と孔明の視点を合わせる | [孔明の視点と迷いの描写](scenes/kongming-viewpoint.md) | 対象章の場面設計、[地の文と会話の呼称](voices/forms-of-address.md#呼びかけと語りの区別) |
 | 会話の声や呼称を合わせる | [口調資料](voices/README.md)の対象項目 | 対象人物の用例と、その時期の身分 |
 | 出来事の前後・元号を確かめる | [年表索引](timeline/README.md)の対象年代 | 史実のH／U番号、創作のF番号、根拠となるS番号 |
 | 部・章の配置や結末を検討する | [全体設計](ideas/DESIGN.md) | 関係する章の構想・場面設計 |
