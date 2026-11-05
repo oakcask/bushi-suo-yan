@@ -44,7 +44,3 @@
 ## 確認
 
 `python3 scripts/check-doc-links.py` で相対リンクとMarkdownの見出し参照を確認する。分割・統合では、元の引用・表の項目・留保が移動先に残ること、旧パスへの参照が残らないことも確認する。リンク検査だけでは、史料解釈の正しさや構想の整合性までは判定できない。
-
-## 設計の参照元
-
-[Velnのdocs-progressive-disclosure](https://github.com/oakcask/veln/blob/main/.agents/skills/docs-progressive-disclosure/SKILL.md)と[資料作成方針](https://github.com/oakcask/veln/blob/main/docs/reference/documentation-authoring.md)を手本に、短い入口と主題ごとの参照元を分けた。ソフトウェアの仕様分類・実装検証・frontmatterの一律要件は移植せず、本作の構想・史料・創作の区別に合わせた。
