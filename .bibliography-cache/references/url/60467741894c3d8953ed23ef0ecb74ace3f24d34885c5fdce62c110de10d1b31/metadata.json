@@ -1,0 +1,38 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 卷58 吳書十三 陸遜傳",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "陳壽撰・裴松之注『三國志』巻58、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷58)（確認：2026-11-07）。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "既存キャッシュ確認後、公開電子翻刻の関係記事を閲覧。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷58"
+    ],
+    "confidence": "high"
+  },
+  "accessed_at": "2026-11-07",
+  "fetched_at": "2026-11-07T16:14:20.994054+00:00",
+  "valid_until": "2027-05-06",
+  "freshness_policy": "scholarly-default",
+  "yiling_review": {
+    "scope": "対劉備の呉軍五万人、四十余営の破壊、死者万数、舟船器械・水歩軍資の大部分喪失を記す。勝者側の大勝記事として留保し、甲の個数・装備率へ換算しない。",
+    "method": "公開電子翻刻の関係記事を再閲覧。刊本校勘ではない。"
+  }
+}

@@ -15,23 +15,27 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-18",
-  "fetched_at": "2026-10-18T07:53:02Z",
-  "valid_until": "2027-04-16",
+  "accessed_at": "2026-11-07",
+  "fetched_at": "2026-11-07T16:14:20.994054+00:00",
+  "valid_until": "2027-05-06",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽、裴松之（注）『三國志 卷2 魏書二 文帝紀』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷02)（確認日：2026-10-18）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻2、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷02)（確認：2026-11-07）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "維基文庫の電子本文を閲覧し、docs/timeline/README.md の関連する編年・改元を照合。刊本間の校勘、旧暦から西暦への日単位の換算は未実施。",
+    "method": "既存キャッシュ確認後、公開電子翻刻の関係記事を閲覧。刊本校勘ではない。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷02"
     ],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "related_documents": [
     "docs/timeline/README.md"
-  ]
+  ],
+  "yiling_review": {
+    "scope": "黄初三年正月の裴注所引『魏書』は、孫権の上書として劉備支党四万人、馬二三千匹を記す。敵国の外交報告であり、蜀軍全体の確定実員とは扱わない。",
+    "method": "公開電子翻刻の関係記事を再閲覧。刊本校勘ではない。"
+  }
 }

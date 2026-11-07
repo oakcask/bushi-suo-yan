@@ -15,20 +15,24 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-18",
-  "fetched_at": "2026-10-18T10:07:34.439021Z",
-  "valid_until": "2027-04-16",
+  "accessed_at": "2026-11-07",
+  "fetched_at": "2026-11-07T16:14:20.994054+00:00",
+  "valid_until": "2027-05-06",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽・裴松之『三國志 卷十四 魏書 劉放傳』、維基文庫。https://zh.wikisource.org/wiki/三國志/卷14（確認：2026-10-18）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻14、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷14)（確認：2026-11-07）。",
     "apa": "",
     "bibtex": ""
   },
   "verification": {
-    "method": "原史料の公開翻刻、または著者所属機関が公開する研究論文PDFを閲覧して関連箇所を確認。",
+    "method": "既存キャッシュ確認後、公開電子翻刻の関係記事を閲覧。刊本校勘ではない。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷14"
     ],
     "confidence": "high"
+  },
+  "yiling_review": {
+    "scope": "裴注所引『傅子』に陸議が劉備兵八万余を殺したとの記述。本文の数万記事や別時点の四万報告と集計範囲が揃わず、確定損害に採らない。",
+    "method": "公開電子翻刻の関係記事を再閲覧。刊本校勘ではない。"
   }
 }
