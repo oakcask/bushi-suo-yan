@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-03",
-  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
-  "valid_until": "2027-05-02",
+  "accessed_at": "2026-11-07",
+  "fetched_at": "2026-11-07T14:58:58.933356+00:00",
+  "valid_until": "2027-05-06",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽、裴松之（注）。三國志・卷27・王昶傳。https://zh.wikisource.org/wiki/三國志/卷27",
@@ -25,7 +25,7 @@
     "bibtex": ""
   },
   "verification": {
-    "method": "原典公開本文、または大学書誌・検索抽出による照合。詳細はnotes参照。",
+    "method": "公開電子本文の該当箇所を閲覧して照合。命名考証はnotesおよびdocs/sources/s36.mdを参照。",
     "sources_checked": [
       "https://zh.wikisource.org/wiki/三國志/卷27"
     ],

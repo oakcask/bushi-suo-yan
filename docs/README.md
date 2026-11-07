@@ -12,6 +12,7 @@
 | 場面の動作・用務・配分を詰める | [場面設計](scenes/README.md)の対象章 | 対象章の「この章で動かす案件」、[官署の分任の比較史料](sources/s33.md)や生活描写の考証 |
 | 場面ごとの親密さ・信頼・緊張を選ぶ | [人物相関](scenes/relationships/README.md)の対象章 | 場面設計、人物資料、呼称表 |
 | 人物像や時期ごとの立場を確かめる | [人物索引](characters/README.md)の対象人物 | 対象章の構想と史料 |
+| 架空人物の名前を決める | [命名指針](characters/naming.md) | [命名の比較史料S36](sources/s36.md)、対象人物・章の場面設計 |
 | 史実・異伝・推定・創作を区別する | [史料索引](sources/README.md)の対象章・S番号 | 原文、[史料集の読み方](sources/reading.md) |
 | 語彙・実務・情景の描き方を選ぶ | [全章共通の執筆指示](scenes/narration.md) | 対象章の場面設計 |
 | 三人称の描写と孔明の視点を合わせる | [孔明の視点と迷いの描写](scenes/kongming-viewpoint.md) | 対象章の場面設計、[地の文と会話の呼称](voices/forms-of-address.md#呼びかけと語りの区別) |

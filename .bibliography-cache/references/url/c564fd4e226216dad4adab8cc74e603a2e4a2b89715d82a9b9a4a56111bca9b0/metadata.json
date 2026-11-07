@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "春秋左氏傳・桓公六年",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "citation_styles": {
+    "markdown": "[春秋左氏傳・桓公六年](https://zh.wikisource.org/wiki/春秋左氏傳/桓公)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "accessed_at": "2026-11-07",
+  "fetched_at": "2026-11-07T14:58:58.933356+00:00",
+  "valid_until": "2027-05-06",
+  "freshness_policy": "scholarly-default",
+  "verification": {
+    "method": "公開電子本文の該当箇所を閲覧して照合。命名考証はnotesおよびdocs/sources/s36.mdを参照。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/春秋左氏傳/桓公"
+    ],
+    "confidence": "high"
+  }
+}
