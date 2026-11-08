@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-07",
-  "fetched_at": "2026-11-07T16:14:20.994054+00:00",
-  "valid_until": "2027-05-06",
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-07T20:56:44.626904+00:00",
+  "valid_until": "2027-05-07",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻32、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷32)（確認：2026-11-07）。",
@@ -52,5 +52,9 @@
   "yiling_review": {
     "scope": "章武二年、馮習・張南ら戦没、劉備が離散兵を集め、船を棄てて魚復へ退いたと記す。戦役の甲損失総数は示さない。",
     "method": "公開電子翻刻の関係記事を再閲覧。刊本校勘ではない。"
+  },
+  "gongsun_zan_review": {
+    "scope": "先主伝本文の盧植への共同師事、公孫瓚との深い親交と兄事、高唐で賊に敗れた後の奔瓚、別部司馬任官と田楷との対袁紹戦を公開電子本文で再確認。",
+    "limits": "公孫瓚を選んだ動機を直接説明する記述はなく、旧交を頼ったという因果は文脈からの推定。"
   }
 }

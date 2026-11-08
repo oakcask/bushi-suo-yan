@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三國志 巻08 公孫瓚伝",
+  "authors": [
+    "陳壽",
+    "裴松之（注）"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/三國志/卷08",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-07T20:49:49.636143+00:00",
+  "valid_until": "2027-05-07",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "陳壽、裴松之（注）『三國志』巻八、公孫瓚伝。https://zh.wikisource.org/wiki/三國志/卷08",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子本文の公孫瓚伝本文・裴注を閲覧。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/三國志/卷08"
+    ],
+    "confidence": "high"
+  }
+}

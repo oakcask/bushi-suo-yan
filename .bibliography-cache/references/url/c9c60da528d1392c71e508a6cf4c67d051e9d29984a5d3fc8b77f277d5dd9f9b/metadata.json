@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-10-26",
-  "fetched_at": "2026-10-25T17:30:02.871883Z",
-  "valid_until": "2027-04-24",
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-07T21:05:06.349421+00:00",
+  "valid_until": "2027-05-07",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽、裴松之（注）『三國志 卷06 魏書六 董二袁劉傳』、維基文庫電子本文。[本文](https://zh.wikisource.org/wiki/三國志/卷06)（確認日：2026-10-23）。",
@@ -35,5 +35,9 @@
   "courtesy_names_sections": [
     "劉表：景升（劉表伝）",
     "袁術：公路（袁術伝）"
-  ]
+  ],
+  "han_fu_review": {
+    "scope": "袁紹伝本文の韓馥譲州・張邈への亡命・自殺と、裴注引英雄記の公孫瓚を南下させる策、朱漢による韓馥邸襲撃と袁紹による朱漢処刑を再確認。",
+    "limits": "韓馥の自殺と趙雲の公孫瓚参入の前後関係、および常山の反袁紹感情の原因を確定する記述はない。方北辰の当該説明の掲載箇所は未確認。"
+  }
 }
