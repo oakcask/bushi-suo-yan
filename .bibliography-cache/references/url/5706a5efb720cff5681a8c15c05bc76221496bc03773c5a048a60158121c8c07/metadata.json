@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-03",
-  "fetched_at": "2026-11-03T07:43:16.054064+00:00",
-  "valid_until": "2027-05-02",
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T14:55:33.539561+00:00",
+  "valid_until": "2027-05-08",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻35、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷35)（確認：2026-11-01）。",
@@ -71,5 +71,9 @@
     "scope": "評の賞罰・服罪・虚偽への評価を確認。制定条文として扱わない。",
     "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
     "interpretation_source": "docs/sources/s35.md"
+  },
+  "armor_terms_verification": {
+    "scope": "巻35諸葛亮伝所収の出師表に「今南方已定，兵甲已足」を確認。",
+    "limits": "維基文庫の公開電子本文で語形を確認。刊本校勘および日本語読みの検証ではない。"
   }
 }

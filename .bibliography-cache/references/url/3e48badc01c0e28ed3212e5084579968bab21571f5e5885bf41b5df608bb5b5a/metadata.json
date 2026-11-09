@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "2.3. Clustering",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://scikit-learn.org/stable/modules/clustering.html",
+  "publisher": "scikit-learn",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-08T06:36:29.559812+00:00",
+  "valid_until": "2026-12-08",
+  "freshness_policy": "software-docs",
+  "citation_styles": {
+    "markdown": "2.3. Clustering. [scikit-learn](https://scikit-learn.org/stable/modules/clustering.html).",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official publisher or project page inspected with web tool",
+    "sources_checked": [
+      "https://scikit-learn.org/stable/modules/clustering.html"
+    ],
+    "confidence": "high"
+  }
+}

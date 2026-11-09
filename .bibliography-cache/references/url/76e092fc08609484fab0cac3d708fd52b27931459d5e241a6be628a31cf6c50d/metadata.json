@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "SudachiPy",
+  "authors": [
+    "WorksApplications"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://github.com/WorksApplications/sudachi.rs/blob/develop/python/README.md",
+  "publisher": "WorksApplications",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-08T06:36:29.559812+00:00",
+  "valid_until": "2026-12-08",
+  "freshness_policy": "software-docs",
+  "citation_styles": {
+    "markdown": "SudachiPy. [WorksApplications](https://github.com/WorksApplications/sudachi.rs/blob/develop/python/README.md).",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official publisher or project page inspected with web tool",
+    "sources_checked": [
+      "https://github.com/WorksApplications/sudachi.rs/blob/develop/python/README.md"
+    ],
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "Janome v0.5 documentation (en)",
+  "authors": [],
+  "year": null,
+  "venue": "Janome documentation",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://janome.mocobeta.dev/en/",
+  "publisher": "Janome",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-08T07:09:49.617019+00:00",
+  "valid_until": "2026-12-08",
+  "freshness_policy": "software-docs",
+  "citation_styles": {
+    "markdown": "[Janome v0.5 documentation (en)](https://janome.mocobeta.dev/en/).",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official documentation inspected with web tool",
+    "sources_checked": [
+      "https://janome.mocobeta.dev/en/"
+    ],
+    "confidence": "high"
+  }
+}

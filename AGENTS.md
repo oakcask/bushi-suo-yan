@@ -6,6 +6,7 @@
 * 本文執筆の入力資料は `docs/` に置き、[資料の入口](docs/README.md)から必要な章・主題を選んで参照してください。
 * 本文の執筆・改稿前に、[全章共通の執筆指示](docs/scenes/narration.md)と[孔明の視点と迷いの描写](docs/scenes/kongming-viewpoint.md)を必ず読んでください。終章では呼称の規則を引き継ぎ、視点は[終章の語りの位置](docs/ideas/epilogue.md#語りの位置)に従ってください。
 * 資料の追加・分割・移動・統合では、[資料整理の方針](docs/reference/documentation-authoring.md)に従って索引と参照先を更新してください。
+* 執筆・改稿中に地の文とセリフのかき分けを定量的に確認するときは、[声のレビューツール](scripts/voice-review.md)のエージェント向け手順を参照してください。
 
 作業に応じて次のスキルを使用してください。
 

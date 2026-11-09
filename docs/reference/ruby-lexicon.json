@@ -1,0 +1,1701 @@
+{
+  "schema_version": 3,
+  "entries": [
+    {
+      "surface": "建安",
+      "category": "era",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "建安",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "建興",
+      "category": "era",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-05.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "建興",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "章武",
+      "category": "era",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "章武",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "丞相",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "丞相",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "丞相府",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "丞相府",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "中都護",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "中都護",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "主簿",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-04.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "主簿",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "令史",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "令史",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "侍中",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-04.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "侍中",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "侍郎",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "侍郎",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "参軍",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "参軍",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "太守",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "太守",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "尚書",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "尚書",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "尚書令",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "尚書令",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "府吏",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "府吏",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "校尉",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "校尉",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "留府",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "留府",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "軍吏",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "軍吏",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "長史",
+      "category": "office",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "長史",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "休昭",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/董允.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "休昭",
+          "reading": "きゅうしょう"
+        }
+      ]
+    },
+    {
+      "surface": "元直",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/徐庶.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "元直",
+          "reading": "げんちょく"
+        }
+      ]
+    },
+    {
+      "surface": "公嗣",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/劉禅.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "公嗣",
+          "reading": "こうし"
+        }
+      ]
+    },
+    {
+      "surface": "公威",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/孟建.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "公威",
+          "reading": "こうい"
+        }
+      ]
+    },
+    {
+      "surface": "公衡",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/黄権.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "公衡",
+          "reading": "こうこう"
+        }
+      ]
+    },
+    {
+      "surface": "公路",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/袁術.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "公路",
+          "reading": "こうろ"
+        }
+      ]
+    },
+    {
+      "surface": "劉備",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "劉備",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "劉巴",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "劉巴",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "劉璋",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "劉璋",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "劉禅",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "劉禅",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "劉表",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-07.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "劉表",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "向寵",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "向寵",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "向朗",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "向朗",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "士元",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/龐統.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "士元",
+          "reading": "しげん"
+        }
+      ]
+    },
+    {
+      "surface": "子初",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/劉巴.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "子初",
+          "reading": "ししょ"
+        }
+      ]
+    },
+    {
+      "surface": "子安",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/蕭定.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "子安",
+          "reading": "しあん"
+        }
+      ]
+    },
+    {
+      "surface": "子龍",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/趙雲.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "子龍",
+          "reading": "しりゅう"
+        }
+      ]
+    },
+    {
+      "surface": "孔明",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/諸葛亮.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "孔明",
+          "reading": "こうめい"
+        }
+      ]
+    },
+    {
+      "surface": "孝直",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/法正.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "孝直",
+          "reading": "こうちょく"
+        }
+      ]
+    },
+    {
+      "surface": "孟建",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "孟建",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "孟徳",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/曹操.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "孟徳",
+          "reading": "もうとく"
+        }
+      ]
+    },
+    {
+      "surface": "季玉",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/劉璋.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "季玉",
+          "reading": "きぎょく"
+        }
+      ]
+    },
+    {
+      "surface": "崔州平",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "崔州平",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "州平",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/崔州平.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "州平",
+          "reading": "しゅうへい"
+        }
+      ]
+    },
+    {
+      "surface": "幼宰",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/董和.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "幼宰",
+          "reading": "ようさい"
+        }
+      ]
+    },
+    {
+      "surface": "広元",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/石韜.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "広元",
+          "reading": "こうげん"
+        }
+      ]
+    },
+    {
+      "surface": "張裔",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "張裔",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "張飛",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "張飛",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "徐庶",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "徐庶",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "文偉",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/費禕.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "文偉",
+          "reading": "ぶんい"
+        }
+      ]
+    },
+    {
+      "surface": "景升",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/劉表.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "景升",
+          "reading": "けいしょう"
+        }
+      ]
+    },
+    {
+      "surface": "曹操",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "曹操",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "李厳",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "李厳",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "杜微",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "杜微",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "楊儀",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "楊儀",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "楊洪",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "楊洪",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "正方",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/李厳.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "正方",
+          "reading": "せいほう"
+        }
+      ]
+    },
+    {
+      "surface": "法正",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "法正",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "演長",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/郭攸之.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "演長",
+          "reading": "えんちょう"
+        }
+      ]
+    },
+    {
+      "surface": "潘共",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "潘共",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "潘恭",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "潘恭",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "玄徳",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/劉備.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "玄徳",
+          "reading": "げんとく"
+        }
+      ]
+    },
+    {
+      "surface": "益徳",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/張飛.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "益徳",
+          "reading": "えきとく"
+        }
+      ]
+    },
+    {
+      "surface": "石韜",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "石韜",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "董允",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "董允",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "董和",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "董和",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "蔣琬",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "蔣琬",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "蕭定",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/蕭定.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "蕭定",
+          "reading": "しょうてい"
+        }
+      ]
+    },
+    {
+      "surface": "袁術",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "袁術",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "許靖",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-05.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "許靖",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "諸葛玄",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-10.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "諸葛玄",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "費禕",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "費禕",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "趙雲",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "趙雲",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "郭攸之",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-08.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "郭攸之",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "長生",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/関羽.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "長生",
+          "reading": "ちょうせい"
+        }
+      ]
+    },
+    {
+      "surface": "関羽",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "関羽",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "陳到",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-09.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "陳到",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "雲長",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "../characters/関羽.md"
+      ],
+      "note": "既存の人物資料に明記された読み。日本語読みの外部資料による検証を意味しない。",
+      "segments": [
+        {
+          "text": "雲長",
+          "reading": "うんちょう"
+        }
+      ]
+    },
+    {
+      "surface": "黄権",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-04.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "黄権",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "龐統",
+      "category": "person",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "龐統",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "南中",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-07.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "南中",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "南陽",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-07.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "南陽",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "夷陵",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "夷陵",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "巴東",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-07.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "巴東",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "徐州",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "徐州",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "成都",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "成都",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "永安",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "永安",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "江州",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "江州",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "江陵",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "江陵",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "沔水",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-11.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "沔水",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "漢中",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "漢中",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "犍為郡",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "犍為郡",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "白帝",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "白帝",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "益州",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "益州",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "秭帰",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-04.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "秭帰",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "荊州",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "荊州",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "蜀郡",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "蜀郡",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "襄陽",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-02.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "襄陽",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "西城",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-10.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "西城",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "豫章",
+      "category": "place",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-10.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "豫章",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "出師表",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-05.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "出師表",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "夙夜",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "夙夜",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "崩殂",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "崩殂",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "廂",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "廂",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "手の甲",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "../../manuscript/chapter-12.md"
+      ],
+      "note": "身体部位。防具の「甲」のルールを遮り、ルビなしで保持する。",
+      "segments": [
+        {
+          "text": "手の甲"
+        }
+      ]
+    },
+    {
+      "surface": "斛",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-03.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "斛",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "札甲",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "ruby-lexicon.md#防具の甲と複合語"
+      ],
+      "note": "作者指定。漢語読みを想定し、ルビを振らず保持する。内包する「甲」のルールを適用しない。",
+      "segments": [
+        {
+          "text": "札甲"
+        }
+      ]
+    },
+    {
+      "surface": "案",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "ruby-lexicon.md#机を指す案"
+      ],
+      "note": "作者指定。低い机・調度を指す場合だけ「つくえ」と読ませる。考え・計画・下書きの「案」はルビ不要。「案じる」や「実施案」などにも適用しない。文脈確認が必要なため、文字列の一括置換から除外する。",
+      "segments": [
+        {
+          "text": "案",
+          "reading": "つくえ"
+        }
+      ]
+    },
+    {
+      "surface": "棹",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "棹",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "甲",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "ruby-lexicon.md#防具の甲と複合語"
+      ],
+      "note": "作者指定。防具を指す場合の読み。身体部位や「甲兵」「兵甲」などの複合語には一律に適用しない。",
+      "segments": [
+        {
+          "text": "甲",
+          "reading": "よろい"
+        }
+      ]
+    },
+    {
+      "surface": "硯",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "硯",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "舫い",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "舫",
+          "reading": null
+        },
+        {
+          "text": "い"
+        }
+      ]
+    },
+    {
+      "surface": "舳先",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "舳先",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "苫",
+      "category": "word",
+      "status": "pending",
+      "references": [
+        "../../manuscript/chapter-01.md"
+      ],
+      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "segments": [
+        {
+          "text": "苫",
+          "reading": null
+        }
+      ]
+    }
+  ]
+}

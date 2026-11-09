@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "silhouette_score — scikit-learn documentation",
+  "authors": [],
+  "year": null,
+  "venue": "scikit-learn documentation",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html",
+  "publisher": "scikit-learn",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-08",
+  "fetched_at": "2026-11-08T06:43:10.213703+00:00",
+  "valid_until": "2026-12-08",
+  "freshness_policy": "software-docs",
+  "citation_styles": {
+    "markdown": "[silhouette_score — scikit-learn documentation](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html).",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official documentation inspected with web tool",
+    "sources_checked": [
+      "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html"
+    ],
+    "confidence": "high"
+  }
+}

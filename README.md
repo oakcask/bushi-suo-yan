@@ -7,3 +7,5 @@
 本文執筆の入力となる構想・場面設計・人物・史料・口調・年表は、[資料の入口](docs/README.md)から目的別に参照する。
 
 資料の追加・分割・移動では[資料整理の方針](docs/reference/documentation-authoring.md)を参照する。
+
+執筆中の声のかき分けは[レビューツールの試作](scripts/voice-review.md)で定量的に確認できる。
