@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "彩绘陶院落",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512159706293817761",
+  "publisher": "河南博物院",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T15:14:42.765225+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "[河南博物院「彩绘陶院落」](https://www.chnmus.net/ch/collection/appraise/details.html?id=512159706293817761)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official page checked through web search/open; access limits recorded in notes",
+    "sources_checked": [
+      "https://www.chnmus.net/ch/collection/appraise/details.html?id=512159706293817761"
+    ],
+    "confidence": "medium"
+  }
+}

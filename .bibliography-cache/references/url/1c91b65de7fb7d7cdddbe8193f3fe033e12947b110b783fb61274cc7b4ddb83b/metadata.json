@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "兩廂",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=65202&q=1&word=31",
+  "publisher": "教育部《重編國語辭典修訂本》",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T15:14:42.765225+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "[教育部《重編國語辭典修訂本》「兩廂」](https://dict.revised.moe.edu.tw/dictView.jsp?ID=65202&q=1&word=31)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official page checked through web search/open; access limits recorded in notes",
+    "sources_checked": [
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=65202&q=1&word=31"
+    ],
+    "confidence": "medium"
+  }
+}

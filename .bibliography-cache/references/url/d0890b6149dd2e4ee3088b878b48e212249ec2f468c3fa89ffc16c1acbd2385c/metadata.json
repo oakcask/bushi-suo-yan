@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "考古发掘品",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://m.chnmuseum.cn/zp/zpml/kgdjp/index_41.html",
+  "publisher": "中国国家博物馆",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T15:14:42.765225+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "[中国国家博物馆「考古发掘品」](https://m.chnmuseum.cn/zp/zpml/kgdjp/index_41.html)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official page checked through web search/open; access limits recorded in notes",
+    "sources_checked": [
+      "https://m.chnmuseum.cn/zp/zpml/kgdjp/index_41.html"
+    ],
+    "confidence": "medium"
+  }
+}

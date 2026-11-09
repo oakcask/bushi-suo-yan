@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "汉三合式陶屋",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.gdmuseum.org.cn/cn/col49/148271",
+  "publisher": "广东省博物馆",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T15:14:42.765225+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "[广东省博物馆「汉三合式陶屋」](https://www.gdmuseum.org.cn/cn/col49/148271)",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Official page checked through web search/open; access limits recorded in notes",
+    "sources_checked": [
+      "https://www.gdmuseum.org.cn/cn/col49/148271"
+    ],
+    "confidence": "medium"
+  }
+}
