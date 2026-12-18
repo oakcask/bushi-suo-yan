@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "詩經・衞風・木瓜",
+  "authors": [],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/詩經/木瓜",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T16:08:42.513609+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "『詩經・衞風・木瓜』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/詩經/木瓜)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "既存キャッシュに該当記録がないことを確認し、公開電子翻刻の詩本文を閲覧。刊本校勘ではない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/詩經/木瓜"
+    ],
+    "confidence": "high"
+  }
+}

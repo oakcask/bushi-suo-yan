@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "論語集解・里仁第四",
+  "authors": [],
+  "year": null,
+  "venue": "往見",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ehipassa.org/classics/lun/04/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-11-09",
+  "fetched_at": "2026-11-09T16:06:09.250897+00:00",
+  "valid_until": "2027-05-08",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "『論語集解・里仁第四』、往見。[電子本文](https://ehipassa.org/classics/lun/04/)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の本文と集解の該当箇所を確認。刊本校勘ではない。",
+    "sources_checked": [
+      "https://ehipassa.org/classics/lun/04/"
+    ],
+    "confidence": "high"
+  }
+}
