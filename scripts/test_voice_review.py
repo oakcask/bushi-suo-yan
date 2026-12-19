@@ -354,6 +354,46 @@ class VoiceReviewTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 vr.write_output(source, 'bad', [source])
 
+    def test_clean_keeps_only_current_labels_expectations_and_venv(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'manuscript').mkdir()
+            work = root / vr.WORKDIR
+            (work / 'old' / 'nested').mkdir(parents=True)
+            (work / 'venv' / 'bin').mkdir(parents=True)
+            (work / 'venv' / 'bin' / 'python').write_text('', encoding='utf-8')
+            source = root / 'manuscript' / 'chapter-01.md'
+            source.write_text('「行く」と言った。\n', encoding='utf-8')
+            labels = json.dumps(vr.extract_source(source, '孔明', root=root), ensure_ascii=False)
+            (work / 'current.labels.json').write_text(labels, encoding='utf-8')
+            (work / 'old' / 'trial.labels.json').write_text(labels, encoding='utf-8')
+            trial = work / 'trial.md'
+            trial.write_text('「試す」と言った。\n', encoding='utf-8')
+            (work / 'outside.labels.json').write_text(
+                json.dumps(vr.extract_source(trial, '孔明', root=root), ensure_ascii=False), encoding='utf-8')
+            (work / 'expect.json').write_text(json.dumps({'schema': vr.EXPECT_SCHEMA, 'voices': {}}),
+                                              encoding='utf-8')
+            for name in ('report.md', 'report.json', 'label.py', 'old/nested/notes.txt', 'broken.json'):
+                (work / name).write_text('「試す」{', encoding='utf-8')
+            source.write_text('「戻る」と言った。\n', encoding='utf-8')
+            (work / 'current.labels.json').write_text(
+                json.dumps(vr.extract_source(source, '孔明', root=root), ensure_ascii=False), encoding='utf-8')
+
+            keep, remove = vr.clean_workdir(root)
+            self.assertTrue((work / 'old' / 'trial.labels.json').exists())
+            self.assertEqual({p.relative_to(work).as_posix() for p in keep},
+                             {'current.labels.json', 'expect.json', 'venv'})
+            self.assertEqual({p.relative_to(work).as_posix() for p in remove},
+                             {'old/trial.labels.json', 'outside.labels.json', 'trial.md', 'report.md',
+                              'report.json', 'label.py', 'old/nested/notes.txt', 'broken.json'})
+
+            vr.clean_workdir(root, apply=True)
+            self.assertEqual(sorted(p.relative_to(work).as_posix() for p in work.iterdir()),
+                             ['current.labels.json', 'expect.json', 'venv'])
+            self.assertEqual(source.read_text(encoding='utf-8'), '「戻る」と言った。\n')
+            vr.clean_workdir(root, apply=True, venv=True)
+            self.assertFalse((work / 'venv').exists())
+
 
 if __name__ == '__main__':
     unittest.main()

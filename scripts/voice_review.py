@@ -8,13 +8,16 @@ import heapq
 from importlib.metadata import version
 import json
 import math
+import os
 from pathlib import Path
 import random
 import re
+import shutil
 import statistics
 
 
 ROOT = Path(__file__).resolve().parent.parent
+WORKDIR = ".voice-review"
 SCHEMA = "voice-review/v1"
 EXPECT_SCHEMA = "voice-review-expect/v1"
 END = "。！？!?"
@@ -1392,6 +1395,56 @@ def write_output(path, text, protected=()):
     target.write_text(text, encoding="utf-8")
 
 
+def current_input(path, root=ROOT):
+    """Labels of the present manuscript and expectations stay; anything else may quote old prose."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+        return False
+    if not isinstance(data, dict):
+        return False
+    if data.get("schema") == EXPECT_SCHEMA:
+        return True
+    if data.get("schema") != SCHEMA or not isinstance(data.get("source"), str):
+        return False
+    try:
+        _, name = relative_source(root / data["source"], root)
+        return name.startswith("manuscript/") and bool(load_manifest(path, root))
+    except (ValueError, OSError, KeyError, TypeError, AttributeError):
+        return False
+
+
+def clean_workdir(root=ROOT, apply=False, venv=False):
+    """List (or delete) work files that may carry prose other than the current manuscript."""
+    work = root / WORKDIR
+    if work.is_symlink():
+        raise ValueError(f"{WORKDIR}がリンクです。手で確認してください")
+    if not work.is_dir():
+        return [], []
+    keep, remove = [], []
+    for directory, subdirs, files in os.walk(work):
+        here = Path(directory)
+        if here == work and "venv" in subdirs:
+            subdirs.remove("venv")
+            (remove if venv else keep).append(here / "venv")
+        links = [d for d in subdirs if (here / d).is_symlink()]
+        for name in sorted(files + links):
+            path = here / name
+            current = not path.is_symlink() and path.suffix == ".json" and current_input(path, root)
+            (keep if current else remove).append(path)
+    if apply:
+        for path in remove:
+            if path.is_dir() and not path.is_symlink():
+                shutil.rmtree(path)
+            else:
+                path.unlink()
+        for directory, _, _ in os.walk(work, topdown=False):
+            here = Path(directory)
+            if here != work and not any(here.iterdir()):
+                here.rmdir()
+    return keep, remove
+
+
 def boolean(value):
     if value not in ("true", "false"):
         raise argparse.ArgumentTypeError("trueかfalseを指定してください")
@@ -1445,6 +1498,9 @@ def main():
     report.add_argument("--repeat-chars", type=int, default=10)
     report.add_argument("--ambiguous-turns", type=int, default=4)
     report.add_argument("--mask", action="append", default=[], help="呼称・名前などをマスク。繰り返し可")
+    clean = commands.add_parser("clean", help=f"{WORKDIR}/から現在の本文と一致しない作業データを一覧・削除する")
+    clean.add_argument("--apply", action="store_true", help="一覧だけでなく実際に削除する")
+    clean.add_argument("--venv", action="store_true", help="仮想環境も削除する")
     args = parser.parse_args()
     try:
         if args.command == "extract":
@@ -1480,6 +1536,15 @@ def main():
             write_output(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n",
                          [ROOT / data["source"]])
             print(f"{changed}単位を更新しました。")
+        elif args.command == "clean":
+            keep, remove = clean_workdir(apply=args.apply, venv=args.venv)
+            show = lambda path: path.relative_to(ROOT).as_posix() + ("/" if path.is_dir() else "")
+            for title, paths in (("削除" if args.apply else "削除対象", remove), ("残す", keep)):
+                print(f"{title} {len(paths)}件")
+                for path in paths:
+                    print(f"  {show(path)}")
+            if remove and not args.apply:
+                print("--applyを付けると削除します。")
         else:
             if min(args.window_tokens, args.min_tokens, args.max_samples, args.min_voice_tokens,
                    args.match_tokens, args.repeats, args.repeat_chars, args.ambiguous_turns,
