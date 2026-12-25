@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "華陽國志 四庫全書本 卷3 蜀志",
+  "authors": [
+    "常璩"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷03",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-25",
+  "fetched_at": "2026-12-25T09:19:59Z",
+  "valid_until": "2027-06-23",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "常璩『華陽國志 四庫全書本 卷3 蜀志』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷03)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の該当記事を閲覧。刊本間の校勘は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷03"
+    ],
+    "confidence": "medium"
+  },
+  "scope": "李冰の水利、犍為郡漢安橋と建安二十一年の李厳の車道。"
+}

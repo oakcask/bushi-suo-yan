@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "水經注 巻二十七 沔水",
+  "authors": [
+    "酈道元"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/水經注/27",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-25",
+  "fetched_at": "2026-12-25T09:19:59Z",
+  "valid_until": "2027-06-23",
+  "freshness_policy": "scholarly-default",
+  "citation_styles": {
+    "markdown": "酈道元『水經注 巻二十七 沔水』、維基文庫。[電子本文](https://zh.wikisource.org/wiki/水經注/27)。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子翻刻の該当記事を閲覧。刊本間の校勘は未実施。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/水經注/27"
+    ],
+    "confidence": "medium"
+  },
+  "scope": "褒水の条。諸葛亮の兄瑾宛書簡の引用と後の修路記事を区別。"
+}

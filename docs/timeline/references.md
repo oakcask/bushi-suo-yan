@@ -22,7 +22,7 @@
 - 陳寿『三国志』、裴松之注：[巻1・武帝紀](https://zh.wikisource.org/wiki/三國志/卷01)、[巻2・文帝紀](https://zh.wikisource.org/wiki/三國志/卷02)、[巻3・明帝紀](https://zh.wikisource.org/wiki/三國志/卷03)：曹操の伸長、魏成立、曹叡即位と改元、蜀軍との戦役。
 - 同書 [巻32・先主伝](https://zh.wikisource.org/wiki/三國志/卷32)、[巻33・後主伝](https://zh.wikisource.org/wiki/三國志/卷33)、[巻35・諸葛亮伝](https://zh.wikisource.org/wiki/三國志/卷35)：劉備の流転・入蜀・東征・託孤、劉禅即位後の編年、諸葛亮の経歴と出師表。
 - 同書 [巻36・関張馬黄趙伝](https://zh.wikisource.org/wiki/三國志/卷36)、[巻37・龐統法正伝](https://zh.wikisource.org/wiki/三國志/卷37)：古参集団、趙雲の別伝、法正の政治・軍事活動。
-- 同書 [巻38・許麋孫簡伊秦伝](https://zh.wikisource.org/wiki/三國志/卷38)、[巻39・董劉馬陳董呂伝](https://zh.wikisource.org/wiki/三國志/卷39)、[巻40・劉彭廖李劉魏楊伝](https://zh.wikisource.org/wiki/三國志/卷40)：蜀科、董和・劉巴・董允、李厳の経歴と書簡。
+- 同書 [巻38・許麋孫簡伊秦伝](https://zh.wikisource.org/wiki/三國志/卷38)、[巻39・董劉馬陳董呂伝](https://zh.wikisource.org/wiki/三國志/卷39)、[巻40・劉彭廖李劉魏楊伝](https://zh.wikisource.org/wiki/三國志/卷40)：蜀科、張温と秦宓の問答、董和・劉巴・董允、李厳の経歴と書簡。
 - 同書 [巻41・霍王向張楊費伝](https://zh.wikisource.org/wiki/三國志/卷41)、[巻42・杜周杜許孟来尹李譙郤伝](https://zh.wikisource.org/wiki/三國志/卷42)、[巻43・黄李呂馬王張伝](https://zh.wikisource.org/wiki/三國志/卷43)、[巻44・蔣琬費禕姜維伝](https://zh.wikisource.org/wiki/三國志/卷44)：後方行政、劉禅への評価、黄権・李恢、宮中人事。
 - 同書 [巻46・孫策伝](https://zh.wikisource.org/wiki/三國志/卷46)、[巻49・劉繇伝](https://zh.wikisource.org/wiki/三國志/卷49)：孫策の江東進出、劉繇の豫章退避、朱皓・笮融・諸葛玄の紛争。197年夏の対袁術討伐の詔を、それ以前の玄の紛争へ前倒ししない。S28参照。
 - 同書 [巻47・呉主伝](https://zh.wikisource.org/wiki/三國志/卷47)：荊州争奪、関羽の最期、黄武紀年と孫権政権。蜀側との年次・戦役叙述の差を照合する。
@@ -30,7 +30,8 @@
 - 司馬光『資治通鑑』[巻61](https://zh.wikisource.org/wiki/資治通鑑/卷061)、『資治通鑑考異』[巻3](https://zh.wikisource.org/wiki/資治通鑑考異/卷03)：195年の劉繇敗走と玄をめぐる紛争の編年、玄の任用者に関する史料選択。独立した同時代証言と数えない。S28参照。
 - 酈道元『水経注』[巻39・贛水](https://zh.wikisource.org/wiki/水經注/39#贛水)：南昌・彭蠡・長江の水系。後漢末の特定の赴任路・水位・所要日数を確定しない。S28参照。
 - 常璩『華陽国志』[巻4・南中志](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷04)：南征後の移動・編成・部曲化・人材登用の補助記事。個別年未詳の U12、解釈の留保は[S27](../sources/s27.md#華陽国志の追加記事を使う場合)。背景の必須条件や採用済みのF項目へ繰り上げない。
-- 常璩『華陽国志』[巻7・劉後主志](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07)：224年の政務、226年の江州移屯、227年二月の漢中出屯。正史本文と同一の史料層とはしない。
+- 常璩『華陽国志』[巻3・蜀志](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷03)の犍為郡に李厳の車道。剣閣道と褒水の桟道については[S37](../sources/s37.md#桟道の場所と時期)に巻2と『水経注』巻27の比較を記す。
+- 常璩『華陽国志』[巻7・劉後主志](https://zh.wikisource.org/wiki/華陽國志_(四庫全書本)/卷07)：224年の政務と張温の来聘、226年の江州移屯、227年二月の漢中出屯。正史本文と同一の史料層とはしない。
 
 再建・整軍については[S34](../sources/s34.md)から、224年の杜微宛書簡、南征後の治戎講武、東方の整備と留府、諸葛喬の輸送の各記事へ戻る。前の調査で照合した書誌は[再建設定の照合記録](../../.bibliography-cache/collections/military-reconstruction-audit.json)にある。
 
