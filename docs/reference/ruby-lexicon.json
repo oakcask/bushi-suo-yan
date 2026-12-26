@@ -346,6 +346,19 @@
       ]
     },
     {
+      "surface": "伊籍",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "伊籍",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "休昭",
       "category": "person",
       "status": "documented",
@@ -563,6 +576,19 @@
       ]
     },
     {
+      "surface": "劉阿",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "劉阿",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "向寵",
       "category": "person",
       "status": "pending",
@@ -613,6 +639,19 @@
         {
           "text": "士元",
           "reading": "しげん"
+        }
+      ]
+    },
+    {
+      "surface": "夏侯淵",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "夏侯淵",
+          "reading": null
         }
       ]
     },
@@ -838,6 +877,19 @@
       ]
     },
     {
+      "surface": "張遼",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "張遼",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "張郃",
       "category": "person",
       "status": "documented",
@@ -861,6 +913,19 @@
       "segments": [
         {
           "text": "張飛",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "張魯",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "張魯",
           "reading": null
         }
       ]
@@ -993,6 +1058,19 @@
       ]
     },
     {
+      "surface": "李異",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "李異",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "杜微",
       "category": "person",
       "status": "pending",
@@ -1001,6 +1079,19 @@
       "segments": [
         {
           "text": "杜微",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "桓公",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "桓公",
           "reading": null
         }
       ]
@@ -1027,6 +1118,19 @@
       "segments": [
         {
           "text": "楊洪",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "楽毅",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "楽毅",
           "reading": null
         }
       ]
@@ -1166,6 +1270,19 @@
       ]
     },
     {
+      "surface": "秦子勅",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "秦子勅",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "秦宓",
       "category": "person",
       "status": "documented",
@@ -1177,6 +1294,19 @@
         {
           "text": "秦宓",
           "reading": "しんふく"
+        }
+      ]
+    },
+    {
+      "surface": "臥龍",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "臥龍",
+          "reading": null
         }
       ]
     },
@@ -1204,6 +1334,19 @@
       "segments": [
         {
           "text": "董允",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "董卓",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "董卓",
           "reading": null
         }
       ]
@@ -1335,6 +1478,19 @@
         {
           "text": "諸葛玄",
           "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "諸葛珪",
+      "category": "person",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "諸葛珪",
+          "reading": "しょかつけい"
         }
       ]
     },
@@ -1586,6 +1742,19 @@
       ]
     },
     {
+      "surface": "南昌",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "南昌",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "南陽",
       "category": "place",
       "status": "pending",
@@ -1663,6 +1832,19 @@
       "segments": [
         {
           "text": "巴東",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "巴西",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "巴西",
           "reading": null
         }
       ]
@@ -1748,6 +1930,19 @@
       ]
     },
     {
+      "surface": "汝南",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "汝南",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "江州",
       "category": "place",
       "status": "pending",
@@ -1782,6 +1977,19 @@
       "segments": [
         {
           "text": "沔水",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "洛陽",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "洛陽",
           "reading": null
         }
       ]
@@ -1825,6 +2033,32 @@
       "segments": [
         {
           "text": "漢中",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "漢嘉",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "漢嘉",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "燕",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "燕",
           "reading": null
         }
       ]
@@ -1929,6 +2163,19 @@
       ]
     },
     {
+      "surface": "秦川",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "秦川",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "秭帰",
       "category": "place",
       "status": "documented",
@@ -1983,6 +2230,19 @@
         {
           "text": "葭萌",
           "reading": "かぼう"
+        }
+      ]
+    },
+    {
+      "surface": "蘭陵",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "蘭陵",
+          "reading": null
         }
       ]
     },
@@ -2380,6 +2640,22 @@
       ]
     },
     {
+      "surface": "創めた",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "創",
+          "reading": "はじ"
+        },
+        {
+          "text": "めた"
+        }
+      ]
+    },
+    {
       "surface": "勝えず",
       "category": "word",
       "status": "documented",
@@ -2597,13 +2873,13 @@
     {
       "surface": "夙夜",
       "category": "word",
-      "status": "pending",
+      "status": "documented",
       "references": [],
-      "note": "",
+      "note": "本文で採用済みの読み。",
       "segments": [
         {
           "text": "夙夜",
-          "reading": null
+          "reading": "しゅくや"
         }
       ]
     },
@@ -3339,6 +3615,32 @@
       ]
     },
     {
+      "surface": "沓",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "沓",
+          "reading": "くつ"
+        }
+      ]
+    },
+    {
+      "surface": "沓脱",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "沓脱",
+          "reading": "くつぬぎ"
+        }
+      ]
+    },
+    {
       "surface": "浚われ",
       "category": "word",
       "status": "documented",
@@ -3808,6 +4110,19 @@
       ]
     },
     {
+      "surface": "秤",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "秤",
+          "reading": "はかり"
+        }
+      ]
+    },
+    {
       "surface": "竈",
       "category": "word",
       "status": "documented",
@@ -3837,6 +4152,35 @@
         },
         {
           "text": "くし"
+        }
+      ]
+    },
+    {
+      "surface": "策ち",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "策",
+          "reading": "むちう"
+        },
+        {
+          "text": "ち"
+        }
+      ]
+    },
+    {
+      "surface": "箪",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "箪",
+          "reading": "たん"
         }
       ]
     },
@@ -3934,6 +4278,19 @@
       ]
     },
     {
+      "surface": "股肱",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "股肱",
+          "reading": "ここう"
+        }
+      ]
+    },
+    {
       "surface": "胄",
       "category": "word",
       "status": "documented",
@@ -3945,6 +4302,19 @@
         {
           "text": "胄",
           "reading": "ちゅう"
+        }
+      ]
+    },
+    {
+      "surface": "胡乱",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "胡乱",
+          "reading": "うろん"
         }
       ]
     },
@@ -4497,6 +4867,19 @@
       ]
     },
     {
+      "surface": "轍",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "轍",
+          "reading": "わだち"
+        }
+      ]
+    },
+    {
       "surface": "迸った",
       "category": "word",
       "status": "documented",
@@ -4511,6 +4894,19 @@
         },
         {
           "text": "った"
+        }
+      ]
+    },
+    {
+      "surface": "鋒",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "本文で採用済みの読み。",
+      "segments": [
+        {
+          "text": "鋒",
+          "reading": "ほこさき"
         }
       ]
     },

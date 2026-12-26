@@ -25,6 +25,24 @@ def evidence(*labels):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_unregistered_uses_whole_runs_and_complete_offline_groups(self):
+        body = xhtml("水田。" + ruby("水", "みず") + "。空。")
+        docs = [dict(author="甲", work="一", group="甲組", url="files/a"),
+                dict(author="乙", work="二", group="乙組", url="files/b")]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            (path / "a").write_bytes(body)
+            (path / "sources.json").write_text(json.dumps(docs), encoding="utf-8")
+            with patch.object(rc, "CACHE", path), patch.object(rc, "SOURCES", path / "sources.json"), \
+                    patch.object(rc, "source_bytes", return_value=body) as fetch:
+                self.assertEqual(rc.unregistered_table({"水"}), {})
+                fetch.assert_not_called()
+                table = rc.unregistered_table({"水", "田", "空"}, "甲組")
+                fetch.assert_called_once_with(docs[0], True)
+        self.assertEqual(rc.score(table["水"], None)[:7], (100, "表記のみ", 1, 1, "1/1", "1/1", 0))
+        self.assertEqual(rc.score(table["田"], None)[1], "比較例なし")
+        self.assertEqual(rc.score(table["空"], None)[0], 0)
+
     def test_parse_and_okurigana(self):
         text, marks = rc.parse_xhtml(xhtml(
             '<h3>見出し</h3>あ<span class="notes">注記</span><em>'

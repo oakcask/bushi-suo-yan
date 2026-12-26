@@ -9,7 +9,7 @@ from pathlib import Path
 
 from manuscript import review_text
 
-from ruby_corpus import HAN, SCORE_COLUMNS, TABLE, read_table, score
+from ruby_corpus import HAN, SCORE_COLUMNS, TABLE, read_table, score, unregistered_table
 
 ROOT = Path(__file__).resolve().parents[1]
 KEEP = ("兵甲", "甲兵", "甲斐", "足の甲", "爪の甲", "案内", "案外", "案じ", "実施案")
@@ -80,6 +80,10 @@ def classify(line, start, end, kind, entries):
         rare = "".join(dict.fromkeys(c for c in word if uncommon(c)))
         if rare:
             return "登録検討", f"第1水準外 {rare}", ""
+        outside = "".join(dict.fromkeys(c for c in word
+                                        if c not in JOYO and c not in JOYO_VARIANTS and c not in "々〇"))
+        if outside:
+            return "登録検討", f"常用漢字表外 {outside}", ""
         return "通常", "未登録の漢字列", ""
     if word not in entries:
         return "不要", "除外語", ""
@@ -127,14 +131,14 @@ def recommend(word, decision, category, points, basis):
     """読みの確認状況と、ルビを振る目安を分ける。"""
     if decision == "不要" or word == "県丞":
         return "省略"
-    if decision in ("読み待ち", "要文脈", "登録検討"):
+    if decision == "要文脈":
         return "保留"
-    if decision == "通常":
-        return "—"
     if word in ("掾", "掾史"):
         return "毎回付与"
     if decision == "再出":
         return "個別検討"
+    if decision == "登録検討" and basis in ("未集計", "比較例なし"):
+        return "付与を優先検討"
     if basis == "未集計":
         return "個別検討"
     if basis == "比較例なし":
@@ -156,7 +160,7 @@ def main():
     parser.add_argument("chapters", nargs="*", type=Path, help="章ファイル（省略時は全章）")
     parser.add_argument("--all", action="store_true", help="通常・不要・再出も含める")
     parser.add_argument("--word", help="指定文字列を含む表記を全件表示")
-    parser.add_argument("--corpus", type=Path, default=TABLE, help="作品別集計表")
+    parser.add_argument("--corpus", type=Path, help="指定の作品別集計表だけを使う")
     parser.add_argument("--group", help="比較する収録区分。中国歴史・伝奇、日本歴史・時代、一般小説")
     args = parser.parse_args()
     chapters = args.chapters or sorted((ROOT / "manuscript").glob("chapter-[0-9][0-9].xml"))
@@ -168,31 +172,41 @@ def main():
     entries = load_entries()
     pattern = matcher(entries)
     try:
-        table = read_table(args.corpus, args.group)
+        table = read_table(args.corpus or TABLE, args.group)
     except ValueError as exc:
         parser.error(str(exc))
     except FileNotFoundError:
         parser.error("集計表がありません。python3 scripts/ruby_corpus.py で再構築できます")
-    scores = {word: score(works, entries.get(word)) for word, works in table.items()}
-    missing = score(None, None)
-    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
-    writer.writerow(["位置", "表記", "区分", "理由・分類", "単語帳の読み", "章内出現順（区分別）", "前後",
-                     *SCORE_COLUMNS, "推奨判定"])
+    results = []
+    unknown = set()
     for path in chapters:
         label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         try:
             lines = review_text(path, path.read_text(encoding="utf-8")).splitlines()
         except (ValueError, OSError) as exc:
             parser.error(f"{label} {exc}")
-        for number, col, word, decision, reason, reading, count, context in review(lines, entries, pattern):
-            if args.word:
-                if args.word not in word:
-                    continue
-            elif not args.all and decision != "要文脈":
-                if decision in ("通常", "不要", "再出") or count > 1:
-                    continue
+        rows = [row for row in review(lines, entries, pattern) if not args.word or args.word in row[2]]
+        results.append((label, rows))
+        unknown.update(row[2] for row in rows if row[3] in ("通常", "登録検討") and row[2] not in table)
+    if args.corpus is None:
+        try:
+            table.update(unregistered_table(unknown, args.group))
+        except (ValueError, OSError) as exc:
+            parser.error(str(exc))
+    scores = {word: score(works, entries.get(word)) for word, works in table.items()}
+    missing = score(None, None)
+    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    writer.writerow(["位置", "表記", "区分", "理由・分類", "単語帳の読み", "章内出現順（区分別）", "前後",
+                     *SCORE_COLUMNS, "推奨判定"])
+    for label, rows in results:
+        for number, col, word, decision, reason, reading, count, context in rows:
             evidence = scores.get(word, missing)
             suggestion = recommend(word, decision, reason, *evidence[:2])
+            if not (args.all or args.word) and decision != "要文脈":
+                if decision in ("不要", "再出") or count > 1:
+                    continue
+                if decision == "通常" and suggestion != "原則付与":
+                    continue
             writer.writerow([f"{label}:{number}:{col}",
                              word, decision, reason, reading, count, context,
                              *evidence, suggestion])

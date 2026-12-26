@@ -1,6 +1,10 @@
+import csv
+import io
 import unittest
+from unittest.mock import patch
 
-from ruby_review import JOYO, load_entries, matcher, recommend, review
+from ruby_corpus import Evidence
+from ruby_review import JOYO, load_entries, main, matcher, recommend, review
 
 
 class RubyReviewTest(unittest.TestCase):
@@ -29,7 +33,7 @@ class RubyReviewTest(unittest.TestCase):
     def test_recommend_without_examples(self):
         rows = self.rows("秭帰 秭帰 子龍 成都 劉備 案 掾 掾 掾史 県丞")
         self.assertEqual([recommend(*r[2:5], "—", "比較例なし") for r in rows],
-                         ["原則付与", "個別検討", "原則付与", "省略", "保留",
+                         ["原則付与", "個別検討", "原則付与", "省略", "原則付与",
                           "保留", "毎回付与", "毎回付与", "毎回付与", "省略"])
         for word, category, expected in [
             ("舫い", "word", "付与を優先検討"), ("歩く", "word", "個別検討"),
@@ -43,6 +47,40 @@ class RubyReviewTest(unittest.TestCase):
                          ["原則省略", "原則省略", "個別検討", "個別検討", "原則付与", "原則付与"])
         self.assertEqual(recommend("秭帰", "初出", "place", "—", "未集計"), "個別検討")
         self.assertEqual(recommend("案", "要文脈", "机か", 100, "読み照合"), "保留")
+
+    def test_unregistered_recommendations_without_guessing_readings(self):
+        del self.entries["鄭"]
+        state, rare, common = self.rows("鄭。𠮷。水。")
+        self.assertEqual(state[3:6], ("登録検討", "常用漢字表外 鄭", ""))
+        for row in state, rare:
+            for basis in "未集計", "比較例なし":
+                self.assertEqual(recommend(*row[2:5], "—", basis), "付与を優先検討")
+        self.assertEqual(recommend(*common[2:5], "—", "未集計"), "個別検討")
+        for row in state, rare, common:
+            self.assertEqual([recommend(*row[2:5], p, "表記のみ") for p in (0, 60, 80)],
+                             ["原則省略", "個別検討", "原則付与"])
+
+    def test_pending_names_and_adopted_readings(self):
+        rows = self.rows("張遼。漢嘉。夙夜。創めた。策ち。策。")
+        self.assertEqual([r[3:6] for r in rows[:2]], [
+            ("読み待ち", "person", ""), ("読み待ち", "place", "")])
+        self.assertEqual([r[5] for r in rows[2:]], ["夙夜《しゅくや》", "創《はじ》", "策《むちう》", ""])
+
+    def test_default_output_includes_high_scoring_unregistered_words(self):
+        ev = Evidence()
+        ev.add("あまあし")
+        table = {"雨脚": {("甲", "一"): ev}}
+        with (patch("sys.argv", ["ruby_review.py", "sample.xml"]),
+              patch("pathlib.Path.read_text", return_value=""),
+              patch("ruby_review.review_text", return_value="雨脚。水。雨脚。鄭。"),
+              patch("ruby_review.load_entries", return_value={}),
+              patch("ruby_review.read_table", return_value={}),
+              patch("ruby_review.unregistered_table", return_value=table),
+              patch("sys.stdout", new_callable=io.StringIO) as output):
+            main()
+        rows = csv.DictReader(io.StringIO(output.getvalue()), delimiter="\t")
+        self.assertEqual([(r["表記"], r["単語帳の読み"], r["推奨判定"]) for r in rows],
+                         [("雨脚", "", "原則付与"), ("鄭", "", "付与を優先検討")])
 
     def test_ambiguous(self):
         rows = self.rows("案の上。文の案。甲を。甲未支給。蕭定公。蕭定。")

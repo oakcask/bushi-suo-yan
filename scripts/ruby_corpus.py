@@ -126,9 +126,11 @@ class Evidence:
             self.counts[value] += 1
 
 
-def collect(sources, words, offline):
+def collect(sources, words, offline, *, kanji_runs=False):
     # 長い登録語内にある短い語を二重に数えない。
-    pattern = re.compile("|".join(map(re.escape, sorted(words, key=lambda w: (-len(w), w)))))
+    pattern = HAN
+    if not kanji_runs:
+        pattern = re.compile("|".join(map(re.escape, sorted(words, key=lambda w: (-len(w), w)))))
     result = defaultdict(Evidence)
     seen = set()
     for source in sources:
@@ -137,9 +139,25 @@ def collect(sources, words, offline):
         seen.add(source["url"])
         text, ruby = parse_xhtml(source_bytes(source, offline))
         for match in pattern.finditer(text):
+            if kanji_runs and match.group() not in words:
+                continue
             key = match.group(), source["author"], source["work"]
             result[key].add(observed(text, ruby, *match.span()))
     return result
+
+
+def unregistered_table(words, group=None):
+    """保存済みの比較作品が揃う場合だけ、独立した漢字列を表記で比較する。"""
+    if not words:
+        return {}
+    sources = [s for s in json.loads(SOURCES.read_text(encoding="utf-8"))
+               if group is None or s["group"] == group]
+    if not all((CACHE / s["url"].rsplit("/", 1)[1]).is_file() for s in sources):
+        return {}
+    table = {word: {} for word in words}
+    for (word, author, work), ev in collect(sources, words, True, kanji_runs=True).items():
+        table[word][author, work] = ev
+    return table
 
 
 def write_table(path, words, result):
