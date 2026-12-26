@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "賜え",
+  "authors": [],
+  "year": null,
+  "venue": "デジタル大辞泉（コトバンク）",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://kotobank.jp/word/%E8%B3%9C%E3%81%88-668272",
+  "publisher": "小学館",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T19:04:30Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[デジタル大辞泉「賜え」](https://kotobank.jp/word/%E8%B3%9C%E3%81%88-668272)（コトバンク）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "辞書の検索結果で該当語義を確認",
+    "sources_checked": [
+      "https://kotobank.jp/word/%E8%B3%9C%E3%81%88-668272"
+    ],
+    "confidence": "medium"
+  }
+}
