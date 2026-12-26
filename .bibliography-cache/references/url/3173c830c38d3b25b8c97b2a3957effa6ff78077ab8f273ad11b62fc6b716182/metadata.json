@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "出師の表（諸葛亮）白文・書き下し文・現代語訳・語釈｜漢文読書",
+  "authors": [],
+  "year": null,
+  "venue": "漢文読書",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://kundoku.org/kyozai/suishi.html",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T19:29:33Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[出師の表（諸葛亮）白文・書き下し文・現代語訳・語釈｜漢文読書](https://kundoku.org/kyozai/suishi.html)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "検索結果の書き下しで夙夜（しゅくや）を確認。",
+    "sources_checked": [
+      "https://kundoku.org/kyozai/suishi.html"
+    ],
+    "confidence": "medium"
+  }
+}
