@@ -15,12 +15,12 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-01",
-  "fetched_at": "2026-11-01T02:49:14.242323+09:00",
-  "valid_until": "2027-04-30",
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T06:25:16+09:00",
+  "valid_until": "2027-06-25",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志』巻39、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷39)（確認：2026-11-01）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻39、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷39)（確認：2026-12-27）。",
     "apa": "",
     "bibtex": ""
   },
@@ -58,5 +58,9 @@
   "epilogue_ideas_verification": {
     "scope": "馬良伝付馬謖の器異・任命・下獄物故。裴注所引襄陽記の父子の比喩、用法と習鑿歯の批評。",
     "limits": "公開電子本文を照合。刊本校勘ではない。終章の採用方針は未決定。"
+  },
+  "ma_su_verification": {
+    "scope": "馬良伝付馬謖の劉備の臨終の戒め、孔明の評価と談論、裴注所引『襄陽記』の建興三年の見送りと南中への献策を公開電子本文で再確認。",
+    "limits": "戒めと託孤の先後・同席者・詳日は未詳。見送りの問答は裴注所引。刊本校勘なし。"
   }
 }
