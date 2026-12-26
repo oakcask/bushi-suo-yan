@@ -1,6 +1,6 @@
 import unittest
 
-from ruby_review import JOYO, load_entries, matcher, review
+from ruby_review import JOYO, load_entries, matcher, recommend, review
 
 
 class RubyReviewTest(unittest.TestCase):
@@ -25,6 +25,24 @@ class RubyReviewTest(unittest.TestCase):
         self.assertEqual([r[:4] for r in rows], [
             (3, 2, "子龍", "初出"), (3, 5, "子龍", "再出")])
         self.assertEqual(self.rows("子龍")[0][3], "初出")
+
+    def test_recommend_without_examples(self):
+        rows = self.rows("秭帰 秭帰 子龍 成都 劉備 案 掾 掾 掾史 県丞")
+        self.assertEqual([recommend(*r[2:5], "—", "比較例なし") for r in rows],
+                         ["原則付与", "個別検討", "原則付与", "省略", "保留",
+                          "保留", "毎回付与", "毎回付与", "毎回付与", "省略"])
+        for word, category, expected in [
+            ("舫い", "word", "付与を優先検討"), ("歩く", "word", "個別検討"),
+            ("建興", "era", "個別検討"), ("丞相", "office", "原則付与"),
+        ]:
+            self.assertEqual(recommend(word, "初出", category, "—", "比較例なし"), expected)
+
+    def test_recommend_score_boundaries(self):
+        self.assertEqual([recommend("秭帰", "初出", "place", p, "読み照合")
+                          for p in (0, 59.9, 60, 79.9, 80, 100)],
+                         ["原則省略", "原則省略", "個別検討", "個別検討", "原則付与", "原則付与"])
+        self.assertEqual(recommend("秭帰", "初出", "place", "—", "未集計"), "個別検討")
+        self.assertEqual(recommend("案", "要文脈", "机か", 100, "読み照合"), "保留")
 
     def test_ambiguous(self):
         rows = self.rows("案の上。文の案。甲を。甲未支給。蕭定公。蕭定。")

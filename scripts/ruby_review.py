@@ -115,6 +115,34 @@ def review(lines, entries, pattern):
             yield number, start+1, word, decision, reason, reading, occurrence, context
 
 
+def recommend(word, decision, category, points, basis):
+    """読みの確認状況と、ルビを振る目安を分ける。"""
+    if decision == "不要" or word == "県丞":
+        return "省略"
+    if decision in ("読み待ち", "要文脈", "登録検討"):
+        return "保留"
+    if decision == "通常":
+        return "—"
+    if word in ("掾", "掾史"):
+        return "毎回付与"
+    if decision == "再出":
+        return "個別検討"
+    if basis == "未集計":
+        return "個別検討"
+    if basis == "比較例なし":
+        # 常用漢字だけの人名・地名・官職等は classify で「不要」になる。
+        if category in NO_RUBY_CATEGORIES:
+            return "原則付与"
+        if category == "word" and any(HAN.fullmatch(c) and uncommon(c) for c in word):
+            return "付与を優先検討"
+        return "個別検討"
+    if points < 60:
+        return "原則省略"
+    if points < 80:
+        return "個別検討"
+    return "原則付与"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chapters", nargs="*", type=Path, help="章ファイル（省略時は全章）")
@@ -141,7 +169,7 @@ def main():
     missing = score(None, None)
     writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
     writer.writerow(["位置", "表記", "区分", "理由・分類", "単語帳の読み", "章内出現順（区分別）", "前後",
-                     *SCORE_COLUMNS])
+                     *SCORE_COLUMNS, "推奨判定"])
     for path in chapters:
         label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         try:
@@ -155,9 +183,11 @@ def main():
             elif not args.all and decision != "要文脈":
                 if decision in ("通常", "不要", "再出") or count > 1:
                     continue
+            evidence = scores.get(word, missing)
+            suggestion = recommend(word, decision, reason, *evidence[:2])
             writer.writerow([f"{label}:{number}:{col}",
                              word, decision, reason, reading, count, context,
-                             *scores.get(word, missing)])
+                             *evidence, suggestion])
 
 
 if __name__ == "__main__":
