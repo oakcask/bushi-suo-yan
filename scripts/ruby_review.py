@@ -13,7 +13,10 @@ from ruby_corpus import HAN, SCORE_COLUMNS, TABLE, read_table, score
 
 ROOT = Path(__file__).resolve().parents[1]
 KEEP = ("兵甲", "甲兵", "甲斐", "足の甲", "爪の甲", "案内", "案外", "案じ", "実施案")
-CONTEXT = {"甲": "防具か", "案": "机か", "戈": "武器か字の部分か"}
+CONTEXT = {
+    "甲": "防具か", "案": "机か", "戈": "武器か字の部分か",
+    "秋": "時機を指すか",
+}
 
 
 # Unihan kJoyoKanji=2010 の本表と、同属性が本表の字を指す4字。
@@ -95,6 +98,11 @@ def classify(line, start, end, kind, entries):
         return "要文脈", CONTEXT[word], reading
     if HAN.fullmatch(line[start-1:start]) or HAN.fullmatch(line[end:end+1]):
         return "要文脈", "前後に漢字", reading
+    if word == "履":
+        if line.startswith(("いた", "いて", "かない", "かず", "き", "く", "けば", "こう"), end):
+            return "不要", "動詞「履く」", ""
+        if not line.startswith(("を", "が", "の", "は", "に", "だ", "ばかり"), end):
+            return "要文脈", "履物を指す名詞か", reading
     return "初出", entry["category"], reading
 
 

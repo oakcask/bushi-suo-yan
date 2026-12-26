@@ -924,6 +924,19 @@
       ]
     },
     {
+      "surface": "曹叡",
+      "category": "person",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "曹叡",
+          "reading": "そうえい"
+        }
+      ]
+    },
+    {
       "surface": "曹操",
       "category": "person",
       "status": "pending",
@@ -2062,6 +2075,21 @@
       ]
     },
     {
+      "surface": "鄭",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese「テイ」「ジョウ」から古代中国の国名に「てい」を採用。",
+      "segments": [
+        {
+          "text": "鄭",
+          "reading": "てい"
+        }
+      ]
+    },
+    {
       "surface": "鄴",
       "category": "place",
       "status": "documented",
@@ -2133,6 +2161,22 @@
         {
           "text": "一輛",
           "reading": "いちりょう"
+        }
+      ]
+    },
+    {
+      "surface": "事える",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "事",
+          "reading": "つか"
+        },
+        {
+          "text": "える"
         }
       ]
     },
@@ -2336,6 +2380,38 @@
       ]
     },
     {
+      "surface": "勝えず",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "勝",
+          "reading": "た"
+        },
+        {
+          "text": "えず"
+        }
+      ]
+    },
+    {
+      "surface": "匪ざる",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "匪",
+          "reading": "あら"
+        },
+        {
+          "text": "ざる"
+        }
+      ]
+    },
+    {
       "surface": "厠",
       "category": "word",
       "status": "documented",
@@ -2532,6 +2608,19 @@
       ]
     },
     {
+      "surface": "履",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。履物を指す名詞に限る。動詞「履く」の活用形には適用しない。",
+      "segments": [
+        {
+          "text": "履",
+          "reading": "くつ"
+        }
+      ]
+    },
+    {
       "surface": "崩殂",
       "category": "word",
       "status": "documented",
@@ -2609,6 +2698,19 @@
         {
           "text": "干戈",
           "reading": "かんか"
+        }
+      ]
+    },
+    {
+      "surface": "年嵩",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "年嵩",
+          "reading": "としかさ"
         }
       ]
     },
@@ -3693,6 +3795,19 @@
       ]
     },
     {
+      "surface": "秋",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。「危急存亡の秋」のように時機を指す場合に限る。季節には適用しない。",
+      "segments": [
+        {
+          "text": "秋",
+          "reading": "とき"
+        }
+      ]
+    },
+    {
       "surface": "竈",
       "category": "word",
       "status": "documented",
@@ -3965,6 +4080,22 @@
         {
           "text": "草廬",
           "reading": "そうろ"
+        }
+      ]
+    },
+    {
+      "surface": "草臥れた",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "草臥",
+          "reading": "くたび"
+        },
+        {
+          "text": "れた"
         }
       ]
     },
@@ -4320,6 +4451,22 @@
       ]
     },
     {
+      "surface": "輔ける",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "輔",
+          "reading": "たす"
+        },
+        {
+          "text": "ける"
+        }
+      ]
+    },
+    {
       "surface": "轂",
       "category": "word",
       "status": "documented",
@@ -4422,6 +4569,22 @@
         },
         {
           "text": "められて"
+        }
+      ]
+    },
+    {
+      "surface": "需め",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "需",
+          "reading": "もと"
+        },
+        {
+          "text": "め"
         }
       ]
     },

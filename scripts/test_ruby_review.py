@@ -58,6 +58,18 @@ class RubyReviewTest(unittest.TestCase):
             "干戈《かんか》", "廂房《しょうぼう》", "矢鏃《しぞく》", "鏃《やじり》",
             "剝《む》", "剝《は》"])
 
+    def test_shoes_and_state_of_zheng(self):
+        rows = self.rows("履き、鄭の人が履を買う。履いて、履いた。履の底。履。")
+        self.assertEqual([(r[2], r[3], r[5]) for r in rows if r[2] in ("履", "鄭")], [
+            ("履", "不要", ""), ("鄭", "初出", "鄭《てい》"),
+            ("履", "初出", "履《くつ》"), ("履", "不要", ""), ("履", "不要", ""),
+            ("履", "再出", "履《くつ》"), ("履", "要文脈", "履《くつ》")])
+
+    def test_context_dependent_kun_readings(self):
+        rows = self.rows("秋に。危急存亡の秋。")
+        self.assertEqual([(r[3], r[5]) for r in rows if r[2] == "秋"],
+                         [("要文脈", "秋《とき》")]*2)
+
     def test_exclusions(self):
         words = "手の甲 札甲 足の甲 爪の甲 甲斐 兵甲 甲兵 案内 案外 実施案 案じ"
         self.assertEqual([(r[2], r[3]) for r in self.rows(words)],
