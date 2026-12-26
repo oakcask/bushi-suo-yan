@@ -15,9 +15,9 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-09",
-  "fetched_at": "2026-11-09T15:56:06.694815+00:00",
-  "valid_until": "2027-05-08",
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T19:38:05.458042+00:00",
+  "valid_until": "2027-06-25",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
     "markdown": "陳壽撰・裴松之注『三國志』巻37、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷37)（確認：2026-10-23）。",
@@ -49,5 +49,6 @@
     "scope": "法正の擅殺と抑制要求、亮の応答。免責の条文とはしない。",
     "limits": "蜀科の条文・刑量・収録範囲を直接伝える史料ではない。",
     "interpretation_source": "docs/sources/s35.md"
-  }
+  },
+  "victim_count_note": "法正伝本文「擅殺毀傷己者數人」。具体的な人数は記されない。"
 }
