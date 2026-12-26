@@ -17,7 +17,7 @@
 リポジトリのルートで Python 3.10 以上を使う。追加パッケージは不要。通常のレビューは同梱の[作品別集計表](ruby-corpus.tsv)を読み、ネット接続なしで標準出力に TSV を出す。
 
 ```sh
-python3 scripts/ruby_review.py manuscript/chapter-01.md
+python3 scripts/ruby_review.py manuscript/chapter-01.xml
 python3 scripts/ruby_review.py --word 踵
 python3 scripts/ruby_review.py --word 踵 --group 一般小説
 mkdir -p .ruby-review
@@ -25,7 +25,7 @@ python3 scripts/ruby_review.py > .ruby-review/candidates.tsv
 python3 scripts/ruby_review.py --all > .ruby-review/all.tsv
 ```
 
-章を省略すると通し番号順に全章を扱い、終章があれば最後に読む。見出しは除く。位置はファイル名、行、列の順。行と列は1始まりで、空行も数え、全角空白も1文字とする。【】内が照合範囲で、左右に同じ行の最大22文字ずつを添える。
+章を省略すると通し番号順に全章を扱い、終章があれば最後に読む。見出しは除く。位置はファイル名、行、列の順。行は原稿の行番号、列は段落の本文先頭から数え、いずれも1始まり。XML のタグ、ルビの読み、脚注とその参照は除き、br は空白1字として数える。ルビの親文字も照合する。【】内が照合範囲で、左右に同じ行の最大22文字ずつを添える。
 
 ## 一覧の読み方
 

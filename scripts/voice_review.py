@@ -15,6 +15,8 @@ import re
 import shutil
 import statistics
 
+from manuscript import review_text
+
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKDIR = ".voice-review"
@@ -248,7 +250,7 @@ def guess_speakers(units, speakers):
 def extract_source(path, narrator, root=ROOT, scene_at=(), speakers=None):
     path, name = relative_source(Path(path), root)
     text = path.read_text(encoding="utf-8")
-    units = split_units(text)
+    units = split_units(review_text(path, text))
     breaks = sorted(set(scene_at))
     scene, previous = 0, None
     for i, unit in enumerate(units):
@@ -286,7 +288,7 @@ def load_manifest(path, root=ROOT):
     text = source.read_text(encoding="utf-8")
     if digest(text) != data.get("sha256"):
         raise ValueError(f"{name}: 本文が変わっています。extractからやり直してください")
-    expected = split_units(text)
+    expected = split_units(review_text(source, text))
     if len(expected) != len(data["units"]):
         raise ValueError(f"{name}: 文の削除・追加はできません。includeで除外してください")
     immutable = ("id", "start", "end", "line", "end_line", "kind", "text")

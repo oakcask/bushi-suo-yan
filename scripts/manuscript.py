@@ -1,0 +1,180 @@
+"""Validate chapter XML and optionally build a local HTML preview."""
+import argparse
+from html import escape
+from pathlib import Path
+import re
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+OPEN = '<article lang="ja">'
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def plain(node):
+    """Keep ruby bases and emphasis, omit readings and note markers."""
+    text = node.text or ""
+    for child in node:
+        if child.tag in ("ruby", "em"):
+            text += child.text or ""
+        elif child.tag == "br":
+            text += " "
+        text += child.tail or ""
+    return text
+
+
+def check_inline(node, refs):
+    for child in node:
+        tag = child.tag
+        if tag == "a" and node.tag == "p":
+            href = child.get("href", "")
+            require(len(child.attrib) == 1 and re.fullmatch(r"#fn[1-9][0-9]*", href)
+                    and not len(child) and (child.text or "").strip(), "脚注参照は <a href=\"#fn1\">注1</a> の形")
+            refs.add(href[1:])
+            continue
+        require(not child.attrib, f"{tag} に属性は指定できません")
+        if tag == "ruby":
+            require((child.text or "").strip() and len(child) == 1 and child[0].tag == "rt"
+                    and not child[0].attrib and not len(child[0]) and (child[0].text or "").strip()
+                    and not child[0].tail, "ruby は親文字と読み一つを指定してください")
+        elif tag == "em":
+            require(not len(child) and (child.text or "").strip(), "em は文字だけを囲みます")
+        else:
+            require(tag == "br" and not len(child) and not child.text, f"使用できない要素または内容 <{tag}>")
+    text = plain(node)
+    require(text and text == text.strip(), "空段落、段落前後の空白・改行は禁止です")
+    require(not re.fullmatch(r"[＊*\s]+", text), "場面転換には hr を使います")
+
+
+def parse(text, title=None):
+    lines = text.removesuffix("\n").split("\n")
+    require(len(lines) >= 4 and lines[0] == OPEN and lines[-1] == "</article>",
+            f'{OPEN} と </article> で章を囲んでください')
+    blocks = []
+    refs, notes = set(), set()
+    previous = None
+    for number, line in enumerate(lines[1:-1], 2):
+        try:
+            require(line.startswith("  <") and line.endswith(">") and "<?" not in line
+                    and "<!" not in line and not re.search(r"\sxmlns[:=\s]", line),
+                    "各要素は半角空白2字で下げて一行に書きます。コメント・宣言は使えません")
+            node = ET.fromstring(line)
+            tag = node.tag
+            require(not any(c in s for s in node.itertext() for c in "\r\n\t"),
+                    "段落内の改行には br を使います")
+            if tag == "hr":
+                require(node.attrib in ({}, {"class": "space"}), "hr の属性は class=space のみです")
+            elif tag != "aside":
+                require(not node.attrib, f"{tag} に属性は指定できません")
+            if number == 2:
+                require(tag == "h1" and not len(node) and (node.text or "").strip(), "先頭に h1 が必要です")
+                require(title is None or node.text == title, f"章題は「{title}」です")
+            elif tag == "p" and not notes:
+                check_inline(node, refs)
+            elif tag == "hr" and previous == "p":
+                require(not len(node) and not node.text, "hr は空要素です")
+            elif tag == "aside" and previous in ("p", "aside"):
+                key = node.get("id", "")
+                require(len(node.attrib) == 1 and re.fullmatch(r"fn[1-9][0-9]*", key)
+                        and key not in notes, "脚注の id が不正または重複しています")
+                notes.add(key)
+                check_inline(node, refs)
+            else:
+                raise ValueError(f"<{tag}> はここに置けません。本文は p、段落間は hr、末尾に aside")
+            blocks.append(node)
+            previous = tag
+        except (ValueError, ET.ParseError) as exc:
+            raise ValueError(f"{number}行目 {exc}") from None
+    require(previous in ("p", "aside"), "章末に段落が必要です")
+    require(refs == notes, f"参照と脚注が対応しません {sorted(refs ^ notes)}")
+    return blocks
+
+
+def review_text(path, text):
+    if path.suffix != ".xml":
+        return text
+    rows = [""]
+    for node in parse(text):
+        rows.append(plain(node) if node.tag == "p" else "＊" if node.tag == "hr" else "")
+    return "\n".join(rows + ["", ""])
+
+
+def validate(root):
+    folder = root / "manuscript"
+    ideas = (root / "docs/ideas/README.md").read_text(encoding="utf-8")
+    catalog = {}
+    part = None
+    for line in ideas.splitlines():
+        if line.startswith("## "):
+            part = line
+        match = re.match(r"- \[(.+?)\]\((chapter-\d\d|epilogue)\.md\)", line)
+        if match:
+            require(part, "章別構想の部見出しがありません")
+            catalog[match[2] + ".xml"] = (part, match[1])
+    require(catalog, "章別構想の索引が読めません")
+    for path in folder.iterdir():
+        if path.name.startswith(("chapter-", "epilogue.")) or path.suffix == ".xml":
+            require(path.name in catalog, f"本文ファイル名を確認してください {path.name}")
+    index = []
+    chapters = {}
+    for name, (part, title) in catalog.items():
+        path = folder / name
+        if not path.exists():
+            continue
+        if part not in index:
+            index.append(part)
+        index.append(f"- [{title}]({name})")
+        try:
+            chapters[path.stem] = parse(path.read_text(encoding="utf-8"), title)
+        except ValueError as exc:
+            raise ValueError(f"{name} {exc}") from None
+    actual = (folder / "README.md").read_text(encoding="utf-8").splitlines()
+    require(index == [s for s in actual if s.startswith(("## ", "- ["))],
+            "manuscript/README.md の部・章題・リンク・順序を章別構想と本文に合わせてください")
+    return chapters
+
+
+def preview(chapters, folder):
+    for asset in ("preview.css", "preview.js"):
+        require((folder.parent / "manuscript" / asset).is_file(), f"{asset} がありません")
+    folder.mkdir(exist_ok=True)
+    head = ('<!doctype html><html lang="ja"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<link rel="stylesheet" href="../manuscript/preview.css">')
+    links = []
+    for stem, blocks in chapters.items():
+        title = escape(blocks[0].text)
+        links.append(f'<li><a href="{stem}.html">{title}</a></li>')
+        body = []
+        for node in blocks:
+            html = ET.tostring(node, encoding="unicode", method="html")
+            if node.tag == "p" and plain(node).startswith(("「", "『")):
+                html = html.replace("<p>", '<p class="flush">', 1)
+            body.append(html)
+        nav = ('<nav><a href="index.html">目次</a>'
+               '<span id="pager" hidden><button id="next" aria-label="次のページ">次へ</button>'
+               '<output aria-live="polite"></output><button id="prev" aria-label="前のページ">前へ</button></span>'
+               '<button id="mode" type="button" aria-controls="chapter">横書きにする</button></nav>')
+        page = (f'{head}<title>{title}</title><body class="reader">{nav}'
+                '<article id="chapter" tabindex="0" class="vertical">\n'
+                + "\n".join(body) + '</article><script src="../manuscript/preview.js"></script></body></html>')
+        (folder / f"{stem}.html").write_text(page, encoding="utf-8")
+    page = head + "<title>不知所言</title><h1>不知所言</h1><ul>" + "".join(links) + "</ul></html>"
+    (folder / "index.html").write_text(page, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--preview", action="store_true", help="検証後に閲覧用HTMLを生成")
+    args = parser.parse_args()
+    try:
+        chapters = validate(ROOT)
+        print(f"本文XML {len(chapters)}章 検証済み")
+        if args.preview:
+            preview(chapters, ROOT / ".preview")
+            print(".preview/index.html")
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))

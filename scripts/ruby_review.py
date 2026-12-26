@@ -1,4 +1,4 @@
-"""ルビなしの章本文から、ルビを検討する位置を TSV で出力する。"""
+"""章本文から、ルビを検討する位置を TSV で出力する。"""
 import argparse
 import csv
 import json
@@ -6,6 +6,8 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+
+from manuscript import review_text
 
 from ruby_corpus import HAN, SCORE_COLUMNS, TABLE, read_table, score
 
@@ -121,8 +123,8 @@ def main():
     parser.add_argument("--corpus", type=Path, default=TABLE, help="作品別集計表")
     parser.add_argument("--group", help="比較する収録区分。中国歴史・伝奇、日本歴史・時代、一般小説")
     args = parser.parse_args()
-    chapters = args.chapters or sorted((ROOT / "manuscript").glob("chapter-[0-9][0-9].md"))
-    epilogue = ROOT / "manuscript/epilogue.md"
+    chapters = args.chapters or sorted((ROOT / "manuscript").glob("chapter-[0-9][0-9].xml"))
+    epilogue = ROOT / "manuscript/epilogue.xml"
     if not args.chapters and epilogue.exists():
         chapters.append(epilogue)
     if not chapters:
@@ -142,7 +144,10 @@ def main():
                      *SCORE_COLUMNS])
     for path in chapters:
         label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
-        lines = path.read_text(encoding="utf-8").splitlines()
+        try:
+            lines = review_text(path, path.read_text(encoding="utf-8")).splitlines()
+        except (ValueError, OSError) as exc:
+            parser.error(f"{label} {exc}")
         for number, col, word, decision, reason, reading, count, context in review(lines, entries, pattern):
             if args.word:
                 if args.word not in word:

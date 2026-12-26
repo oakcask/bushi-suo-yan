@@ -31,7 +31,7 @@
 ```bash
 python3 -m venv .voice-review/venv
 .voice-review/venv/bin/python -m pip install -r scripts/voice-review-requirements.txt
-.voice-review/venv/bin/python scripts/voice_review.py extract manuscript/chapter-01.md --narrator 孔明 \
+.voice-review/venv/bin/python scripts/voice_review.py extract manuscript/chapter-01.xml --narrator 孔明 \
   --speakers '孔明=丞相,劉備=先帝,李厳,蔣琬' --scene-at 120 -o .voice-review/chapter-01.labels.json
 ```
 
@@ -66,7 +66,7 @@ $V scripts/voice_review.py label .voice-review/chapter-01.labels.json --lines 50
 
 章をまたぐ一貫性と人物の変化は、複数章を並べたときに読める。一章だけのレポートでは「評価不可」が多くなる。執筆中は、その章と既存の章を合わせて実行する。終章を抽出する際は `--narrator 歴史家` とする。現時点で終章の本文がなければ比較のための本文を生成しない。改稿するとハッシュ不一致で停止するので、再抽出・再確認する。
 
-`.voice-review/` はGitの対象外。Markdownは読むため、JSONはエージェントが集計・比較するための出力（全組の特徴差、クラスタの構成員などはJSONだけに出す）。本文パスはリポジトリを基準とした相対パス、行番号は1から始まる。既存のラベルJSONをextractで上書きする場合は再確認が必要。本文と入力ファイルへのレポート上書きは拒否する。
+`.voice-review/` はGitの対象外。Markdownは読むため、JSONはエージェントが集計・比較するための出力（全組の特徴差、クラスタの構成員などはJSONだけに出す）。XML は段落の親文字と本文を抽出し、見出し・ルビの読み・脚注と参照を除く。両種の hr を場面境界とし、ハッシュは原稿全体、文字位置は抽出後のテキストを基準にする。本文パスはリポジトリを基準とした相対パス、行番号は1から始まる。既存のラベルJSONをextractで上書きする場合は再確認が必要。本文と入力ファイルへのレポート上書きは拒否する。
 
 ### 作業データの片付け
 
