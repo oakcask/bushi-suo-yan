@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志『天下三分之計(今操已擁百万之衆〜)』現代語訳・書き下し文と解説 / 漢文 by 走るメロス |マナペディア|",
+  "authors": [],
+  "year": null,
+  "venue": "manapedia.jp",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://manapedia.jp/text/3881",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[三国志『天下三分之計(今操已擁百万之衆〜)』現代語訳・書き下し文と解説 / 漢文 by 走るメロス |マナペディア|](https://manapedia.jp/text/3881)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「胄」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://manapedia.jp/text/3881"
+    ],
+    "confidence": "medium"
+  }
+}

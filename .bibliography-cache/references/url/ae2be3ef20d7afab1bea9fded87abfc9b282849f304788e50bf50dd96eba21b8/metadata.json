@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "Unihan Database 17.0.0",
+  "authors": [],
+  "year": 2025,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+  "publisher": "Unicode, Inc.",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:04:15Z",
+  "valid_until": "2027-01-03",
+  "freshness_policy": "law-policy-standard",
+  "citation_styles": {
+    "markdown": "Unicode, Inc.「[Unihan Database 17.0.0](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip)」（2026年12月27日閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "Unihan_OtherMappings.txt の版と kJoyoKanji の値を確認",
+    "sources_checked": [
+      "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+    ],
+    "confidence": "high"
+  }
+}

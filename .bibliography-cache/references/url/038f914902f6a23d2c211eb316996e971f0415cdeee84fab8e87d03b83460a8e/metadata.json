@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "癸巳 - Wikipedia",
+  "authors": [],
+  "year": null,
+  "venue": "ja.wikipedia.org",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ja.wikipedia.org/wiki/%E7%99%B8%E5%B7%B3",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[癸巳 - Wikipedia](https://ja.wikipedia.org/wiki/%E7%99%B8%E5%B7%B3)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「癸巳」の読みの参考。記事冒頭の読みを確認。",
+    "sources_checked": [
+      "https://ja.wikipedia.org/wiki/%E7%99%B8%E5%B7%B3"
+    ],
+    "confidence": "medium"
+  }
+}

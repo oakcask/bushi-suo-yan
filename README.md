@@ -9,3 +9,5 @@
 資料の追加・分割・移動では[資料整理の方針](docs/reference/documentation-authoring.md)を参照する。
 
 執筆中の声のかき分けは[レビューツールの試作](scripts/voice-review.md)で定量的に確認できる。
+
+[ルビの判定基準と確認手順](scripts/ruby-review.md)に沿って、章ごとの候補と本文中の位置を、青空文庫の用例に基づく参考点とともに一覧にできる。

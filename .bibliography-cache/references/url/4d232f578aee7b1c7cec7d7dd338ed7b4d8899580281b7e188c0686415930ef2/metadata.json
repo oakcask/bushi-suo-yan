@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "「中納言」版公開データ　BCCWJ表記表（Version 1.1）",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+  "publisher": "国立国語研究所",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:38:37Z",
+  "valid_until": "2027-06-25",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "国立国語研究所「[「中納言」版公開データ　BCCWJ表記表（Version 1.1）](https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html)」（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開元の表記表と解説を取得し、語彙素読み別の合計頻度と書字形例の内訳を確認。",
+    "sources_checked": [
+      "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+      "https://clrd.ninjal.ac.jp/bccwj/readme.txt",
+      "https://clrd.ninjal.ac.jp/bccwj/BCCWJ_WritingFormTable.xlsx"
+    ],
+    "confidence": "high"
+  }
+}

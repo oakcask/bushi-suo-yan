@@ -1,0 +1,1 @@
+[漢文委員会kanbuniinkai　紀頌之のブログ　女性詩、漢詩・建安六朝・唐詩・李白詩 1000首：李白集校注に基づき時系列に訳注解説 : 白頭吟　卓文君　＜109-＃１＞玉台新詠集　女性詩 543　漢文委員会kanbuniinkai紀頌之の漢詩ブログ1446](https://blog.livedoor.jp/kanbuniinkai10/archives/67693122.html)（2026-12-27 閲覧）

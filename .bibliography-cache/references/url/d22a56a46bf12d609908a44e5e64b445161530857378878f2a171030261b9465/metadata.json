@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "常用漢字表（平成22年内閣告示第2号）",
+  "authors": [],
+  "year": 2010,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/",
+  "publisher": "文化庁",
+  "source_published_at": "2010-11-30",
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:04:15Z",
+  "valid_until": "2027-01-03",
+  "freshness_policy": "law-policy-standard",
+  "citation_styles": {
+    "markdown": "文化庁「[常用漢字表（平成22年内閣告示第2号）](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/)」（2026年12月27日閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "文化庁掲載の告示名と告示日を確認",
+    "sources_checked": [
+      "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/"
+    ],
+    "confidence": "high"
+  }
+}

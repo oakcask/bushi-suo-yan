@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "〖三国志人物伝〗か㉛（隗禧・隗渠・隗囂） | もっと知りたい！三国志",
+  "authors": [],
+  "year": null,
+  "venue": "three-kingdoms.net",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://three-kingdoms.net/31130",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[〖三国志人物伝〗か㉛（隗禧・隗渠・隗囂） | もっと知りたい！三国志](https://three-kingdoms.net/31130)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「越巂」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://three-kingdoms.net/31130"
+    ],
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "十八史略「竭股肱之力（股肱の力を竭くす）」現代語訳・解説 | 古文・漢文の世界",
+  "authors": [],
+  "year": null,
+  "venue": "tanoshi-kobunkanbun.com",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://tanoshi-kobunkanbun.com/kokounotikara-goyaku/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[十八史略「竭股肱之力（股肱の力を竭くす）」現代語訳・解説 | 古文・漢文の世界](https://tanoshi-kobunkanbun.com/kokounotikara-goyaku/)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「效し」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://tanoshi-kobunkanbun.com/kokounotikara-goyaku/"
+    ],
+    "confidence": "medium"
+  }
+}

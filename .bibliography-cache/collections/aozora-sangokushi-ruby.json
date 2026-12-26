@@ -1,0 +1,54 @@
+{
+  "title": "吉川英治『三国志』本編十巻のルビ調査",
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:42:32Z",
+  "sources": [
+    {
+      "record": "url:6fdaa747b9e50bb7aaf565dfe710fd25e735533b98fe02453b879a8120b67416",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52410_51061.html"
+    },
+    {
+      "record": "url:c9a18a8603f7086d17373daead54f829b770571170dad6f978fdaa9eacb1e868",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52411_51062.html"
+    },
+    {
+      "record": "url:2e0ae63825c2b6add1c1f9d96f63c35158e87607934bffb1af6fbab4fd0a9149",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52412_51063.html"
+    },
+    {
+      "record": "url:707dbf4c5c3f9a8a9310c48341c79dd75621e7d37b3d0d066dffe55f3df57fe7",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52413_51064.html"
+    },
+    {
+      "record": "url:dfbc8a163601e6e95b7a973f1b575f07aaf3a39b6630b01ebfc31c44324a7560",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52414_51065.html"
+    },
+    {
+      "record": "url:0c62d2e6422e11765cc7a40222a6ba47aa839d4315e3b91807d65b55ee718e04",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52415_51066.html"
+    },
+    {
+      "record": "url:40ae28c552527f15e63545cb986eb74ec13c2686a46afc655e40aa3916e93e6d",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52416_51488.html"
+    },
+    {
+      "record": "url:0e1e223184ca1f47650f0b7578970df7c3fea576cfb28308bea3be2a21f4208b",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52417_51068.html"
+    },
+    {
+      "record": "url:29922765f67a688ab4809529d0f5037b233453e9bed47927bf982c9fa38d6f63",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52418_51069.html"
+    },
+    {
+      "record": "url:7fa757600fc77d49679b49d5131d0aee807f9e5e75cf8d008e3bdae1aff41e15",
+      "text_url": "https://www.aozora.gr.jp/cards/001562/files/52419_51070.html"
+    }
+  ],
+  "method": "青空文庫 XHTML 本文を取得。見出しを除き、文字列ごとにルビ親文字との完全一致、部分的な重なり、ルビなしを区別。",
+  "observations": [
+    "髻は7例すべてが「もとどり」。",
+    "踵は10例中きびす7、かかと1、くびす1、ルビなし1。",
+    "趙雲は386例中、単独ルビ50、複合ルビ9、ルビなし327。"
+  ],
+  "limits": "語境界・外字は未補正。ルビのない語の読みは推定しない。単一作品の事例であり読者の正答率を示さない。"
+}

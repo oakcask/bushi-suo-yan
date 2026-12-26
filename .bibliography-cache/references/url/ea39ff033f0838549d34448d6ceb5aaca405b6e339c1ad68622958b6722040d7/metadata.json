@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "「真・三國無双」シリーズ　キャラクター人気投票　結果発表",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.gamecity.ne.jp/smusou/vote/",
+  "publisher": "コーエーテクモゲームス",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:38:37Z",
+  "valid_until": "2027-06-25",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "コーエーテクモゲームス「[「真・三國無双」シリーズ　キャラクター人気投票　結果発表](https://www.gamecity.ne.jp/smusou/vote/)」（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公式結果で趙雲の順位を確認。投票者以外の認知度や読字率を示す資料ではない。",
+    "sources_checked": [
+      "https://www.gamecity.ne.jp/smusou/vote/"
+    ],
+    "confidence": "high"
+  }
+}

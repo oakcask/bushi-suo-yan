@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志の時代の官職（地方） - 後漢と三国",
+  "authors": [],
+  "year": null,
+  "venue": "jkkmemstw.com",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://jkkmemstw.com/index-seisi/kan-chi/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[三国志の時代の官職（地方） - 後漢と三国](https://jkkmemstw.com/index-seisi/kan-chi/)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「掾」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://jkkmemstw.com/index-seisi/kan-chi/"
+    ],
+    "confidence": "medium"
+  }
+}

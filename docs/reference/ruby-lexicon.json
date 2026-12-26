@@ -5,10 +5,8 @@
       "surface": "建安",
       "category": "era",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "建安",
@@ -20,10 +18,8 @@
       "surface": "建興",
       "category": "era",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-05.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "建興",
@@ -35,10 +31,8 @@
       "surface": "章武",
       "category": "era",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "章武",
@@ -50,10 +44,8 @@
       "surface": "丞相",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "丞相",
@@ -65,10 +57,8 @@
       "surface": "丞相府",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "丞相府",
@@ -80,10 +70,8 @@
       "surface": "中都護",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "中都護",
@@ -95,10 +83,8 @@
       "surface": "主簿",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-04.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "主簿",
@@ -110,10 +96,8 @@
       "surface": "令史",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-03.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "令史",
@@ -125,10 +109,8 @@
       "surface": "侍中",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-04.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "侍中",
@@ -140,10 +122,8 @@
       "surface": "侍郎",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-08.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "侍郎",
@@ -155,10 +135,8 @@
       "surface": "参軍",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "参軍",
@@ -167,13 +145,24 @@
       ]
     },
     {
+      "surface": "司馬",
+      "category": "office",
+      "status": "pending",
+      "references": [],
+      "note": "作者指定の官職例。",
+      "segments": [
+        {
+          "text": "司馬",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "太守",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "太守",
@@ -185,10 +174,8 @@
       "surface": "尚書",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "尚書",
@@ -200,10 +187,8 @@
       "surface": "尚書令",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "尚書令",
@@ -215,10 +200,8 @@
       "surface": "府吏",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "府吏",
@@ -227,13 +210,41 @@
       ]
     },
     {
+      "surface": "掾",
+      "category": "office",
+      "status": "documented",
+      "references": [
+        "https://jkkmemstw.com/index-seisi/kan-chi/"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "掾",
+          "reading": "えん"
+        }
+      ]
+    },
+    {
+      "surface": "掾史",
+      "category": "office",
+      "status": "documented",
+      "references": [
+        "https://hajimete-sangokushi.com/2018/11/23/%E5%85%AC%E5%85%B1%E4%BA%8B%E6%A5%AD%E8%B1%AA%E6%97%8F/"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "掾史",
+          "reading": "えんし"
+        }
+      ]
+    },
+    {
       "surface": "校尉",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-08.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "校尉",
@@ -245,10 +256,8 @@
       "surface": "留府",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "留府",
@@ -257,13 +266,52 @@
       ]
     },
     {
+      "surface": "県丞",
+      "category": "office",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "県丞",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "翊軍将軍",
+      "category": "office",
+      "status": "documented",
+      "references": [
+        "https://hajimete-sangokushi.com/2016/03/14/post-10451/"
+      ],
+      "note": "「翊軍」（よくぐん）に将軍が続く官名。",
+      "segments": [
+        {
+          "text": "翊軍将軍",
+          "reading": "よくぐんしょうぐん"
+        }
+      ]
+    },
+    {
+      "surface": "軍司馬",
+      "category": "office",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "軍司馬",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "軍吏",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "軍吏",
@@ -272,13 +320,24 @@
       ]
     },
     {
+      "surface": "軍師将軍",
+      "category": "office",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "軍師将軍",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "長史",
       "category": "office",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "長史",
@@ -347,6 +406,21 @@
       ]
     },
     {
+      "surface": "公孫瓚",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E5%85%AC%E5%AD%AB%E7%93%9A-62648"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "公孫瓚",
+          "reading": "こうそんさん"
+        }
+      ]
+    },
+    {
       "surface": "公衡",
       "category": "person",
       "status": "documented",
@@ -380,10 +454,8 @@
       "surface": "劉備",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "劉備",
@@ -395,10 +467,8 @@
       "surface": "劉巴",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-03.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "劉巴",
@@ -407,17 +477,47 @@
       ]
     },
     {
+      "surface": "劉琦",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%8A%89%E7%90%A6"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "劉琦",
+          "reading": "りゅうき"
+        }
+      ]
+    },
+    {
+      "surface": "劉琮",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%8A%89%E7%90%AE"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "劉琮",
+          "reading": "りゅうそう"
+        }
+      ]
+    },
+    {
       "surface": "劉璋",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-03.md"
+        "https://sangokushi-biyori.com/character-data-gunyushoko-25"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "劉璋",
-          "reading": null
+          "reading": "りゅうしょう"
         }
       ]
     },
@@ -425,10 +525,8 @@
       "surface": "劉禅",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "劉禅",
@@ -437,13 +535,26 @@
       ]
     },
     {
+      "surface": "劉繇",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%8A%89%E7%B9%87"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "劉繇",
+          "reading": "りゅうよう"
+        }
+      ]
+    },
+    {
       "surface": "劉表",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-07.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "劉表",
@@ -455,10 +566,8 @@
       "surface": "向寵",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-08.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "向寵",
@@ -470,13 +579,24 @@
       "surface": "向朗",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "向朗",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "呂布",
+      "category": "person",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "呂布",
           "reading": null
         }
       ]
@@ -575,10 +695,8 @@
       "surface": "孟建",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-11.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "孟建",
@@ -617,17 +735,45 @@
       ]
     },
     {
-      "surface": "崔州平",
+      "surface": "孫権",
       "category": "person",
       "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "孫権",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "宗瑋",
+      "category": "person",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-11.md"
+        "https://3goku.com/?j1=1959"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "宗瑋",
+          "reading": "そうい"
+        }
+      ]
+    },
+    {
+      "surface": "崔州平",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://hajimete-sangokushi.com/dictionary/dictionary-sa/"
+      ],
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "崔州平",
-          "reading": null
+          "reading": "さいしゅうへい"
         }
       ]
     },
@@ -679,15 +825,30 @@
     {
       "surface": "張裔",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-01.md"
+        "https://koganezawa.main.jp/3gokusi/4ta/2ti.html"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "張裔",
-          "reading": null
+          "reading": "ちょうえい"
+        }
+      ]
+    },
+    {
+      "surface": "張郃",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E5%BC%B5%E9%83%83-1563344"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "張郃",
+          "reading": "ちょうこう"
         }
       ]
     },
@@ -695,10 +856,8 @@
       "surface": "張飛",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "張飛",
@@ -710,10 +869,8 @@
       "surface": "徐庶",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-11.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "徐庶",
@@ -752,13 +909,26 @@
       ]
     },
     {
+      "surface": "曹丕",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://koganezawa.main.jp/3gokusi/3sa/souhi.html"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "曹丕",
+          "reading": "そうひ"
+        }
+      ]
+    },
+    {
       "surface": "曹操",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "曹操",
@@ -767,13 +937,41 @@
       ]
     },
     {
+      "surface": "朱皓",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E6%9C%B1%E7%9A%93"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "朱皓",
+          "reading": "しゅこう"
+        }
+      ]
+    },
+    {
+      "surface": "李傕",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E6%9D%8E%E5%82%95"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "李傕",
+          "reading": "りかく"
+        }
+      ]
+    },
+    {
       "surface": "李厳",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "李厳",
@@ -785,10 +983,8 @@
       "surface": "杜微",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-08.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "杜微",
@@ -800,10 +996,8 @@
       "surface": "楊儀",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "楊儀",
@@ -815,10 +1009,8 @@
       "surface": "楊洪",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "楊洪",
@@ -845,10 +1037,8 @@
       "surface": "法正",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-03.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "法正",
@@ -872,32 +1062,48 @@
       ]
     },
     {
+      "surface": "潘",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/zhjaword/%E6%BD%98"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "潘",
+          "reading": "はん"
+        }
+      ]
+    },
+    {
       "surface": "潘共",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-02.md"
+        "../scenes/chapter-02.md",
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "潘恭と同一人物の兵籍表記。「共」は Unihan の字音キョウを採用。設定に明記された読みは「潘恭」の方。",
       "segments": [
         {
           "text": "潘共",
-          "reading": null
+          "reading": "はんきょう"
         }
       ]
     },
     {
       "surface": "潘恭",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-02.md"
+        "../scenes/chapter-02.md"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "創作人物。人物設定に明記された姓名の読み。",
       "segments": [
         {
           "text": "潘恭",
-          "reading": null
+          "reading": "はんきょう"
         }
       ]
     },
@@ -934,15 +1140,45 @@
     {
       "surface": "石韜",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-11.md"
+        "https://hajimete-sangokushi.com/dictionary/dictionary-se/"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "石韜",
-          "reading": null
+          "reading": "せきとう"
+        }
+      ]
+    },
+    {
+      "surface": "秦宓",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://hajimete-sangokushi.com/dictionary/dictionary-si/"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "秦宓",
+          "reading": "しんふく"
+        }
+      ]
+    },
+    {
+      "surface": "范彊",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E8%8C%83%E5%BD%8A"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "范彊",
+          "reading": "はんきょう"
         }
       ]
     },
@@ -950,10 +1186,8 @@
       "surface": "董允",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-08.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "董允",
@@ -965,10 +1199,8 @@
       "surface": "董和",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-03.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "董和",
@@ -977,17 +1209,32 @@
       ]
     },
     {
+      "surface": "蔣",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://sangokushi-biyori.com/character-data-shoku-major-61"
+      ],
+      "note": "蔣琬の姓。",
+      "segments": [
+        {
+          "text": "蔣",
+          "reading": "しょう"
+        }
+      ]
+    },
+    {
       "surface": "蔣琬",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-01.md"
+        "https://koganezawa.main.jp/3gokusi/3sa/syouen.html"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "蔣琬",
-          "reading": null
+          "reading": "しょうえん"
         }
       ]
     },
@@ -1007,17 +1254,48 @@
       ]
     },
     {
+      "surface": "袁氏",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://three-kingdoms.net/23454"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "袁氏",
+          "reading": "えんし"
+        }
+      ]
+    },
+    {
+      "surface": "袁紹",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://koganezawa.main.jp/3gokusi/1a/ensyou.html"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "袁紹",
+          "reading": "えんしょう"
+        }
+      ]
+    },
+    {
       "surface": "袁術",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-02.md"
+        "https://koganezawa.main.jp/3gokusi/1a/enjyutu.html",
+        "https://kotobank.jp/word/%E8%A2%81%E8%A1%93-1150199"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "人物事典の「えんじゅつ」を採用。コトバンク掲載の「えんすい」とする説もある。",
       "segments": [
         {
           "text": "袁術",
-          "reading": null
+          "reading": "えんじゅつ"
         }
       ]
     },
@@ -1025,10 +1303,8 @@
       "surface": "許靖",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-05.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "許靖",
@@ -1040,10 +1316,8 @@
       "surface": "諸葛玄",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-10.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "諸葛玄",
@@ -1054,45 +1328,90 @@
     {
       "surface": "費禕",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-08.md"
+        "https://kotobank.jp/word/%E8%B2%BB%E7%A6%95-1581219"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "費禕",
-          "reading": null
+          "reading": "ひい"
+        }
+      ]
+    },
+    {
+      "surface": "趙",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/zhjaword/%E8%B5%B5"
+      ],
+      "note": "姓。将軍は呼称として切り分ける。",
+      "segments": [
+        {
+          "text": "趙",
+          "reading": "ちょう"
         }
       ]
     },
     {
       "surface": "趙雲",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-02.md"
+        "https://kotobank.jp/word/%E8%B6%99%E9%9B%B2-1563229"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "趙雲",
-          "reading": null
+          "reading": "ちょううん"
         }
       ]
     },
     {
       "surface": "郭攸之",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-08.md"
+        "https://hajimete-sangokushi.com/dictionary/dictionary-ka/"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "郭攸之",
-          "reading": null
+          "reading": "かくゆうし"
+        }
+      ]
+    },
+    {
+      "surface": "郭汜",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E9%83%AD%E6%B1%9C"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "郭汜",
+          "reading": "かくし"
+        }
+      ]
+    },
+    {
+      "surface": "鄧芝",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://sangokushi-biyori.com/character-data-shoku-major-67"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "鄧芝",
+          "reading": "とうし"
         }
       ]
     },
@@ -1115,10 +1434,8 @@
       "surface": "関羽",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "関羽",
@@ -1130,10 +1447,8 @@
       "surface": "陳到",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-09.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "陳到",
@@ -1157,13 +1472,26 @@
       ]
     },
     {
+      "surface": "鮑叔",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E9%AE%91%E5%8F%94"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "鮑叔",
+          "reading": "ほうしゅく"
+        }
+      ]
+    },
+    {
       "surface": "黄権",
       "category": "person",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-04.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "黄権",
@@ -1172,17 +1500,62 @@
       ]
     },
     {
+      "surface": "龐徳公",
+      "category": "person",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E9%BE%90%E5%BE%B3%E5%85%AC"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "龐徳公",
+          "reading": "ほうとくこう"
+        }
+      ]
+    },
+    {
       "surface": "龐統",
       "category": "person",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-11.md"
+        "https://kotobank.jp/word/%E9%BE%90%E7%B5%B1-1591937"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "龐統",
-          "reading": null
+          "reading": "ほうとう"
+        }
+      ]
+    },
+    {
+      "surface": "下邳",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ktymtskz.my.coocan.jp/E/GG/cikotei4.htm"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "下邳",
+          "reading": "かひ"
+        }
+      ]
+    },
+    {
+      "surface": "冀州",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%86%80%E5%B7%9E"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "冀州",
+          "reading": "きしゅう"
         }
       ]
     },
@@ -1190,10 +1563,8 @@
       "surface": "南中",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-07.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "南中",
@@ -1205,10 +1576,8 @@
       "surface": "南陽",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-07.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "南陽",
@@ -1217,13 +1586,24 @@
       ]
     },
     {
+      "surface": "夏口",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "夏口",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "夷陵",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "夷陵",
@@ -1232,13 +1612,41 @@
       ]
     },
     {
+      "surface": "小沛",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://style-lift.net/three-kingdoms-records/places/xiaopei/"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "小沛",
+          "reading": "しょうはい"
+        }
+      ]
+    },
+    {
+      "surface": "巫",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://hajimete-sangokushi.com/2016/10/26/%E3%80%90%E9%A9%9A%E6%84%95%E3%81%AE%E4%BA%8B%E5%AE%9F%E3%80%91%E4%B8%89%E5%9B%BD%E5%BF%97%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E4%BA%94%E5%9B%BD%E5%BF%97%E3%81%A0%E3%81%A3%E3%81%9F%EF%BC%81%E5%A3%AB/"
+      ],
+      "note": "巫県の地名。",
+      "segments": [
+        {
+          "text": "巫",
+          "reading": "ふ"
+        }
+      ]
+    },
+    {
       "surface": "巴東",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-07.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "巴東",
@@ -1247,13 +1655,52 @@
       ]
     },
     {
+      "surface": "巴郡",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "巴郡",
+          "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "常山",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%B1%B1%E9%83%A1"
+      ],
+      "note": "冀州の常山郡。",
+      "segments": [
+        {
+          "text": "常山",
+          "reading": "じょうざん"
+        }
+      ]
+    },
+    {
+      "surface": "広漢",
+      "category": "place",
+      "status": "pending",
+      "references": [],
+      "note": "",
+      "segments": [
+        {
+          "text": "広漢",
+          "reading": null
+        }
+      ]
+    },
+    {
       "surface": "徐州",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "徐州",
@@ -1265,10 +1712,8 @@
       "surface": "成都",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "成都",
@@ -1280,10 +1725,8 @@
       "surface": "永安",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "永安",
@@ -1295,10 +1738,8 @@
       "surface": "江州",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "江州",
@@ -1310,10 +1751,8 @@
       "surface": "江陵",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "江陵",
@@ -1325,10 +1764,8 @@
       "surface": "沔水",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-11.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "沔水",
@@ -1337,13 +1774,41 @@
       ]
     },
     {
+      "surface": "淮南",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E6%B7%AE%E5%8D%97-664374"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "淮南",
+          "reading": "わいなん"
+        }
+      ]
+    },
+    {
+      "surface": "渭",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://www.historist.jp/word_w_i/entry/039764/"
+      ],
+      "note": "渭水の略称。",
+      "segments": [
+        {
+          "text": "渭",
+          "reading": "い"
+        }
+      ]
+    },
+    {
       "surface": "漢中",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "漢中",
@@ -1352,13 +1817,41 @@
       ]
     },
     {
+      "surface": "牂牁",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E7%89%82%E7%89%81%E9%83%A1"
+      ],
+      "note": "郡名。「しょうか」を採用。「そうか」とも読む。",
+      "segments": [
+        {
+          "text": "牂牁",
+          "reading": "しょうか"
+        }
+      ]
+    },
+    {
+      "surface": "犍為",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://3goku.com/sp/?c1=0066"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "犍為",
+          "reading": "けんい"
+        }
+      ]
+    },
+    {
       "surface": "犍為郡",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "犍為郡",
@@ -1367,13 +1860,41 @@
       ]
     },
     {
+      "surface": "猇亭",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://threekingdomsodyssey.com/ja/events/117"
+      ],
+      "note": "「こうてい」を採用。「おうてい」とも読む。",
+      "segments": [
+        {
+          "text": "猇亭",
+          "reading": "こうてい"
+        }
+      ]
+    },
+    {
+      "surface": "琅邪",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E7%90%85%E9%82%AA%E9%83%A1"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "琅邪",
+          "reading": "ろうや"
+        }
+      ]
+    },
+    {
       "surface": "白帝",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "白帝",
@@ -1385,10 +1906,8 @@
       "surface": "益州",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-03.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "益州",
@@ -1399,15 +1918,30 @@
     {
       "surface": "秭帰",
       "category": "place",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-04.md"
+        "https://sangokushi-biyori.com/reference-xianming-yanzhou2"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "秭帰",
-          "reading": null
+          "reading": "しき"
+        }
+      ]
+    },
+    {
+      "surface": "臨邛",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://blog.livedoor.jp/kanbuniinkai10/archives/67693122.html"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "臨邛",
+          "reading": "りんきょう"
         }
       ]
     },
@@ -1415,10 +1949,8 @@
       "surface": "荊州",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-02.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "荊州",
@@ -1427,32 +1959,62 @@
       ]
     },
     {
+      "surface": "葭萌",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://jkkmemstw.com/index-seisi/chi-syu/deki-eki3/"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "葭萌",
+          "reading": "かぼう"
+        }
+      ]
+    },
+    {
+      "surface": "蜀",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "蜀",
+          "reading": "しょく"
+        }
+      ]
+    },
+    {
       "surface": "蜀郡",
       "category": "place",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-01.md"
+        "https://sangokushi-biyori.com/reference-xianming-yizhou"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "蜀郡",
-          "reading": null
+          "reading": "しょくぐん"
         }
       ]
     },
     {
       "surface": "襄陽",
       "category": "place",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-02.md"
+        "https://kotobank.jp/word/%E8%A5%84%E9%99%BD-843057"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "襄陽",
-          "reading": null
+          "reading": "じょうよう"
         }
       ]
     },
@@ -1460,10 +2022,8 @@
       "surface": "西城",
       "category": "place",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-10.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "西城",
@@ -1474,15 +2034,201 @@
     {
       "surface": "豫章",
       "category": "place",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-10.md"
+        "https://sangokushi-biyori.com/reference-xianming-yangzhou"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "豫章",
-          "reading": null
+          "reading": "よしょう"
+        }
+      ]
+    },
+    {
+      "surface": "越巂",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://three-kingdoms.net/31130"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "越巂",
+          "reading": "えっすい"
+        }
+      ]
+    },
+    {
+      "surface": "鄴",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E9%84%B4-52364"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "鄴",
+          "reading": "ぎょう"
+        }
+      ]
+    },
+    {
+      "surface": "閬中",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://sangokushi-biyori.com/reference-xianming-yizhou"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "閬中",
+          "reading": "ろうちゅう"
+        }
+      ]
+    },
+    {
+      "surface": "雍",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E9%9B%8D%E5%B7%9E"
+      ],
+      "note": "雍州の略称。",
+      "segments": [
+        {
+          "text": "雍",
+          "reading": "よう"
+        }
+      ]
+    },
+    {
+      "surface": "魏",
+      "category": "place",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "魏",
+          "reading": "ぎ"
+        }
+      ]
+    },
+    {
+      "surface": "一輛",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "一輛",
+          "reading": "いちりょう"
+        }
+      ]
+    },
+    {
+      "surface": "佩びて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「佩びる」（おびる）に基づく。",
+      "segments": [
+        {
+          "text": "佩",
+          "reading": "お"
+        },
+        {
+          "text": "びて"
+        }
+      ]
+    },
+    {
+      "surface": "侍婢",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "侍婢",
+          "reading": "じひ"
+        }
+      ]
+    },
+    {
+      "surface": "俯伏し",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E4%BF%AF%E3%81%97-440881"
+      ],
+      "note": "「俯し」（うつぶし）に相当する表記として採用。",
+      "segments": [
+        {
+          "text": "俯伏",
+          "reading": "うつぶ"
+        },
+        {
+          "text": "し"
+        }
+      ]
+    },
+    {
+      "surface": "倅",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "倅",
+          "reading": "せがれ"
+        }
+      ]
+    },
+    {
+      "surface": "六韜",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%9F%9C"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "六韜",
+          "reading": "りくとう"
+        }
+      ]
+    },
+    {
+      "surface": "几帳面",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "几帳面",
+          "reading": "きちょうめん"
         }
       ]
     },
@@ -1490,10 +2236,8 @@
       "surface": "出師表",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-05.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "出師表",
@@ -1502,13 +2246,284 @@
       ]
     },
     {
+      "surface": "剝いて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「剥く」（むく）に基づく。",
+      "segments": [
+        {
+          "text": "剝",
+          "reading": "む"
+        },
+        {
+          "text": "いて"
+        }
+      ]
+    },
+    {
+      "surface": "剝がして",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「剥がす」（はがす）に基づく。",
+      "segments": [
+        {
+          "text": "剝",
+          "reading": "は"
+        },
+        {
+          "text": "がして"
+        }
+      ]
+    },
+    {
+      "surface": "剝がれ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「剥がれる」（はがれる）に基づく。",
+      "segments": [
+        {
+          "text": "剝",
+          "reading": "は"
+        },
+        {
+          "text": "がれ"
+        }
+      ]
+    },
+    {
+      "surface": "剝けて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「剥ける」（むける）に基づく。",
+      "segments": [
+        {
+          "text": "剝",
+          "reading": "む"
+        },
+        {
+          "text": "けて"
+        }
+      ]
+    },
+    {
+      "surface": "剝ける",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「剥ける」（むける）に基づく。",
+      "segments": [
+        {
+          "text": "剝",
+          "reading": "む"
+        },
+        {
+          "text": "ける"
+        }
+      ]
+    },
+    {
+      "surface": "厠",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "厠",
+          "reading": "かわや"
+        }
+      ]
+    },
+    {
+      "surface": "号咷",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://blog.livedoor.jp/kanbuniinkai10-tohoshi/archives/67154544.html"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "号咷",
+          "reading": "ごうとう"
+        }
+      ]
+    },
+    {
+      "surface": "咎め",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「咎める」（とがめる）に基づく。",
+      "segments": [
+        {
+          "text": "咎",
+          "reading": "とが"
+        },
+        {
+          "text": "め"
+        }
+      ]
+    },
+    {
+      "surface": "唸った",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「唸る」（うなる）に基づく。",
+      "segments": [
+        {
+          "text": "唸",
+          "reading": "うな"
+        },
+        {
+          "text": "った"
+        }
+      ]
+    },
+    {
+      "surface": "啜った",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「啜る」（すする）に基づく。",
+      "segments": [
+        {
+          "text": "啜",
+          "reading": "すす"
+        },
+        {
+          "text": "った"
+        }
+      ]
+    },
+    {
+      "surface": "嗄れた",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「嗄れる」（かれる）に基づく。",
+      "segments": [
+        {
+          "text": "嗄",
+          "reading": "か"
+        },
+        {
+          "text": "れた"
+        }
+      ]
+    },
+    {
+      "surface": "嗅いで",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「嗅ぐ」（かぐ）に基づく。",
+      "segments": [
+        {
+          "text": "嗅",
+          "reading": "か"
+        },
+        {
+          "text": "いで"
+        }
+      ]
+    },
+    {
+      "surface": "嗅ぎ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「嗅ぐ」（かぐ）に基づく。",
+      "segments": [
+        {
+          "text": "嗅",
+          "reading": "か"
+        },
+        {
+          "text": "ぎ"
+        }
+      ]
+    },
+    {
+      "surface": "嗚咽",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "嗚咽",
+          "reading": "おえつ"
+        }
+      ]
+    },
+    {
+      "surface": "埒",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "埒",
+          "reading": "らち"
+        }
+      ]
+    },
+    {
+      "surface": "壺",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "壺",
+          "reading": "つぼ"
+        }
+      ]
+    },
+    {
       "surface": "夙夜",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "夙夜",
@@ -1519,30 +2534,282 @@
     {
       "surface": "崩殂",
       "category": "word",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-01.md"
+        "https://kotobank.jp/word/%E5%B4%A9%E6%AE%82-381883"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "参照先の読みを採用。",
       "segments": [
         {
           "text": "崩殂",
-          "reading": null
+          "reading": "ほうそ"
+        }
+      ]
+    },
+    {
+      "surface": "嵌まり",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「嵌まる」（はまる）に基づく。",
+      "segments": [
+        {
+          "text": "嵌",
+          "reading": "は"
+        },
+        {
+          "text": "まり"
+        }
+      ]
+    },
+    {
+      "surface": "已に",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「已に」（すでに）に基づく。",
+      "segments": [
+        {
+          "text": "已",
+          "reading": "すで"
+        },
+        {
+          "text": "に"
+        }
+      ]
+    },
+    {
+      "surface": "帛",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "帛",
+          "reading": "きぬ"
+        }
+      ]
+    },
+    {
+      "surface": "干戈",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "干戈",
+          "reading": "かんか"
         }
       ]
     },
     {
       "surface": "廂",
       "category": "word",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-01.md"
+        "../scenes/narration.md"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "叙述法の指定。廂房とは区別する。",
       "segments": [
         {
           "text": "廂",
-          "reading": null
+          "reading": "ひさし"
+        }
+      ]
+    },
+    {
+      "surface": "廂房",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "../scenes/narration.md"
+      ],
+      "note": "叙述法の指定。中国建築の脇部屋。",
+      "segments": [
+        {
+          "text": "廂房",
+          "reading": "しょうぼう"
+        }
+      ]
+    },
+    {
+      "surface": "弓弩",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E5%BC%93%E5%BC%A9-477232"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "弓弩",
+          "reading": "きゅうど"
+        }
+      ]
+    },
+    {
+      "surface": "弩",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "弩",
+          "reading": "いしゆみ"
+        }
+      ]
+    },
+    {
+      "surface": "恃み",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「恃む」（たのむ）に基づく。",
+      "segments": [
+        {
+          "text": "恃",
+          "reading": "たの"
+        },
+        {
+          "text": "み"
+        }
+      ]
+    },
+    {
+      "surface": "恃む",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「恃む」（たのむ）に基づく。",
+      "segments": [
+        {
+          "text": "恃",
+          "reading": "たの"
+        },
+        {
+          "text": "む"
+        }
+      ]
+    },
+    {
+      "surface": "悄気て",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「悄気る」（しょげる）に基づく。",
+      "segments": [
+        {
+          "text": "悄気",
+          "reading": "しょげ"
+        },
+        {
+          "text": "て"
+        }
+      ]
+    },
+    {
+      "surface": "憚らぬ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「憚る」（はばかる）に基づく。",
+      "segments": [
+        {
+          "text": "憚",
+          "reading": "はばか"
+        },
+        {
+          "text": "らぬ"
+        }
+      ]
+    },
+    {
+      "surface": "憚り",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「憚る」（はばかる）に基づく。",
+      "segments": [
+        {
+          "text": "憚",
+          "reading": "はばか"
+        },
+        {
+          "text": "り"
+        }
+      ]
+    },
+    {
+      "surface": "憚る",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「憚る」（はばかる）に基づく。",
+      "segments": [
+        {
+          "text": "憚",
+          "reading": "はばか"
+        },
+        {
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "surface": "懈らぬ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "懈",
+          "reading": "おこた"
+        },
+        {
+          "text": "らぬ"
+        }
+      ]
+    },
+    {
+      "surface": "戈",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。武器の読み。漢字の部分を指す用例は要確認。",
+      "segments": [
+        {
+          "text": "戈",
+          "reading": "ほこ"
         }
       ]
     },
@@ -1551,7 +2818,7 @@
       "category": "word",
       "status": "documented",
       "references": [
-        "../../manuscript/chapter-12.md"
+        "ruby-lexicon.md#防具の甲と複合語"
       ],
       "note": "身体部位。防具の「甲」のルールを遮り、ルビなしで保持する。",
       "segments": [
@@ -1561,17 +2828,210 @@
       ]
     },
     {
+      "surface": "拱いて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「拱く」（こまぬく）に基づく。",
+      "segments": [
+        {
+          "text": "拱",
+          "reading": "こまぬ"
+        },
+        {
+          "text": "いて"
+        }
+      ]
+    },
+    {
+      "surface": "拵えさせて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「拵える」（こしらえる）に基づく。",
+      "segments": [
+        {
+          "text": "拵",
+          "reading": "こしら"
+        },
+        {
+          "text": "えさせて"
+        }
+      ]
+    },
+    {
+      "surface": "拵えた",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「拵える」（こしらえる）に基づく。",
+      "segments": [
+        {
+          "text": "拵",
+          "reading": "こしら"
+        },
+        {
+          "text": "えた"
+        }
+      ]
+    },
+    {
+      "surface": "拵えて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「拵える」（こしらえる）に基づく。",
+      "segments": [
+        {
+          "text": "拵",
+          "reading": "こしら"
+        },
+        {
+          "text": "えて"
+        }
+      ]
+    },
+    {
+      "surface": "推敲",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "推敲",
+          "reading": "すいこう"
+        }
+      ]
+    },
+    {
+      "surface": "揉め事",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「揉め事」（もめごと）。",
+      "segments": [
+        {
+          "text": "揉",
+          "reading": "も"
+        },
+        {
+          "text": "め"
+        },
+        {
+          "text": "事",
+          "reading": "ごと"
+        }
+      ]
+    },
+    {
+      "surface": "揉んだ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「揉む」（もむ）に基づく。",
+      "segments": [
+        {
+          "text": "揉",
+          "reading": "も"
+        },
+        {
+          "text": "んだ"
+        }
+      ]
+    },
+    {
+      "surface": "揉んで",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「揉む」（もむ）に基づく。",
+      "segments": [
+        {
+          "text": "揉",
+          "reading": "も"
+        },
+        {
+          "text": "んで"
+        }
+      ]
+    },
+    {
+      "surface": "擒",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "擒",
+          "reading": "とりこ"
+        }
+      ]
+    },
+    {
+      "surface": "效し",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://tanoshi-kobunkanbun.com/kokounotikara-goyaku/"
+      ],
+      "note": "「効し」（いたし）に対応する旧字体。",
+      "segments": [
+        {
+          "text": "效",
+          "reading": "いた"
+        },
+        {
+          "text": "し"
+        }
+      ]
+    },
+    {
       "surface": "斛",
       "category": "word",
-      "status": "pending",
+      "status": "documented",
       "references": [
-        "../../manuscript/chapter-03.md"
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
       ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "note": "EDICT の見出しの読み。数詞に続く場合は文脈を確認する。",
       "segments": [
         {
           "text": "斛",
-          "reading": null
+          "reading": "こく"
+        }
+      ]
+    },
+    {
+      "surface": "暗澹",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "暗澹",
+          "reading": "あんたん"
         }
       ]
     },
@@ -1586,6 +3046,39 @@
       "segments": [
         {
           "text": "札甲"
+        }
+      ]
+    },
+    {
+      "surface": "枉げて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「枉げる」（まげる）に基づく。",
+      "segments": [
+        {
+          "text": "枉",
+          "reading": "ま"
+        },
+        {
+          "text": "げて"
+        }
+      ]
+    },
+    {
+      "surface": "柩",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "柩",
+          "reading": "ひつぎ"
         }
       ]
     },
@@ -1608,14 +3101,340 @@
       "surface": "棹",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "棹",
           "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "楔",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "楔",
+          "reading": "くさび"
+        }
+      ]
+    },
+    {
+      "surface": "楡",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "楡",
+          "reading": "にれ"
+        }
+      ]
+    },
+    {
+      "surface": "槐",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "槐",
+          "reading": "えんじゅ"
+        }
+      ]
+    },
+    {
+      "surface": "櫂",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "櫂",
+          "reading": "かい"
+        }
+      ]
+    },
+    {
+      "surface": "櫃",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "櫃",
+          "reading": "ひつ"
+        }
+      ]
+    },
+    {
+      "surface": "歯痒い",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「歯痒い」（はがゆい）に基づく。",
+      "segments": [
+        {
+          "text": "歯痒",
+          "reading": "はがゆ"
+        },
+        {
+          "text": "い"
+        }
+      ]
+    },
+    {
+      "surface": "殯",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "殯",
+          "reading": "もがり"
+        }
+      ]
+    },
+    {
+      "surface": "毀り",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "毀",
+          "reading": "そし"
+        },
+        {
+          "text": "り"
+        }
+      ]
+    },
+    {
+      "surface": "浚われ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「浚う」（さらう）に基づく。",
+      "segments": [
+        {
+          "text": "浚",
+          "reading": "さら"
+        },
+        {
+          "text": "われ"
+        }
+      ]
+    },
+    {
+      "surface": "涕零ち",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "書き下しの「涕」「零ち」に限る。Unihan の kJapanese「なみだ」「おちる」による。",
+      "segments": [
+        {
+          "text": "涕",
+          "reading": "なみだ"
+        },
+        {
+          "text": "零",
+          "reading": "お"
+        },
+        {
+          "text": "ち"
+        }
+      ]
+    },
+    {
+      "surface": "涸れた",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「涸れる」（かれる）に基づく。",
+      "segments": [
+        {
+          "text": "涸",
+          "reading": "か"
+        },
+        {
+          "text": "れた"
+        }
+      ]
+    },
+    {
+      "surface": "溯って",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「溯る」（さかのぼる）に基づく。",
+      "segments": [
+        {
+          "text": "溯",
+          "reading": "さかのぼ"
+        },
+        {
+          "text": "って"
+        }
+      ]
+    },
+    {
+      "surface": "滓",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "滓",
+          "reading": "かす"
+        }
+      ]
+    },
+    {
+      "surface": "滲んで",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「滲む」（にじむ）に基づく。",
+      "segments": [
+        {
+          "text": "滲",
+          "reading": "にじ"
+        },
+        {
+          "text": "んで"
+        }
+      ]
+    },
+    {
+      "surface": "漿",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "漿",
+          "reading": "しょう"
+        }
+      ]
+    },
+    {
+      "surface": "灌漑",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "灌漑",
+          "reading": "かんがい"
+        }
+      ]
+    },
+    {
+      "surface": "炙った",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「炙る」（あぶる）に基づく。",
+      "segments": [
+        {
+          "text": "炙",
+          "reading": "あぶ"
+        },
+        {
+          "text": "った"
+        }
+      ]
+    },
+    {
+      "surface": "牀",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "牀",
+          "reading": "しょう"
+        }
+      ]
+    },
+    {
+      "surface": "瓊琚",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://furigana.info/w/%E6%9C%A8%E7%93%9C"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "瓊琚",
+          "reading": "けいきょ"
+        }
+      ]
+    },
+    {
+      "surface": "甕",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "甕",
+          "reading": "かめ"
         }
       ]
     },
@@ -1635,13 +3454,207 @@
       ]
     },
     {
+      "surface": "疵",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "疵",
+          "reading": "きず"
+        }
+      ]
+    },
+    {
+      "surface": "痣",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "痣",
+          "reading": "あざ"
+        }
+      ]
+    },
+    {
+      "surface": "痺れさせて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「痺れる」（しびれる）に基づく。",
+      "segments": [
+        {
+          "text": "痺",
+          "reading": "しび"
+        },
+        {
+          "text": "れさせて"
+        }
+      ]
+    },
+    {
+      "surface": "痺れて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「痺れる」（しびれる）に基づく。",
+      "segments": [
+        {
+          "text": "痺",
+          "reading": "しび"
+        },
+        {
+          "text": "れて"
+        }
+      ]
+    },
+    {
+      "surface": "癪",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "癪",
+          "reading": "しゃく"
+        }
+      ]
+    },
+    {
+      "surface": "癸巳",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E7%99%B8%E5%B7%B3"
+      ],
+      "note": "日付の干支。訓読みを採用。",
+      "segments": [
+        {
+          "text": "癸巳",
+          "reading": "みずのとみ"
+        }
+      ]
+    },
+    {
+      "surface": "皺",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "皺",
+          "reading": "しわ"
+        }
+      ]
+    },
+    {
+      "surface": "相踵いだ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "「踵」は Unihan の kJapanese「つぐ」。後を追って続く意。",
+      "segments": [
+        {
+          "text": "相",
+          "reading": "あい"
+        },
+        {
+          "text": "踵",
+          "reading": "つ"
+        },
+        {
+          "text": "いだ"
+        }
+      ]
+    },
+    {
+      "surface": "眩しい",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「眩しい」（まぶしい）に基づく。",
+      "segments": [
+        {
+          "text": "眩",
+          "reading": "まぶ"
+        },
+        {
+          "text": "しい"
+        }
+      ]
+    },
+    {
+      "surface": "睫",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "睫",
+          "reading": "まつげ"
+        }
+      ]
+    },
+    {
+      "surface": "瞼",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "瞼",
+          "reading": "まぶた"
+        }
+      ]
+    },
+    {
+      "surface": "矢鏃",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E7%9F%A2%E9%8F%83-2823977"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "矢鏃",
+          "reading": "しぞく"
+        }
+      ]
+    },
+    {
       "surface": "硯",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "硯",
@@ -1650,13 +3663,197 @@
       ]
     },
     {
+      "surface": "磬",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "磬",
+          "reading": "けい"
+        }
+      ]
+    },
+    {
+      "surface": "祭祀",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "祭祀",
+          "reading": "さいし"
+        }
+      ]
+    },
+    {
+      "surface": "竈",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "竈",
+          "reading": "かまど"
+        }
+      ]
+    },
+    {
+      "surface": "竭くし",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "竭",
+          "reading": "つ"
+        },
+        {
+          "text": "くし"
+        }
+      ]
+    },
+    {
+      "surface": "篆",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "篆",
+          "reading": "てん"
+        }
+      ]
+    },
+    {
+      "surface": "簒盗",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://note.com/sakurasangokushi/n/n14a600274906"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "簒盗",
+          "reading": "さんとう"
+        }
+      ]
+    },
+    {
+      "surface": "米櫃",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "米櫃",
+          "reading": "こめびつ"
+        }
+      ]
+    },
+    {
+      "surface": "縋る",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「縋る」（すがる）に基づく。",
+      "segments": [
+        {
+          "text": "縋",
+          "reading": "すが"
+        },
+        {
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "surface": "羹",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "羹",
+          "reading": "あつもの"
+        }
+      ]
+    },
+    {
+      "surface": "考妣",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "考妣",
+          "reading": "こうひ"
+        }
+      ]
+    },
+    {
+      "surface": "胄",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://manapedia.jp/text/3881"
+      ],
+      "note": "「帝室の胄」の用例。かぶとの意ではない。",
+      "segments": [
+        {
+          "text": "胄",
+          "reading": "ちゅう"
+        }
+      ]
+    },
+    {
+      "surface": "脛",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "脛",
+          "reading": "すね"
+        }
+      ]
+    },
+    {
       "surface": "舫い",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "舫",
@@ -1671,10 +3868,8 @@
       "surface": "舳先",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "舳先",
@@ -1683,17 +3878,658 @@
       ]
     },
     {
+      "surface": "艘",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "艘",
+          "reading": "そう"
+        }
+      ]
+    },
+    {
+      "surface": "艱難",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "艱難",
+          "reading": "かんなん"
+        }
+      ]
+    },
+    {
+      "surface": "芒",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "芒",
+          "reading": "すすき"
+        }
+      ]
+    },
+    {
+      "surface": "苟くも",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "苟",
+          "reading": "いやし"
+        },
+        {
+          "text": "くも"
+        }
+      ]
+    },
+    {
       "surface": "苫",
       "category": "word",
       "status": "pending",
-      "references": [
-        "../../manuscript/chapter-01.md"
-      ],
-      "note": "本文から拾った候補。参照先は用例であり、読みの根拠ではない。",
+      "references": [],
+      "note": "",
       "segments": [
         {
           "text": "苫",
           "reading": null
+        }
+      ]
+    },
+    {
+      "surface": "草廬",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://kotobank.jp/word/%E8%8D%89%E5%BB%AC-553433"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "草廬",
+          "reading": "そうろ"
+        }
+      ]
+    },
+    {
+      "surface": "草鞋",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "草鞋",
+          "reading": "わらじ"
+        }
+      ]
+    },
+    {
+      "surface": "莚",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "莚",
+          "reading": "むしろ"
+        }
+      ]
+    },
+    {
+      "surface": "蜀科",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://ja.wikipedia.org/wiki/%E8%9C%80%E7%A7%91"
+      ],
+      "note": "参照先の読みを採用。",
+      "segments": [
+        {
+          "text": "蜀科",
+          "reading": "しょくか"
+        }
+      ]
+    },
+    {
+      "surface": "蠢かした",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「蠢かす」（うごめかす）に基づく。",
+      "segments": [
+        {
+          "text": "蠢",
+          "reading": "うごめ"
+        },
+        {
+          "text": "かした"
+        }
+      ]
+    },
+    {
+      "surface": "袂",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "袂",
+          "reading": "たもと"
+        }
+      ]
+    },
+    {
+      "surface": "袍",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "袍",
+          "reading": "ほう"
+        }
+      ]
+    },
+    {
+      "surface": "裹み",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「裹む」（つつむ）に基づく。",
+      "segments": [
+        {
+          "text": "裹",
+          "reading": "つつ"
+        },
+        {
+          "text": "み"
+        }
+      ]
+    },
+    {
+      "surface": "裹んで",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「裹む」（つつむ）に基づく。",
+      "segments": [
+        {
+          "text": "裹",
+          "reading": "つつ"
+        },
+        {
+          "text": "んで"
+        }
+      ]
+    },
+    {
+      "surface": "褥",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "褥",
+          "reading": "しとね"
+        }
+      ]
+    },
+    {
+      "surface": "訛",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "訛",
+          "reading": "なまり"
+        }
+      ]
+    },
+    {
+      "surface": "諫め",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「諫める」（いさめる）に基づく。",
+      "segments": [
+        {
+          "text": "諫",
+          "reading": "いさ"
+        },
+        {
+          "text": "め"
+        }
+      ]
+    },
+    {
+      "surface": "諫めた",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「諫める」（いさめる）に基づく。",
+      "segments": [
+        {
+          "text": "諫",
+          "reading": "いさ"
+        },
+        {
+          "text": "めた"
+        }
+      ]
+    },
+    {
+      "surface": "諳んじて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「諳んじる」（そらんじる）に基づく。",
+      "segments": [
+        {
+          "text": "諳",
+          "reading": "そら"
+        },
+        {
+          "text": "んじて"
+        }
+      ]
+    },
+    {
+      "surface": "貪る",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「貪る」（むさぼる）に基づく。",
+      "segments": [
+        {
+          "text": "貪",
+          "reading": "むさぼ"
+        },
+        {
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "surface": "賤しむ",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「賤しむ」（いやしむ）に基づく。",
+      "segments": [
+        {
+          "text": "賤",
+          "reading": "いや"
+        },
+        {
+          "text": "しむ"
+        }
+      ]
+    },
+    {
+      "surface": "趾",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "趾",
+          "reading": "あしゆび"
+        }
+      ]
+    },
+    {
+      "surface": "跪いた",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「跪く」（ひざまずく）に基づく。",
+      "segments": [
+        {
+          "text": "跪",
+          "reading": "ひざまず"
+        },
+        {
+          "text": "いた"
+        }
+      ]
+    },
+    {
+      "surface": "踵",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "踵",
+          "reading": "かかと"
+        }
+      ]
+    },
+    {
+      "surface": "蹲んだり",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://kokugo.jitenon.jp/word/p22191"
+      ],
+      "note": "「蹲む」（しゃがむ）の活用形。",
+      "segments": [
+        {
+          "text": "蹲",
+          "reading": "しゃが"
+        },
+        {
+          "text": "んだり"
+        }
+      ]
+    },
+    {
+      "surface": "躬ら",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.kanjipedia.jp/kanji/0001399300"
+      ],
+      "note": "「みずから」の送り仮名を除く。",
+      "segments": [
+        {
+          "text": "躬",
+          "reading": "みずか"
+        },
+        {
+          "text": "ら"
+        }
+      ]
+    },
+    {
+      "surface": "軋んで",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「軋む」（きしむ）に基づく。",
+      "segments": [
+        {
+          "text": "軋",
+          "reading": "きし"
+        },
+        {
+          "text": "んで"
+        }
+      ]
+    },
+    {
+      "surface": "轂",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "轂",
+          "reading": "こしき"
+        }
+      ]
+    },
+    {
+      "surface": "轅",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "轅",
+          "reading": "ながえ"
+        }
+      ]
+    },
+    {
+      "surface": "迸った",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「迸る」（ほとばしる）に基づく。",
+      "segments": [
+        {
+          "text": "迸",
+          "reading": "ほとばし"
+        },
+        {
+          "text": "った"
+        }
+      ]
+    },
+    {
+      "surface": "鏃",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "鏃",
+          "reading": "やじり"
+        }
+      ]
+    },
+    {
+      "surface": "鑿って",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "note": "Unihan の kJapanese から文脈に合う訓を採用。",
+      "segments": [
+        {
+          "text": "鑿",
+          "reading": "うが"
+        },
+        {
+          "text": "って"
+        }
+      ]
+    },
+    {
+      "surface": "降り籠められて",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「降り籠める」（ふりこめる）。",
+      "segments": [
+        {
+          "text": "降",
+          "reading": "ふ"
+        },
+        {
+          "text": "り"
+        },
+        {
+          "text": "籠",
+          "reading": "こ"
+        },
+        {
+          "text": "められて"
+        }
+      ]
+    },
+    {
+      "surface": "頷く",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT「頷く」（うなずく）に基づく。",
+      "segments": [
+        {
+          "text": "頷",
+          "reading": "うなず"
+        },
+        {
+          "text": "く"
+        }
+      ]
+    },
+    {
+      "surface": "頸",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "頸",
+          "reading": "くび"
+        }
+      ]
+    },
+    {
+      "surface": "馭者",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "馭者",
+          "reading": "ぎょしゃ"
+        }
+      ]
+    },
+    {
+      "surface": "髯",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "髯",
+          "reading": "ひげ"
+        }
+      ]
+    },
+    {
+      "surface": "髻",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。複数の読みから本文の用法に合わせて選択。",
+      "segments": [
+        {
+          "text": "髻",
+          "reading": "もとどり"
+        }
+      ]
+    },
+    {
+      "surface": "鬢",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "鬢",
+          "reading": "びん"
+        }
+      ]
+    },
+    {
+      "surface": "鼾",
+      "category": "word",
+      "status": "documented",
+      "references": [
+        "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+      ],
+      "note": "EDICT の見出しを確認。",
+      "segments": [
+        {
+          "text": "鼾",
+          "reading": "いびき"
         }
       ]
     }

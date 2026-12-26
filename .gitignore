@@ -1,2 +1,4 @@
 .voice-review/
 __pycache__/
+.ruby-review/
+.ruby-corpus/

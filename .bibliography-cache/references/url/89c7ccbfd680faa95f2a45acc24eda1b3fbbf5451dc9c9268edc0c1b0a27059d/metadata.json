@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "EDICT Japanese-English Electronic Dictionary Files (2025-11-06)",
+  "authors": [],
+  "year": 2025,
+  "venue": "deb.debian.org",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb",
+  "publisher": "Electronic Dictionary Research and Development Group",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[EDICT Japanese-English Electronic Dictionary Files (2025-11-06)](https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "EDICT 2025-11-06 の edict.utf8 の見出しと仮名を確認。",
+    "sources_checked": [
+      "https://deb.debian.org/debian/pool/main/e/edict/edict_2025.11.06-1_all.deb"
+    ],
+    "confidence": "high"
+  }
+}

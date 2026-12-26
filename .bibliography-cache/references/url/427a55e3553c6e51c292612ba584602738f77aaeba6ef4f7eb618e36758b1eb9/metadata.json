@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "正史晋書 日本語訳 第13巻｜さくら",
+  "authors": [],
+  "year": null,
+  "venue": "note.com",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://note.com/sakurasangokushi/n/n14a600274906",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[正史晋書 日本語訳 第13巻｜さくら](https://note.com/sakurasangokushi/n/n14a600274906)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「簒盗」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://note.com/sakurasangokushi/n/n14a600274906"
+    ],
+    "confidence": "medium"
+  }
+}

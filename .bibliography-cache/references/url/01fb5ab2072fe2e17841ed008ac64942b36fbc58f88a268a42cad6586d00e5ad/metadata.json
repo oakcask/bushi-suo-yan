@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "正史三国志データベース 三国検索",
+  "authors": [],
+  "year": null,
+  "venue": "3goku.com",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://3goku.com/sp/?c1=0066",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[正史三国志データベース 三国検索](https://3goku.com/sp/?c1=0066)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「犍為」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://3goku.com/sp/?c1=0066"
+    ],
+    "confidence": "medium"
+  }
+}

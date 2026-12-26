@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "“木瓜”のいろいろな読み方と例文｜ふりがな文庫",
+  "authors": [],
+  "year": null,
+  "venue": "furigana.info",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://furigana.info/w/%E6%9C%A8%E7%93%9C",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[“木瓜”のいろいろな読み方と例文｜ふりがな文庫](https://furigana.info/w/%E6%9C%A8%E7%93%9C)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「瓊琚」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://furigana.info/w/%E6%9C%A8%E7%93%9C"
+    ],
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志－ち1",
+  "authors": [],
+  "year": null,
+  "venue": "koganezawa.main.jp",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://koganezawa.main.jp/3gokusi/4ta/2ti.html",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[三国志－ち1](https://koganezawa.main.jp/3gokusi/4ta/2ti.html)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「張裔」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://koganezawa.main.jp/3gokusi/4ta/2ti.html"
+    ],
+    "confidence": "medium"
+  }
+}

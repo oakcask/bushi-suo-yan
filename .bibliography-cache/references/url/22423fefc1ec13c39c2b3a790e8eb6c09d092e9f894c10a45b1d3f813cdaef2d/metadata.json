@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "劉琮 - Wikipedia",
+  "authors": [],
+  "year": null,
+  "venue": "ja.wikipedia.org",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8A%89%E7%90%AE",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[劉琮 - Wikipedia](https://ja.wikipedia.org/wiki/%E5%8A%89%E7%90%AE)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「劉琮」の読みの参考。記事冒頭の読みを確認。",
+    "sources_checked": [
+      "https://ja.wikipedia.org/wiki/%E5%8A%89%E7%90%AE"
+    ],
+    "confidence": "medium"
+  }
+}

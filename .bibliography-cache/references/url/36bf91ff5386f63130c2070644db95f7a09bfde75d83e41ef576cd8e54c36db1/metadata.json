@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "「日本語の語彙特性」第I期の概要",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.kecl.ntt.co.jp/icl/lirg/resources/goitokusei/vocabulary_test_heisei/brief_1.html",
+  "publisher": "NTT",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:38:37Z",
+  "valid_until": "2027-06-25",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "NTT「[「日本語の語彙特性」第I期の概要](https://www.kecl.ntt.co.jp/icl/lirg/resources/goitokusei/vocabulary_test_heisei/brief_1.html)」（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "単語親密度の提示条件と単語表記の妥当性の収録を確認。",
+    "sources_checked": [
+      "https://www.kecl.ntt.co.jp/icl/lirg/resources/goitokusei/vocabulary_test_heisei/brief_1.html"
+    ],
+    "confidence": "high"
+  }
+}

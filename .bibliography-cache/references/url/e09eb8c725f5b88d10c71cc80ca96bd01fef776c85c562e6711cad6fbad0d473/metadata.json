@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "坊っちゃん",
+  "authors": [
+    "夏目漱石"
+  ],
+  "year": null,
+  "venue": "青空文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.aozora.gr.jp/cards/000148/card752.html",
+  "publisher": "青空文庫",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:49:35Z",
+  "valid_until": "2027-06-25",
+  "freshness_policy": "stable-official-page",
+  "citation_styles": {
+    "markdown": "夏目漱石「[坊っちゃん](https://www.aozora.gr.jp/cards/000148/card752.html)」青空文庫、底本『ちくま日本文学全集　夏目漱石』筑摩書房（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "青空文庫の公開作品一覧と本文 XHTML の表題を照合。作者表記は一覧に従った。",
+    "sources_checked": [
+      "https://www.aozora.gr.jp/index_pages/list_person_all_extended_utf8.zip",
+      "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+    ],
+    "confidence": "high"
+  }
+}

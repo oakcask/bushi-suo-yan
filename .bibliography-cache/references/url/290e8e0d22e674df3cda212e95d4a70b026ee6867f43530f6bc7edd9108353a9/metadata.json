@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "赵(中国語)の日本語訳、読み方は - コトバンク 中日辞典",
+  "authors": [],
+  "year": null,
+  "venue": "kotobank.jp",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://kotobank.jp/zhjaword/%E8%B5%B5",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-26T17:21:44Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[赵(中国語)の日本語訳、読み方は - コトバンク 中日辞典](https://kotobank.jp/zhjaword/%E8%B5%B5)（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「趙」の読みの参考。検索結果の見出し・用例に表示された読みを確認。",
+    "sources_checked": [
+      "https://kotobank.jp/zhjaword/%E8%B5%B5"
+    ],
+    "confidence": "medium"
+  }
+}
