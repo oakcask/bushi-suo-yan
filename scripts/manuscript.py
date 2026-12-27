@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 OPEN = '<article lang="ja">'
 BIBLIOGRAPHY = 'bibliography'
+BACK_MATTER = {'afterword': 'あとがき', BIBLIOGRAPHY: '参考文献'}
 
 
 def require(condition, message):
@@ -195,7 +196,8 @@ def validate(root):
             require(part, "章別構想の部見出しがありません")
             catalog[match[2] + ".xml"] = (part, match[1])
     require(catalog, "章別構想の索引が読めません")
-    catalog[f"{BIBLIOGRAPHY}.xml"] = ("## 巻末", "参考文献")
+    for stem, title in BACK_MATTER.items():
+        catalog[f"{stem}.xml"] = ("## 巻末", title)
     for path in folder.iterdir():
         if path.name.startswith(("chapter-", "epilogue.")) or path.suffix == ".xml":
             require(path.name in catalog, f"本文ファイル名を確認してください {path.name}")
@@ -278,6 +280,8 @@ def preview(pages, folder):
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<link rel="stylesheet" href="../manuscript/preview.css">')
     links = []
+    back = [stem for stem in BACK_MATTER if stem in pages]
+    next_page = dict(zip(['epilogue', *back], back))
     for stem, blocks in pages.items():
         title = escape(blocks[0].text)
         links.append(f'<li><a href="{stem}.html">{title}</a></li>')
@@ -291,8 +295,9 @@ def preview(pages, folder):
             if node.tag == "p" and plain(node).startswith(("「", "『")):
                 html = html.replace("<p>", '<p class="flush">', 1)
             body.append(html)
-        if stem == 'epilogue' and BIBLIOGRAPHY in pages:
-            body.append(f'<footer><a href="{BIBLIOGRAPHY}.html">巻末　参考文献</a></footer>')
+        if stem in next_page:
+            target = next_page[stem]
+            body.append(f'<footer><a href="{target}.html">巻末　{BACK_MATTER[target]}</a></footer>')
         nav = ('<nav><a href="index.html">目次</a>'
                '<span id="pager" hidden><button id="next" aria-label="次のページ">次へ</button>'
                '<output aria-live="polite"></output><button id="prev" aria-label="前のページ">前へ</button></span>'
@@ -312,8 +317,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     try:
         pages = validate(ROOT)
-        count = len(pages.keys() - {BIBLIOGRAPHY})
-        extra = "、巻末「参考文献」" if BIBLIOGRAPHY in pages else ""
+        count = len(pages.keys() - BACK_MATTER.keys())
+        titles = ''.join(f'「{title}」' for stem, title in BACK_MATTER.items() if stem in pages)
+        extra = f"、巻末{titles}" if titles else ""
         print(f"本文XML {count}章{extra} 検証済み")
         if args.check_bibliography:
             print(f"参考文献 {check_bibliography(ROOT, pages)}件 照合済み")

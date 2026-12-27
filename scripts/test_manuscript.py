@@ -83,6 +83,27 @@ class ManuscriptTest(unittest.TestCase):
             self.assertIn(part, page)
         self.assertNotIn('preview.js', page)
 
+    def test_afterword_order(self):
+        folder = self.path.parent
+        index = self.index.read_text(encoding='utf-8') + '## 終章\n- [終章](epilogue.xml)\n'
+        (self.root / 'docs/ideas/README.md').write_text(index.replace('.xml', '.md'), encoding='utf-8')
+        for stem, title in [('epilogue', '終章'), ('afterword', 'あとがき')]:
+            (folder / f'{stem}.xml').write_text(SAMPLE.replace('第一章　遺命', title), encoding='utf-8')
+        (folder / 'bibliography.xml').write_text(BIB, encoding='utf-8')
+        index += '## 巻末\n'
+        afterword = '- [あとがき](afterword.xml)\n'
+        bibliography = '- [参考文献](bibliography.xml)\n'
+        self.index.write_text(index + bibliography + afterword, encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'README'):
+            ms.validate(self.root)
+        self.index.write_text(index + afterword + bibliography, encoding='utf-8')
+        out = self.root / '.preview'
+        ms.preview(ms.validate(self.root), out)
+        toc = (out / 'index.html').read_text(encoding='utf-8')
+        for source, target in [('epilogue', 'afterword'), ('afterword', 'bibliography')]:
+            self.assertLess(toc.index(source + '.html'), toc.index(target + '.html'))
+            self.assertIn(f'href="{target}.html"', (out / f'{source}.html').read_text(encoding='utf-8'))
+
     def test_bibliography_structure(self):
         with self.assertRaises(ValueError):
             ms.parse(BIB)
