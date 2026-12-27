@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "奔 | 漢字一字 | 漢字ペディア",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.kanjipedia.jp/kanji/0006511300",
+  "publisher": "日本漢字能力検定協会",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T01:16:50Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "日本漢字能力検定協会「[奔 | 漢字一字 | 漢字ペディア](https://www.kanjipedia.jp/kanji/0006511300)」（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "区点4359、常用漢字、表外訓「はしる」を確認。",
+    "sources_checked": [
+      "https://www.kanjipedia.jp/kanji/0006511300"
+    ],
+    "confidence": "high"
+  }
+}
