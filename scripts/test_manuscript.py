@@ -99,16 +99,18 @@ class ManuscriptTest(unittest.TestCase):
         folder = self.path.parent
         index = self.index.read_text(encoding='utf-8') + '## 終章\n- [終章](epilogue.xml)\n'
         (self.root / 'docs/ideas/README.md').write_text(index.replace('.xml', '.md'), encoding='utf-8')
-        for stem, title in [('epilogue', '終章'), ('afterword', 'あとがき')]:
+        for stem, title in [('epilogue', '終章'), ('afterword', 'あとがき'),
+                            ('ai-use', '生成AIの利用について')]:
             (folder / f'{stem}.xml').write_text(SAMPLE.replace('第一章　遺命', title), encoding='utf-8')
         (folder / 'bibliography.xml').write_text(BIB, encoding='utf-8')
         index += '## 巻末\n'
         afterword = '- [あとがき](afterword.xml)\n'
         bibliography = '- [参考文献](bibliography.xml)\n'
-        self.index.write_text(index + bibliography + afterword, encoding='utf-8')
+        ai_use = '- [生成AIの利用について](ai-use.xml)\n'
+        self.index.write_text(index + afterword + ai_use + bibliography, encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'README'):
             ms.validate(self.root)
-        self.index.write_text(index + afterword + bibliography, encoding='utf-8')
+        self.index.write_text(index + afterword + bibliography + ai_use, encoding='utf-8')
         out = self.root / '.preview'
         ms.preview(ms.validate(self.root), out)
         toc = (out / 'index.html').read_text(encoding='utf-8')
@@ -119,6 +121,12 @@ class ManuscriptTest(unittest.TestCase):
             self.assertEqual(html.count(link), 1)
             self.assertLess(html.rindex('</p>'), html.index(link))
             self.assertLess(html.index(link), html.index('<aside'))
+
+        self.assertLess(toc.index('bibliography.html'), toc.index('ai-use.html'))
+        bibliography_page = (out / 'bibliography.html').read_text(encoding='utf-8')
+        self.assertNotIn('rel="next"', bibliography_page)
+        ai_page = (out / 'ai-use.html').read_text(encoding='utf-8')
+        self.assertIn('<h1>生成AIの利用について</h1>', ai_page)
 
     def test_bibliography_structure(self):
         with self.assertRaises(ValueError):

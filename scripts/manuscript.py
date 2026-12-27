@@ -14,7 +14,11 @@ REPOSITORY_URL = "https://github.com/oakcask/bushi-suo-yan"
 PREVIEW_URL = "https://oakcask.github.io/bushi-suo-yan/"
 OPEN = '<article lang="ja">'
 BIBLIOGRAPHY = 'bibliography'
-BACK_MATTER = {'afterword': 'あとがき', BIBLIOGRAPHY: '参考文献'}
+BACK_MATTER = {
+    'afterword': 'あとがき',
+    BIBLIOGRAPHY: '参考文献',
+    'ai-use': '生成AIの利用について',
+}
 
 
 def require(condition, message):
