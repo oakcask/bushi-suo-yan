@@ -12,6 +12,7 @@
 
 * [footnote-review](.agents/skills/footnote-review/SKILL.md): 本文の脚注候補を抽出し、全編での重複を調べたり、脚注を追加・整理したりするとき。
 * [ruby-review](.agents/skills/ruby-review/SKILL.md): 本文のルビ候補を抽出したり、参考点と用例からルビの要否を検討したりするとき。
+* [manuscript-bibliography](.agents/skills/manuscript-bibliography/SKILL.md): 文献キャッシュから巻末の参考文献一覧を作成・更新・分類したり、掲載漏れを確認したりするとき。
 * [bibliography-fetch](.agents/skills/bibliography-fetch/SKILL.md): 文献・史料・出典・引用情報を検索・確認するとき。
 * [bibliography-cache](.agents/skills/bibliography-cache/SKILL.md): 書誌キャッシュを作成・更新・確認・正規化・検証するとき。
 * [docs-progressive-disclosure](.agents/skills/docs-progressive-disclosure/SKILL.md): `docs/` の資料を追加・移動・分割・統合したり、参照経路を変更したりするとき。通常の文章修正は対象外です。

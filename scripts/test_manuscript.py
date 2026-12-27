@@ -18,6 +18,17 @@ SAMPLE = """<article lang="ja">
 """
 
 
+BIB = """<article lang="ja">
+  <h1>参考文献</h1>
+  <p>凡例。</p>
+  <h2>甲&amp;乙</h2>
+  <ul>
+    <li>著者<a href="https://example.org/?a=1&amp;b=2">書名</a>、出版社。<time>2026-01-01</time></li>
+  </ul>
+</article>
+"""
+
+
 class ManuscriptTest(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
@@ -47,6 +58,56 @@ class ManuscriptTest(unittest.TestCase):
                          '<p class="flush">『甲&amp;乙<br>丙』', '<hr>', '<hr class="space">',
                          'href="#fn1"', '<aside id="fn1">', '../manuscript/preview.css'):
             self.assertIn(fragment, html)
+
+    def test_bibliography_preview(self):
+        folder = self.path.parent
+        epilogue = '## 終章\n- [終章](epilogue.xml)\n'
+        back = '## 巻末\n- [参考文献](bibliography.xml)\n'
+        index = self.index.read_text(encoding='utf-8')
+        (self.root / 'docs/ideas/README.md').write_text((index + epilogue).replace('.xml', '.md'), encoding='utf-8')
+        (folder / 'epilogue.xml').write_text(SAMPLE.replace('第一章　遺命', '終章'), encoding='utf-8')
+        (folder / 'bibliography.xml').write_text(BIB, encoding='utf-8')
+        self.index.write_text(index + back + epilogue, encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'README'):
+            ms.validate(self.root)
+        self.index.write_text(index + epilogue + back, encoding='utf-8')
+        out = self.root / '.preview'
+        ms.preview(ms.validate(self.root), out)
+        toc = (out / 'index.html').read_text(encoding='utf-8')
+        self.assertLess(toc.index('epilogue.html'), toc.index('bibliography.html'))
+        end = (out / 'epilogue.html').read_text(encoding='utf-8')
+        self.assertLess(end.index('</aside>'), end.index('href="bibliography.html"'))
+        page = (out / 'bibliography.html').read_text(encoding='utf-8')
+        for part in ('href="#group-1"', '<h2 id="group-1">甲&amp;乙</h2>',
+                     'href="https://example.org/?a=1&amp;b=2"', '<time>2026-01-01</time>'):
+            self.assertIn(part, page)
+        self.assertNotIn('preview.js', page)
+
+    def test_bibliography_structure(self):
+        with self.assertRaises(ValueError):
+            ms.parse(BIB)
+        item = BIB.splitlines()[5]
+        for bad in ('', item * 2, item.replace('https:', 'javascript:'),
+                    item.replace('2026-01-01', '2026-02-30'), item.replace('time', 'em'),
+                    item.replace('書名', '<em>書名</em>'), item.replace('<li>', '<li id="fn1">')):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                ms.parse_bibliography(BIB.replace(item, bad), '参考文献')
+
+    def test_bibliography_cache(self):
+        cache = self.root / '.bibliography-cache'
+        record = cache / 'references/url/one'
+        record.mkdir(parents=True)
+        (cache / 'registry.json').write_text('{"records":{"url:one":"references/url/one"}}', encoding='utf-8')
+        (record / 'metadata.json').write_text(
+            '{"url":"https://example.org/?a=1&b=2","accessed_at":"2026-01-01"}', encoding='utf-8')
+        pages = {'bibliography': ms.parse_bibliography(BIB, '参考文献')}
+        self.assertEqual(ms.check_bibliography(self.root, pages), 1)
+        pages['bibliography'][3][0][1].text = '2026-01-02'
+        with self.assertRaisesRegex(ValueError, '確認日'):
+            ms.check_bibliography(self.root, pages)
+        pages['bibliography'][3][0][0].set('href', 'https://example.net/')
+        with self.assertRaisesRegex(ValueError, '未掲載'):
+            ms.check_bibliography(self.root, pages)
 
     def test_inline_notes(self):
         source = '''<article lang="ja">

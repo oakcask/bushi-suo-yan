@@ -24,6 +24,20 @@ aside:first-of-type { border-block-start: 1px solid #bfb5a0; margin-block-start:
 aside a { margin-inline-start: 1em; white-space: nowrap; }
 aside:target, p a:target { background: #f5e6c4; }
 ul { list-style: none; padding: 0; }
+footer { margin-block-start: 2em; }
+.bibliography { padding-top: 0; overflow-wrap: anywhere; }
+.bibliography > nav {
+  position: sticky;
+  top: 0;
+  padding-inline: 0;
+  background: #fbfaf5;
+}
+.bibliography h1 { margin-block: 1.5em 1em; }
+.bibliography h2 { margin-block-start: 2.5em; font-size: 1.15em; }
+.bibliography h2, #groups { scroll-margin-top: 4rem; }
+#groups { flex-wrap: wrap; justify-content: start; gap: .5em 1.5em; padding: 1.5em 0; }
+.bibliography li { margin-block: .8em; line-height: 1.8; break-inside: avoid; }
+.bibliography time { display: inline-block; font-size: .8em; color: #695e50; }
 nav {
   display: flex;
   align-items: center;

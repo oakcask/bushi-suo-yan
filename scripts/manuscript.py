@@ -1,13 +1,16 @@
-"""Validate chapter XML and optionally build a local HTML preview."""
+"""Validate manuscript XML and optionally build a local HTML preview."""
 import argparse
 from copy import deepcopy
+from datetime import date
 from html import escape
+import json
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OPEN = '<article lang="ja">'
+BIBLIOGRAPHY = 'bibliography'
 
 
 def require(condition, message):
@@ -109,6 +112,76 @@ def review_text(path, text):
     return "\n".join(rows + ["", ""])
 
 
+def parse_bibliography(text, title):
+    """Keep headings and external links out of the chapter grammar."""
+    require('<!' not in text and '<?' not in text, '宣言・コメントは使えません')
+    try:
+        article = ET.fromstring(text)
+    except ET.ParseError as exc:
+        raise ValueError(str(exc)) from None
+
+    def check_text(node, tag):
+        require(node.tag == tag and not node.attrib and not len(node) and (node.text or '').strip(),
+                f'{tag} に文字だけを指定してください')
+
+    def check_container(node):
+        require(not (node.text or '').strip() and all(not (n.tail or '').strip() for n in node),
+                f'{node.tag} 直下に文字は置けません')
+
+    require(article.tag == 'article' and article.attrib == {'lang': 'ja'}
+            and len(article) >= 4 and len(article) % 2 == 0, '参考文献は h1、p の後に h2 と ul を並べます')
+    check_container(article)
+    check_text(article[0], 'h1')
+    require(article[0].text == title, f'表題は「{title}」です')
+    check_text(article[1], 'p')
+    urls = set()
+    for heading, items in zip(article[2::2], article[3::2]):
+        check_text(heading, 'h2')
+        require(items.tag == 'ul' and not items.attrib and len(items), f'{heading.text} に文献一覧が必要です')
+        check_container(items)
+        for item in items:
+            require(item.tag == 'li' and not item.attrib and len(item) == 2,
+                    '文献ごとに li に書誌、リンクと確認日を指定してください')
+            link, accessed = item
+            url = link.get('href', '')
+            require(link.tag == 'a' and len(link.attrib) == 1 and not len(link)
+                    and (link.text or '').strip() and re.fullmatch(r'https?://[^/\s?#]+\S*', url),
+                    f'{heading.text} の文献リンクを確認してください')
+            require(url not in urls, f'文献リンクが重複しています {url}')
+            urls.add(url)
+            check_text(accessed, 'time')
+            try:
+                day = date.fromisoformat(accessed.text)
+            except ValueError:
+                raise ValueError(f"確認日が不正です {url}") from None
+            require(day.isoformat() == accessed.text and not (accessed.tail or "").strip(),
+                    "末尾に確認日を YYYY-MM-DD で指定してください")
+    return list(article)
+
+
+def check_bibliography(root, pages):
+    """Compare the edited snapshot with the registry only on request."""
+    require(BIBLIOGRAPHY in pages, "巻末の参考文献がありません")
+    actual = {item[0].get("href"): item[1].text
+              for block in pages[BIBLIOGRAPHY] for item in block.findall("li")}
+    cache = root / ".bibliography-cache"
+    registry = json.loads((cache / "registry.json").read_text(encoding="utf-8"))
+    expected = {}
+    for path in set(registry["records"].values()):
+        record = json.loads((cache / path / "metadata.json").read_text(encoding="utf-8"))
+        expected[record["url"]] = record["accessed_at"]
+    errors = []
+    for url in sorted(expected.keys() | actual.keys()):
+        if url not in actual:
+            errors.append(f"巻末に未掲載: {url}")
+        elif url not in expected:
+            errors.append(f"登録簿にない文献: {url}")
+        elif actual[url] != expected[url]:
+            errors.append(f"確認日が異なります: {url}（登録簿: {expected[url]}）")
+    require(not errors, "\n".join(errors))
+    return len(actual)
+
+
 def validate(root):
     folder = root / "manuscript"
     ideas = (root / "docs/ideas/README.md").read_text(encoding="utf-8")
@@ -122,11 +195,12 @@ def validate(root):
             require(part, "章別構想の部見出しがありません")
             catalog[match[2] + ".xml"] = (part, match[1])
     require(catalog, "章別構想の索引が読めません")
+    catalog[f"{BIBLIOGRAPHY}.xml"] = ("## 巻末", "参考文献")
     for path in folder.iterdir():
         if path.name.startswith(("chapter-", "epilogue.")) or path.suffix == ".xml":
             require(path.name in catalog, f"本文ファイル名を確認してください {path.name}")
     index = []
-    chapters = {}
+    pages = {}
     for name, (part, title) in catalog.items():
         path = folder / name
         if not path.exists():
@@ -135,13 +209,14 @@ def validate(root):
             index.append(part)
         index.append(f"- [{title}]({name})")
         try:
-            chapters[path.stem] = parse(path.read_text(encoding="utf-8"), title)
+            parser = parse_bibliography if path.stem == BIBLIOGRAPHY else parse
+            pages[path.stem] = parser(path.read_text(encoding="utf-8"), title)
         except ValueError as exc:
             raise ValueError(f"{name} {exc}") from None
     actual = (folder / "README.md").read_text(encoding="utf-8").splitlines()
     require(index == [s for s in actual if s.startswith(("## ", "- ["))],
-            "manuscript/README.md の部・章題・リンク・順序を章別構想と本文に合わせてください")
-    return chapters
+            "manuscript/README.md の部・章題・巻末・リンク・順序を確認してください")
+    return pages
 
 
 def preview_blocks(blocks):
@@ -181,7 +256,21 @@ def preview_blocks(blocks):
         yield note
 
 
-def preview(chapters, folder):
+def bibliography_html(blocks):
+    links = []
+    body = []
+    for node in deepcopy(blocks):
+        if node.tag == 'h2':
+            key = f'group-{len(links) + 1}'
+            node.set('id', key)
+            links.append(f'<a href="#{key}">{escape(node.text)}</a>')
+        body.append(ET.tostring(node, encoding='unicode', method='html'))
+    body.insert(2, '<nav id="groups" aria-label="文献の分類">' + ''.join(links) + '</nav>')
+    return ('<body class="bibliography"><nav><a href="index.html">目次</a>'
+            '<a href="#groups">分類へ</a></nav><main>' + ''.join(body) + '</main></body></html>')
+
+
+def preview(pages, folder):
     for asset in ("preview.css", "preview.js"):
         require((folder.parent / "manuscript" / asset).is_file(), f"{asset} がありません")
     folder.mkdir(exist_ok=True)
@@ -189,15 +278,21 @@ def preview(chapters, folder):
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<link rel="stylesheet" href="../manuscript/preview.css">')
     links = []
-    for stem, blocks in chapters.items():
+    for stem, blocks in pages.items():
         title = escape(blocks[0].text)
         links.append(f'<li><a href="{stem}.html">{title}</a></li>')
+        if stem == BIBLIOGRAPHY:
+            page = f'{head}<title>{title}</title>' + bibliography_html(blocks)
+            (folder / f"{stem}.html").write_text(page, encoding="utf-8")
+            continue
         body = []
         for node in preview_blocks(blocks):
             html = ET.tostring(node, encoding="unicode", method="html")
             if node.tag == "p" and plain(node).startswith(("「", "『")):
                 html = html.replace("<p>", '<p class="flush">', 1)
             body.append(html)
+        if stem == 'epilogue' and BIBLIOGRAPHY in pages:
+            body.append(f'<footer><a href="{BIBLIOGRAPHY}.html">巻末　参考文献</a></footer>')
         nav = ('<nav><a href="index.html">目次</a>'
                '<span id="pager" hidden><button id="next" aria-label="次のページ">次へ</button>'
                '<output aria-live="polite"></output><button id="prev" aria-label="前のページ">前へ</button></span>'
@@ -213,12 +308,17 @@ def preview(chapters, folder):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preview", action="store_true", help="検証後に閲覧用HTMLを生成")
+    parser.add_argument("--check-bibliography", action="store_true", help="巻末のURL・確認日を書誌キャッシュと照合")
     args = parser.parse_args()
     try:
-        chapters = validate(ROOT)
-        print(f"本文XML {len(chapters)}章 検証済み")
+        pages = validate(ROOT)
+        count = len(pages.keys() - {BIBLIOGRAPHY})
+        extra = "、巻末「参考文献」" if BIBLIOGRAPHY in pages else ""
+        print(f"本文XML {count}章{extra} 検証済み")
+        if args.check_bibliography:
+            print(f"参考文献 {check_bibliography(ROOT, pages)}件 照合済み")
         if args.preview:
-            preview(chapters, ROOT / ".preview")
+            preview(pages, ROOT / ".preview")
             print(".preview/index.html")
-    except (ValueError, OSError) as exc:
+    except (ValueError, OSError, KeyError) as exc:
         parser.error(str(exc))
