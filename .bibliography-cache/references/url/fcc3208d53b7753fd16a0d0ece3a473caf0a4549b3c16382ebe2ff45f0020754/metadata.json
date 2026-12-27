@@ -1,0 +1,34 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "言 · 隸書",
+  "authors": [],
+  "year": null,
+  "venue": "漢典",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.zdic.net/hans/%E8%A8%80/lishu",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T02:31:46Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "漢典「[言 · 隸書](https://www.zdic.net/hans/%E8%A8%80/lishu)」。",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "一覧の出典表示と掲載字形図を照合。前漢の武威簡・士相見10は下部が四角く閉じ、同・服傳28や後漢の石門頌では左上が開く。諸葛亮の自筆や蜀漢の上表の書体を示すものではない。",
+    "sources_checked": [
+      "https://www.zdic.net/hans/%E8%A8%80/lishu",
+      "https://img.zdic.net/zy/lishu/91_ECCF.svg",
+      "https://img.zdic.net/zy/lishu/91_ECCE.svg",
+      "https://img.zdic.net/zy/lishu/91_ECD2.svg"
+    ],
+    "confidence": "high"
+  }
+}
