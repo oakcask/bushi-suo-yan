@@ -22,7 +22,15 @@ class RubyReviewTest(unittest.TestCase):
                          [(word, "不要", "") for word in words.split()])
         self.assertEqual(self.rows("玄徳公")[0][3], "不要")
         self.assertEqual([r[3] for r in self.rows("劉備 荊州 丞相 建興 案")],
-                         ["読み待ち"] * 4 + ["要文脈"])
+                         ["初出"] * 4 + ["要文脈"])
+
+    def test_readings_with_okurigana(self):
+        rows = self.rows("呉へ。呉れた。呉れと。拭わせて。拭わせながら。担いで。翔り。四つ這い。")
+        self.assertEqual([r[5] for r in rows], [
+            "", "呉《く》", "呉《く》", "拭《ぬぐ》", "拭《ぬぐ》",
+            "担《かつ》", "翔《かけ》", "四《よ》 這《ば》"])
+        self.assertEqual(self.entries["呉"]["segments"][0]["reading"], "ご")
+        self.assertEqual([r[3] for r in self.rows("何日。布衣。")], ["要文脈"] * 2)
 
     def test_positions_and_reset(self):
         rows = self.rows("# 子龍", "", "　子龍は子龍。")
@@ -49,7 +57,7 @@ class RubyReviewTest(unittest.TestCase):
         self.assertEqual(recommend("案", "要文脈", "机か", 100, "読み照合"), "保留")
 
     def test_unregistered_recommendations_without_guessing_readings(self):
-        del self.entries["鄭"]
+        del self.entries["鄭"], self.entries["水"]
         state, rare, common = self.rows("鄭。𠮷。水。")
         self.assertEqual(state[3:6], ("登録検討", "常用漢字表外 鄭", ""))
         for row in state, rare:
@@ -61,10 +69,13 @@ class RubyReviewTest(unittest.TestCase):
                              ["原則省略", "個別検討", "原則付与"])
 
     def test_pending_names_and_adopted_readings(self):
+        for word in ("張遼", "漢嘉"):
+            self.entries[word]["status"] = "pending"
+            self.entries[word]["segments"][0]["reading"] = None
         rows = self.rows("張遼。漢嘉。夙夜。創めた。策ち。策。")
         self.assertEqual([r[3:6] for r in rows[:2]], [
             ("読み待ち", "person", ""), ("読み待ち", "place", "")])
-        self.assertEqual([r[5] for r in rows[2:]], ["夙夜《しゅくや》", "創《はじ》", "策《むちう》", ""])
+        self.assertEqual([r[5] for r in rows[2:]], ["夙夜《しゅくや》", "創《はじ》", "策《むちう》", "策《さく》"])
 
     def test_default_output_includes_high_scoring_unregistered_words(self):
         ev = Evidence()
@@ -90,7 +101,7 @@ class RubyReviewTest(unittest.TestCase):
 
     def test_readings_in_context(self):
         rows = [r for r in self.rows("戈を、右の戈。干戈。廂房。矢鏃。鏃。剝いて。剝がして。")
-                if r[3] != "通常"]
+                if r[2] != "右"]
         self.assertEqual([r[3] for r in rows[:2]], ["要文脈", "要文脈"])
         self.assertEqual([r[5] for r in rows[2:]], [
             "干戈《かんか》", "廂房《しょうぼう》", "矢鏃《しぞく》", "鏃《やじり》",
@@ -122,6 +133,7 @@ class RubyReviewTest(unittest.TestCase):
     def test_segments(self):
         self.entries["舫い"] = dict(status="documented", category="word",
                                   segments=[dict(text="舫", reading="もや"), dict(text="い")])
+        del self.entries["舫"], self.entries["水"]
         rows = self.rows("舫い。舫う。水。𠮷。")
         self.assertEqual(rows[0][5], "舫《もや》")
         self.assertEqual([r[3] for r in rows[1:]], ["登録検討", "通常", "登録検討"])

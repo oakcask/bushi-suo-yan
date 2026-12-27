@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志　夷陵の戦い",
+  "authors": [
+    "大田牛二"
+  ],
+  "year": null,
+  "venue": "小説家になろう",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ncode.syosetu.com/n0008fd/222/",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T10:34:15Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "大田牛二 [三国志　夷陵の戦い](https://ncode.syosetu.com/n0008fd/222/)、小説家になろう（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "検索結果で劉阿・李異の読みを確認。",
+    "sources_checked": [
+      "https://ncode.syosetu.com/n0008fd/222/"
+    ],
+    "confidence": "medium"
+  }
+}

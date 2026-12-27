@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "出師表",
+  "authors": [
+    "諸葛亮"
+  ],
+  "year": null,
+  "venue": "ウィキソース",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://ja.wikisource.org/wiki/出師表",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T10:34:15Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "諸葛亮 [出師表](https://ja.wikisource.org/wiki/出師表)、ウィキソース（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "「出師表」の題の読みを確認。",
+    "sources_checked": [
+      "https://ja.wikisource.org/wiki/出師表"
+    ],
+    "confidence": "high"
+  }
+}

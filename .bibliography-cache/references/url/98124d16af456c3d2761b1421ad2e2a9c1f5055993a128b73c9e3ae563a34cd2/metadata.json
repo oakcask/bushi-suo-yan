@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "三国志　五丈原の巻",
+  "authors": [
+    "吉川英治"
+  ],
+  "year": null,
+  "venue": "青空文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.aozora.gr.jp/cards/001562/files/52419_51070.html",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-27",
+  "fetched_at": "2026-12-27T10:34:15Z",
+  "valid_until": "2027-03-27",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "吉川英治 [三国志　五丈原の巻](https://www.aozora.gr.jp/cards/001562/files/52419_51070.html)、青空文庫（2026-12-27 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "箕谷・斜谷・渭水・祁山のルビを確認。",
+    "sources_checked": [
+      "https://www.aozora.gr.jp/cards/001562/files/52419_51070.html"
+    ],
+    "confidence": "high"
+  }
+}
