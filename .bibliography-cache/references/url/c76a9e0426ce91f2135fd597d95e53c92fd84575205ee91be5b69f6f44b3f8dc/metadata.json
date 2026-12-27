@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "太平御覽 巻三百四十八 兵部「弩」",
+  "authors": [
+    "李昉ほか"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/太平御覽/0348",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-28",
+  "fetched_at": "2026-12-27T16:33:06Z",
+  "valid_until": "2027-03-28",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[太平御覽 巻三百四十八 兵部「弩」](https://zh.wikisource.org/wiki/太平御覽/0348)（維基文庫、2026-12-28 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "所引の『釋名』で臂・牙・郭・縣刀・機を確認。弦を留める牙と張るための補助具を区別する。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/太平御覽/0348"
+    ],
+    "confidence": "high"
+  }
+}

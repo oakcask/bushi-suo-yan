@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "異體字字典 C10255「䋢」",
+  "authors": [
+    "教育部"
+  ],
+  "year": null,
+  "venue": "教育部《異體字字典》",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=97687",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-28",
+  "fetched_at": "2026-12-27T16:33:06Z",
+  "valid_until": "2027-03-28",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[異體字字典 C10255「䋢」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=97687)（教育部《異體字字典》、2026-12-28 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "大徐本・段注本の『説文解字』糸部の引用を確認。弩の腰鉤の帯を指す語義がある。手持ちの木柄への適用は未確認。",
+    "sources_checked": [
+      "https://dict.variants.moe.edu.tw/dictView.jsp?ID=97687"
+    ],
+    "confidence": "high"
+  }
+}

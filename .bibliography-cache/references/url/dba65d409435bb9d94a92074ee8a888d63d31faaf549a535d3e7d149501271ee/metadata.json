@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "天工開物「弩」",
+  "authors": [
+    "宋應星"
+  ],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/天工開物/弩",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-28",
+  "fetched_at": "2026-12-27T16:52:17Z",
+  "valid_until": "2027-03-28",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "宋應星『[天工開物「弩」](https://zh.wikisource.org/wiki/天工開物/弩)』（維基文庫、2026-12-28 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開電子本文で諸葛弩の機木と一矢ずつの発射を確認。明代の記述であり、魏氏春秋の元戎と同じ構造・部品名とする根拠にはならない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/天工開物/弩"
+    ],
+    "confidence": "high"
+  }
+}

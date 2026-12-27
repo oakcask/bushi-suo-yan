@@ -1,0 +1,31 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "欽定古今圖書集成 経済彙編 戎政典 巻二百八十四「上腰開弩圖說」",
+  "authors": [],
+  "year": null,
+  "venue": "維基文庫",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/經濟彙編/戎政典/第284卷",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-28",
+  "fetched_at": "2026-12-27T16:36:42Z",
+  "valid_until": "2027-03-28",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[欽定古今圖書集成 経済彙編 戎政典 巻二百八十四「上腰開弩圖說」](https://zh.wikisource.org/wiki/欽定古今圖書集成/經濟彙編/戎政典/第284卷)（維基文庫、2026-12-28 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "公開翻刻で、腰鉤の索を両手で引く記述を確認。後世の例であり、漢代の木の握りの根拠にはできない。",
+    "sources_checked": [
+      "https://zh.wikisource.org/wiki/欽定古今圖書集成/經濟彙編/戎政典/第284卷"
+    ],
+    "confidence": "high"
+  }
+}

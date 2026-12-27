@@ -1,0 +1,33 @@
+{
+  "cache_schema": "bibliography-cache/v1",
+  "source_type": "url",
+  "title": "武備志 巻一百三 軍資乗 戦八 器械二「双飛弩」",
+  "authors": [
+    "茅元儀"
+  ],
+  "year": null,
+  "venue": "識典古籍",
+  "doi": "",
+  "arxiv_id": "",
+  "isbn": "",
+  "url": "https://www.shidianguji.com/book/CADAL02092259/chapter/1lb3wuchhw6xv",
+  "publisher": "",
+  "source_published_at": null,
+  "source_updated_at": null,
+  "accessed_at": "2026-12-28",
+  "fetched_at": "2026-12-27T16:33:06Z",
+  "valid_until": "2027-03-28",
+  "freshness_policy": "web-page",
+  "citation_styles": {
+    "markdown": "[武備志 巻一百三 軍資乗 戦八 器械二「双飛弩」](https://www.shidianguji.com/book/CADAL02092259/chapter/1lb3wuchhw6xv)（識典古籍、2026-12-28 閲覧）",
+    "apa": "",
+    "bibtex": ""
+  },
+  "verification": {
+    "method": "双飛弩の条で両端に鉄鉤のついた木の棒の記述を確認。明代の記述であり、蜀漢での使用や名称の典拠にはできない。",
+    "sources_checked": [
+      "https://www.shidianguji.com/book/CADAL02092259/chapter/1lb3wuchhw6xv"
+    ],
+    "confidence": "high"
+  }
+}
