@@ -224,7 +224,7 @@ def validate(root):
     return pages
 
 
-def preview_blocks(blocks):
+def preview_blocks(blocks, footer=None):
     """Move inline notes to the chapter end without changing the source blocks."""
     notes = []
     backlinks = {}
@@ -253,6 +253,8 @@ def preview_blocks(blocks):
                 ids.append(f"ref-{key}-{len(ids) + 1}")
                 ref.set("id", ids[-1])
         yield block
+    if footer is not None:
+        yield footer
     for note in notes:
         ids = backlinks[note.get("id")]
         for i, ref_id in enumerate(ids, 1):
@@ -298,8 +300,7 @@ def preview(pages, folder):
         require(source.is_file(), f"{asset} がありません")
         copyfile(source, folder / asset)
     links = []
-    back = [stem for stem in BACK_MATTER if stem in pages]
-    next_page = dict(zip(['epilogue', *back], back))
+    next_page = dict(zip(pages, list(pages)[1:]))
     for stem, blocks in pages.items():
         title = blocks[0].text
         head = preview_head(title, f"{stem}.html")
@@ -308,15 +309,19 @@ def preview(pages, folder):
             page = head + bibliography_html(blocks)
             (folder / f"{stem}.html").write_text(page, encoding="utf-8")
             continue
+        footer = None
+        if stem in next_page:
+            target = next_page[stem]
+            footer = ET.Element("footer")
+            link = ET.SubElement(footer, "a", href=f"{target}.html", rel="next")
+            label = "巻末" if target in BACK_MATTER else "次章"
+            link.text = f"{label}　{pages[target][0].text}"
         body = []
-        for node in preview_blocks(blocks):
+        for node in preview_blocks(blocks, footer):
             html = ET.tostring(node, encoding="unicode", method="html")
             if node.tag == "p" and plain(node).startswith(("「", "『")):
                 html = html.replace("<p>", '<p class="flush">', 1)
             body.append(html)
-        if stem in next_page:
-            target = next_page[stem]
-            body.append(f'<footer><a href="{target}.html">巻末　{BACK_MATTER[target]}</a></footer>')
         nav = ('<nav><a href="index.html">目次</a>'
                '<span id="pager" hidden><button id="next" aria-label="次のページ">次へ</button>'
                '<output aria-live="polite"></output><button id="prev" aria-label="前のページ">前へ</button></span>'

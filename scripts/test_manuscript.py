@@ -87,7 +87,7 @@ class ManuscriptTest(unittest.TestCase):
         toc = (out / 'index.html').read_text(encoding='utf-8')
         self.assertLess(toc.index('epilogue.html'), toc.index('bibliography.html'))
         end = (out / 'epilogue.html').read_text(encoding='utf-8')
-        self.assertLess(end.index('</aside>'), end.index('href="bibliography.html"'))
+        self.assertLess(end.index('href="bibliography.html"'), end.index('<aside'))
         page = (out / 'bibliography.html').read_text(encoding='utf-8')
         self.assertIn('property="og:title" content="参考文献｜不知所言"', page)
         for part in ('href="#group-1"', '<h2 id="group-1">甲&amp;乙</h2>',
@@ -112,9 +112,13 @@ class ManuscriptTest(unittest.TestCase):
         out = self.root / '.preview'
         ms.preview(ms.validate(self.root), out)
         toc = (out / 'index.html').read_text(encoding='utf-8')
-        for source, target in [('epilogue', 'afterword'), ('afterword', 'bibliography')]:
+        for source, target in [('chapter-01', 'epilogue'), ('epilogue', 'afterword'), ('afterword', 'bibliography')]:
             self.assertLess(toc.index(source + '.html'), toc.index(target + '.html'))
-            self.assertIn(f'href="{target}.html"', (out / f'{source}.html').read_text(encoding='utf-8'))
+            html = (out / f'{source}.html').read_text(encoding='utf-8')
+            link = f'href="{target}.html"'
+            self.assertEqual(html.count(link), 1)
+            self.assertLess(html.rindex('</p>'), html.index(link))
+            self.assertLess(html.index(link), html.index('<aside'))
 
     def test_bibliography_structure(self):
         with self.assertRaises(ValueError):
@@ -162,6 +166,10 @@ class ManuscriptTest(unittest.TestCase):
             self.assertIn('>注2</a>です」</p>', html)
             self.assertIn('>注3</a>へ。</p>', html)
             self.assertLess(html.rindex('</p>'), html.index('<aside'))
+            if name == "one":
+                self.assertLess(html.index('href="two.html"'), html.index('<aside'))
+            else:
+                self.assertNotIn('<footer>', html)
             self.assertEqual(html.count('<aside'), 3)
             for n, text in enumerate(('<ruby>小札<rt>こざね</rt></ruby>を綴る。<br><em>鉄</em>の札。',
                                       '甲&amp;乙', '地名。'), 1):
