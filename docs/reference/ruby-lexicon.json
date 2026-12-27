@@ -29123,6 +29123,22 @@
       ]
     },
     {
+      "surface": "寝み",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "「お寝み」は「おやすみ」と読む。",
+      "segments": [
+        {
+          "text": "寝",
+          "reading": "やす"
+        },
+        {
+          "text": "み"
+        }
+      ]
+    },
+    {
       "surface": "寝る",
       "category": "word",
       "status": "documented",
