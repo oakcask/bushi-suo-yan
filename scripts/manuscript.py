@@ -10,6 +10,8 @@ from shutil import copyfile
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+REPOSITORY_URL = "https://github.com/oakcask/bushi-suo-yan"
+PREVIEW_URL = "https://oakcask.github.io/bushi-suo-yan/"
 OPEN = '<article lang="ja">'
 BIBLIOGRAPHY = 'bibliography'
 BACK_MATTER = {'afterword': 'あとがき', BIBLIOGRAPHY: '参考文献'}
@@ -273,23 +275,37 @@ def bibliography_html(blocks):
             '<a href="#groups">分類へ</a></nav><main>' + ''.join(body) + '</main></body></html>')
 
 
+def preview_head(title, filename=""):
+    title = escape(title)
+    og_title = f"{title}｜不知所言" if filename else title
+    og_type = "article" if filename else "website"
+    return ('<!doctype html><html lang="ja"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            f'<title>{title}</title>'
+            f'<meta property="og:title" content="{og_title}">'
+            f'<meta property="og:type" content="{og_type}">'
+            f'<meta property="og:url" content="{PREVIEW_URL}{filename}">'
+            '<meta property="og:site_name" content="不知所言">'
+            '<meta property="og:description" content="正史三国志を題材にした歴史小説『不知所言』。">'
+            '<meta property="og:locale" content="ja_JP">'
+            '<link rel="stylesheet" href="preview.css"></head>')
+
+
 def preview(pages, folder):
     folder.mkdir(exist_ok=True)
     for asset in ("preview.css", "preview.js"):
         source = folder.parent / "manuscript" / asset
         require(source.is_file(), f"{asset} がありません")
         copyfile(source, folder / asset)
-    head = ('<!doctype html><html lang="ja"><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            '<link rel="stylesheet" href="preview.css">')
     links = []
     back = [stem for stem in BACK_MATTER if stem in pages]
     next_page = dict(zip(['epilogue', *back], back))
     for stem, blocks in pages.items():
-        title = escape(blocks[0].text)
-        links.append(f'<li><a href="{stem}.html">{title}</a></li>')
+        title = blocks[0].text
+        head = preview_head(title, f"{stem}.html")
+        links.append(f'<li><a href="{stem}.html">{escape(title)}</a></li>')
         if stem == BIBLIOGRAPHY:
-            page = f'{head}<title>{title}</title>' + bibliography_html(blocks)
+            page = head + bibliography_html(blocks)
             (folder / f"{stem}.html").write_text(page, encoding="utf-8")
             continue
         body = []
@@ -305,11 +321,12 @@ def preview(pages, folder):
                '<span id="pager" hidden><button id="next" aria-label="次のページ">次へ</button>'
                '<output aria-live="polite"></output><button id="prev" aria-label="前のページ">前へ</button></span>'
                '<button id="mode" type="button" aria-controls="chapter">横書きにする</button></nav>')
-        page = (f'{head}<title>{title}</title><body class="reader">{nav}'
+        page = (f'{head}<body class="reader">{nav}'
                 '<article id="chapter" tabindex="0" class="vertical">\n'
                 + "\n".join(body) + '</article><script src="preview.js"></script></body></html>')
         (folder / f"{stem}.html").write_text(page, encoding="utf-8")
-    page = head + "<title>不知所言</title><h1>不知所言</h1><ul>" + "".join(links) + "</ul></html>"
+    page = (preview_head("不知所言") + f'<body><h1><a href="{REPOSITORY_URL}">不知所言</a></h1><ul>'
+            + "".join(links) + "</ul></body></html>")
     (folder / "index.html").write_text(page, encoding="utf-8")
 
 

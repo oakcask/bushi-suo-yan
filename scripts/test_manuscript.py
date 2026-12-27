@@ -52,8 +52,17 @@ class ManuscriptTest(unittest.TestCase):
         ms.preview(ms.validate(self.root), out)
         for asset in ("preview.css", "preview.js"):
             self.assertEqual((out / asset).read_bytes(), (self.path.parent / asset).read_bytes())
-        self.assertIn('href="chapter-01.html"', (out / "index.html").read_text(encoding="utf-8"))
+        toc = (out / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="chapter-01.html"', toc)
+        self.assertIn('<h1><a href="https://github.com/oakcask/bushi-suo-yan">不知所言</a></h1>', toc)
+        self.assertIn('property="og:type" content="website"', toc)
+        self.assertIn('property="og:url" content="https://oakcask.github.io/bushi-suo-yan/"', toc)
         html = (out / "chapter-01.html").read_text(encoding="utf-8")
+        self.assertIn('property="og:title" content="第一章　遺命｜不知所言"', html)
+        self.assertIn('property="og:type" content="article"', html)
+        self.assertIn('property="og:url" content="https://oakcask.github.io/bushi-suo-yan/chapter-01.html"', html)
+        for page in (toc, html):
+            self.assertNotIn('og:image', page)
         for fragment in ('class="vertical"', 'id="pager"', '次のページ', '前のページ',
                          '横書きにする', 'src="preview.js"',
                          '<p><ruby>孔明<rt>こうめい</rt></ruby>', '<p class="flush">「はい」',
@@ -80,6 +89,7 @@ class ManuscriptTest(unittest.TestCase):
         end = (out / 'epilogue.html').read_text(encoding='utf-8')
         self.assertLess(end.index('</aside>'), end.index('href="bibliography.html"'))
         page = (out / 'bibliography.html').read_text(encoding='utf-8')
+        self.assertIn('property="og:title" content="参考文献｜不知所言"', page)
         for part in ('href="#group-1"', '<h2 id="group-1">甲&amp;乙</h2>',
                      'href="https://example.org/?a=1&amp;b=2"', '<time>2026-01-01</time>'):
             self.assertIn(part, page)
