@@ -1,4 +1,4 @@
-"""Validate manuscript XML and optionally build a local HTML preview."""
+"""Validate manuscript XML and optionally build a self-contained HTML preview."""
 import argparse
 from copy import deepcopy
 from datetime import date
@@ -6,6 +6,7 @@ from html import escape
 import json
 from pathlib import Path
 import re
+from shutil import copyfile
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -273,12 +274,14 @@ def bibliography_html(blocks):
 
 
 def preview(pages, folder):
-    for asset in ("preview.css", "preview.js"):
-        require((folder.parent / "manuscript" / asset).is_file(), f"{asset} がありません")
     folder.mkdir(exist_ok=True)
+    for asset in ("preview.css", "preview.js"):
+        source = folder.parent / "manuscript" / asset
+        require(source.is_file(), f"{asset} がありません")
+        copyfile(source, folder / asset)
     head = ('<!doctype html><html lang="ja"><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            '<link rel="stylesheet" href="../manuscript/preview.css">')
+            '<link rel="stylesheet" href="preview.css">')
     links = []
     back = [stem for stem in BACK_MATTER if stem in pages]
     next_page = dict(zip(['epilogue', *back], back))
@@ -304,7 +307,7 @@ def preview(pages, folder):
                '<button id="mode" type="button" aria-controls="chapter">横書きにする</button></nav>')
         page = (f'{head}<title>{title}</title><body class="reader">{nav}'
                 '<article id="chapter" tabindex="0" class="vertical">\n'
-                + "\n".join(body) + '</article><script src="../manuscript/preview.js"></script></body></html>')
+                + "\n".join(body) + '</article><script src="preview.js"></script></body></html>')
         (folder / f"{stem}.html").write_text(page, encoding="utf-8")
     page = head + "<title>不知所言</title><h1>不知所言</h1><ul>" + "".join(links) + "</ul></html>"
     (folder / "index.html").write_text(page, encoding="utf-8")

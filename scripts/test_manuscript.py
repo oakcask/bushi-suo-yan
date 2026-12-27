@@ -38,8 +38,8 @@ class ManuscriptTest(unittest.TestCase):
         folder.mkdir()
         self.path = folder / "chapter-01.xml"
         self.path.write_text(SAMPLE, encoding="utf-8")
-        (folder / "preview.css").touch()
-        (folder / "preview.js").touch()
+        (folder / "preview.css").write_bytes(b"body {}")
+        (folder / "preview.js").write_bytes(b"'use strict';")
         self.index = folder / "README.md"
         index = "## 第一部　忠臣\n- [第一章　遺命](chapter-01.xml)\n"
         self.index.write_text(index, encoding="utf-8")
@@ -50,13 +50,15 @@ class ManuscriptTest(unittest.TestCase):
     def test_preview(self):
         out = self.root / ".preview"
         ms.preview(ms.validate(self.root), out)
+        for asset in ("preview.css", "preview.js"):
+            self.assertEqual((out / asset).read_bytes(), (self.path.parent / asset).read_bytes())
         self.assertIn('href="chapter-01.html"', (out / "index.html").read_text(encoding="utf-8"))
         html = (out / "chapter-01.html").read_text(encoding="utf-8")
         for fragment in ('class="vertical"', 'id="pager"', '次のページ', '前のページ',
-                         '横書きにする', '../manuscript/preview.js',
+                         '横書きにする', 'src="preview.js"',
                          '<p><ruby>孔明<rt>こうめい</rt></ruby>', '<p class="flush">「はい」',
                          '<p class="flush">『甲&amp;乙<br>丙』', '<hr>', '<hr class="space">',
-                         'href="#fn1"', '<aside id="fn1">', '../manuscript/preview.css'):
+                         'href="#fn1"', '<aside id="fn1">', 'href="preview.css"'):
             self.assertIn(fragment, html)
 
     def test_bibliography_preview(self):
