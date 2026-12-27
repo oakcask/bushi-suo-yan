@@ -10,6 +10,7 @@
 
 作業に応じて次のスキルを使用してください。
 
+* [footnote-review](.agents/skills/footnote-review/SKILL.md): 本文の脚注候補を抽出し、全編での重複を調べたり、脚注を追加・整理したりするとき。
 * [ruby-review](.agents/skills/ruby-review/SKILL.md): 本文のルビ候補を抽出したり、参考点と用例からルビの要否を検討したりするとき。
 * [bibliography-fetch](.agents/skills/bibliography-fetch/SKILL.md): 文献・史料・出典・引用情報を検索・確認するとき。
 * [bibliography-cache](.agents/skills/bibliography-cache/SKILL.md): 書誌キャッシュを作成・更新・確認・正規化・検証するとき。

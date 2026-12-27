@@ -48,6 +48,49 @@ class ManuscriptTest(unittest.TestCase):
                          'href="#fn1"', '<aside id="fn1">', '../manuscript/preview.css'):
             self.assertIn(fragment, html)
 
+    def test_inline_notes(self):
+        source = '''<article lang="ja">
+  <h1>第一章　遺命</h1>
+  <p>「<ruby>甲<rt>よろい</rt></ruby><span class="footnote"><ruby>小札<rt>こざね</rt></ruby>を綴る。<br /><em>鉄</em>の札。</span>と弩<span class="footnote">甲&amp;乙</span>です」</p>
+  <p>成都<span class="footnote">地名。</span>へ。</p>
+</article>
+'''
+        blocks = ms.parse(source)
+        self.assertEqual(ms.review_text(self.path, source).splitlines(),
+                         ["", "", "「甲と弩です」", "成都へ。", ""])
+        out = self.root / ".preview"
+        ms.preview({"one": blocks, "two": blocks}, out)
+        for name in ("one", "two"):
+            html = (out / f"{name}.html").read_text(encoding="utf-8")
+            self.assertNotIn("<span class=\"footnote\"", html)
+            self.assertIn('<p class="flush">「<ruby>甲<rt>よろい</rt></ruby><a href="#fn1"', html)
+            self.assertIn('>注1</a>と弩', html)
+            self.assertIn('>注2</a>です」</p>', html)
+            self.assertIn('>注3</a>へ。</p>', html)
+            self.assertLess(html.rindex('</p>'), html.index('<aside'))
+            self.assertEqual(html.count('<aside'), 3)
+            for n, text in enumerate(('<ruby>小札<rt>こざね</rt></ruby>を綴る。<br><em>鉄</em>の札。',
+                                      '甲&amp;乙', '地名。'), 1):
+                self.assertIn(f'<a href="#fn{n}" id="ref-fn{n}-1">注{n}</a>', html)
+                self.assertIn(f'<aside id="fn{n}">注{n}　{text}<a href="#ref-fn{n}-1">本文へ</a></aside>', html)
+        self.assertEqual(blocks[1][1].tag, 'span')
+
+    def test_multiple_references(self):
+        blocks = ms.parse(SAMPLE.replace('「はい」', '甲<a href="#fn1">注1</a>'))
+        output = list(ms.preview_blocks(blocks))
+        self.assertEqual([a.get('href') for a in output[-1]], ['#ref-fn1-1', '#ref-fn1-2'])
+
+    def test_invalid_notes(self):
+        note = '<span class="footnote">脚注。</span>'
+        source = f'<article lang="ja">\n  <h1>章</h1>\n  <p>文{note}</p>\n</article>\n'
+        for bad in ('', '　', note, '<a href="#fn1">注1</a>', '<p>文</p>', '<ruby>甲</ruby>'):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                ms.parse(source.replace('脚注。', bad))
+        with self.assertRaisesRegex(ValueError, '併用'):
+            ms.parse(SAMPLE.replace('「はい」', f'甲{note}'))
+        with self.assertRaises(ValueError):
+            ms.parse(source.replace('文', ''))
+
     def test_review(self):
         rows = ms.review_text(self.path, SAMPLE).splitlines()
         self.assertEqual(rows, ["", "", "孔明は筆を置いた。", "＊", "「はい」", "＊", "『甲&乙 丙』", "", ""])

@@ -17,6 +17,7 @@
 | 語彙・実務・情景の描き方を選ぶ | [全章共通の執筆指示](scenes/narration.md) | 対象章の場面設計 |
 | 三人称の描写と孔明の視点を合わせる | [孔明の視点と迷いの描写](scenes/kongming-viewpoint.md) | 対象章の場面設計、[地の文と会話の呼称](voices/forms-of-address.md#呼びかけと語りの区別) |
 | 会話の声や呼称を合わせる | [口調資料](voices/README.md)の対象項目 | 対象人物の用例と、その時期の身分 |
+| 官職・武具・地名に脚注を付ける | [脚注の選定・重複確認の手順](../.agents/skills/footnote-review/SKILL.md) | [本文XMLの脚注記法](../manuscript/AGENTS.md#脚注)、[官位・職掌の全章レビュー](scenes/office-review.md) |
 | ルビ用の読みを登録・確認する | [ルビ用の単語帳](reference/ruby-lexicon.md) | 対象人物の資料、読みの根拠となる文献 |
 | 出来事の前後・元号を確かめる | [年表索引](timeline/README.md)の対象年代 | 史実のH／U番号、創作のF番号、根拠となるS番号 |
 | 部・章の配置や結末を検討する | [全体設計](ideas/DESIGN.md) | 関係する章の構想・場面設計 |

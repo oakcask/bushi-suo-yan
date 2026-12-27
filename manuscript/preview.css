@@ -17,11 +17,12 @@ hr.space { margin: 0; block-size: 2em; }
 em { font-style: normal; text-emphasis: filled sesame; }
 rt { font-size: .5em; }
 a { color: #81412d; text-underline-offset: .2em; }
-p a { vertical-align: super; font-size: .7em; line-height: 0; }
+p a { white-space: nowrap; vertical-align: super; font-size: .7em; line-height: 0; }
 aside, nav { font-size: .875em; }
 aside { margin-block-start: 1em; }
 aside:first-of-type { border-block-start: 1px solid #bfb5a0; margin-block-start: 3em; padding-block-start: 1em; }
-aside:target { background: #f5e6c4; }
+aside a { margin-inline-start: 1em; white-space: nowrap; }
+aside:target, p a:target { background: #f5e6c4; }
 ul { list-style: none; padding: 0; }
 nav {
   display: flex;
@@ -86,7 +87,7 @@ output { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .vertical hr.space { margin: 0; }
   .vertical aside { font-size: 1em; margin-block-start: 2em; }
   .vertical aside:first-of-type { margin-block-start: 2em; padding-block-start: calc(2em - 1px); }
-  .vertical p a { text-orientation: upright; }
+  .vertical a { text-orientation: upright; }
 }
 @media print {
   nav { display: none; }

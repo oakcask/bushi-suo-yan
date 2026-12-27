@@ -1,6 +1,7 @@
 .voice-review/
 __pycache__/
 .ruby-review/
+.footnote-review/
 .ruby-corpus/
 
 .preview/

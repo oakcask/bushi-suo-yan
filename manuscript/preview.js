@@ -7,7 +7,8 @@ const count = pager.querySelector("output");
 const vertical = () => chapter.classList.contains("vertical");
 let page = 0;
 let pages = 1;
-let anchor = document.querySelector("aside:target") || chapter.firstElementChild;
+const noteTarget = () => chapter.querySelector("aside:target, p a:target");
+let anchor = noteTarget() || chapter.firstElementChild;
 let horizontalPosition;
 
 function showPage(index) {
@@ -16,7 +17,9 @@ function showPage(index) {
   count.value = `${page + 1} / ${pages}`;
   prev.disabled = page === 0;
   next.disabled = page === pages - 1;
-  anchor = page === pages - 1 && page > 0 ? chapter.lastElementChild : firstVisible();
+  const target = noteTarget();
+  if (target && pageOf(target) === page) anchor = target;
+  else anchor = page === pages - 1 && page > 0 ? chapter.lastElementChild : firstVisible();
 }
 
 function firstVisible() {
@@ -106,9 +109,21 @@ chapter.addEventListener("touchend", event => {
   if (Math.abs(dx) > Math.max(35, Math.abs(dy))) showPage(page + Math.sign(dx));
 });
 
-// Native fragment navigation, focus and browser search can scroll between pages.
+// A fragment can point to either a chapter note or its inline reference.
+window.addEventListener("hashchange", () => {
+  const target = noteTarget();
+  if (!target) return;
+  if (vertical()) showPage(pageOf(target));
+  else horizontalPosition = chapter.scrollTop;
+  anchor = target;
+});
+
+// Native scrolling (including focus and browser search) can stop between pages.
 chapter.addEventListener("scroll", () => {
   if (!vertical() || Math.abs(chapter.scrollLeft + page * chapter.clientWidth) < 1) return;
-  const note = document.querySelector("aside:target");
-  showPage(note ? pageOf(note) : Math.round(-chapter.scrollLeft / chapter.clientWidth));
+  const target = noteTarget();
+  const bounds = chapter.getBoundingClientRect();
+  const rect = target?.getBoundingClientRect();
+  if (rect && rect.right > bounds.left && rect.left < bounds.right) showPage(pageOf(target));
+  else showPage(Math.round(-chapter.scrollLeft / chapter.clientWidth));
 });

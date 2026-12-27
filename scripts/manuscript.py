@@ -1,5 +1,6 @@
 """Validate chapter XML and optionally build a local HTML preview."""
 import argparse
+from copy import deepcopy
 from html import escape
 from pathlib import Path
 import re
@@ -29,6 +30,10 @@ def plain(node):
 def check_inline(node, refs):
     for child in node:
         tag = child.tag
+        if tag == "span" and node.tag == "p":
+            require(child.attrib == {"class": "footnote"}, '段落内の脚注は <span class="footnote">注の内容</span> の形')
+            check_inline(child, refs)
+            continue
         if tag == "a" and node.tag == "p":
             href = child.get("href", "")
             require(len(child.attrib) == 1 and re.fullmatch(r"#fn[1-9][0-9]*", href)
@@ -90,6 +95,8 @@ def parse(text, title=None):
             raise ValueError(f"{number}行目 {exc}") from None
     require(previous in ("p", "aside"), "章末に段落が必要です")
     require(refs == notes, f"参照と脚注が対応しません {sorted(refs ^ notes)}")
+    require(not refs or not any(block.find("span") is not None for block in blocks),
+            "自動採番の脚注と a・aside による手動の脚注は章内で併用できません")
     return blocks
 
 
@@ -137,6 +144,43 @@ def validate(root):
     return chapters
 
 
+def preview_blocks(blocks):
+    """Move inline notes to the chapter end without changing the source blocks."""
+    notes = []
+    backlinks = {}
+    for block in deepcopy(blocks):
+        if block.tag == "aside":
+            notes.append(block)
+            continue
+        if block.tag == "p":
+            for i, child in enumerate(block):
+                if child.tag == "span":
+                    number = len(notes) + 1
+                    key = f"fn{number}"
+                    label = f"注{number}"
+                    ref = ET.Element("a", href=f"#{key}")
+                    ref.text, ref.tail = label, child.tail
+                    block[i] = ref
+                    child.tag, child.attrib, child.tail = "aside", {"id": key}, None
+                    child.text = f"{label}　{child.text or ''}"
+                    notes.append(child)
+                elif child.tag == "a":
+                    ref = child
+                    key = ref.get("href")[1:]
+                else:
+                    continue
+                ids = backlinks.setdefault(key, [])
+                ids.append(f"ref-{key}-{len(ids) + 1}")
+                ref.set("id", ids[-1])
+        yield block
+    for note in notes:
+        ids = backlinks[note.get("id")]
+        for i, ref_id in enumerate(ids, 1):
+            link = ET.SubElement(note, "a", href=f"#{ref_id}")
+            link.text = "本文へ" if len(ids) == 1 else f"本文へ（{i}）"
+        yield note
+
+
 def preview(chapters, folder):
     for asset in ("preview.css", "preview.js"):
         require((folder.parent / "manuscript" / asset).is_file(), f"{asset} がありません")
@@ -149,7 +193,7 @@ def preview(chapters, folder):
         title = escape(blocks[0].text)
         links.append(f'<li><a href="{stem}.html">{title}</a></li>')
         body = []
-        for node in blocks:
+        for node in preview_blocks(blocks):
             html = ET.tostring(node, encoding="unicode", method="html")
             if node.tag == "p" and plain(node).startswith(("「", "『")):
                 html = html.replace("<p>", '<p class="flush">', 1)
