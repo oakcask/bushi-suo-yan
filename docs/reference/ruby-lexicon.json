@@ -52079,6 +52079,22 @@
       ]
     },
     {
+      "surface": "爺い",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "作者指定。",
+      "segments": [
+        {
+          "text": "爺",
+          "reading": "じじ"
+        },
+        {
+          "text": "い"
+        }
+      ]
+    },
+    {
       "surface": "爺さん",
       "category": "word",
       "status": "documented",
@@ -60317,9 +60333,10 @@
       "category": "word",
       "status": "documented",
       "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
+        "https://pypi.org/project/Janome/0.6.0/",
+        "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html"
       ],
-      "note": "",
+      "note": "文化庁「常用漢字表の音訓索引」で「罷」の音訓は「ヒ」のみ。「罷める（やめる）」は表外訓。",
       "segments": [
         {
           "text": "罷",
