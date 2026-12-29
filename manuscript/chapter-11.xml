@@ -46,7 +46,7 @@
   <p><span data-speaker="孟建" data-addressee="石韜">「貸せ、貸せ。広元、何だ、まだ人の家の中で、そんな所を読んでるのかい」</span></p>
   <p><span data-speaker="石韜" data-addressee="孟建">「はい。これで、また、私に返してくれるのは、いつです」</span></p>
   <p><span data-speaker="孟建" data-addressee="石韜">「もう、返しに来られぬかも知れないよ。いや、ちがう。持って逃げやせん。おれは、北へ帰るかも知れんからな。留守の家へ取りに来てくれれば、いつでも、ある」</span></p>
-  <p><span data-speaker="孔明" data-addressee="孟建">「公威、また、そちらの様子が知れましたか」</span></p>
+  <p><span data-speaker="孔明" data-addressee="孟建">「公威、また、そちらの様子が知れましたか」</span>と、今度は孔明が訊いた。</p>
   <p><span data-speaker="孟建" data-addressee="孔明">「国の方から、帰れ帰れと言ってよこす。道もよくなったそうだ。こっちまで、迎えにくるとさ。うちの者が、一緒に歩いてくれるのなら、おれは、行くよ」</span></p>
   <p><span data-speaker="孔明" data-addressee="孟建">「人も土地もいっぱいあるのに、何をそう、わざわざ、郷里でなければならぬのです」</span></p>
   <p><span data-speaker="孟建" data-addressee="孔明">「そういう言葉を、ひとつ、わが郷里で、皆に言ってみたくなった」</span></p>
@@ -254,7 +254,7 @@
   <p><span data-speaker="隣の子" data-addressee="隣の父親">「ここんとこ。ほら、黒いのと、小っちゃいのと、三つ。これ、みんな、まだ、鼻のとこしか、出してなかったんだよ」</span></p>
   <p><span data-speaker="隣の父親" data-addressee="隣の子">「よしよし。水はどうだ」</span></p>
   <p>素直な顔で、ごくんと、ひとつ、<ruby>唾<rt>つば</rt></ruby>をのんだきり、急に黙ったので、あ、あいつ、と孔明は思った。あの顔は、ひとつも、見ていない。</p>
-  <p><span data-speaker="隣の子">「<span data-addressee="隣の父親">だって、水もあったよ。いま見て来るよ。</span><span data-addressee="孔明">見て来るから、ちょっと、これ、預かっててよ</span>」</span></p>
+  <p><span data-speaker="隣の子" data-addressee="隣の父親">「だって、水もあったよ。いま見て来るよ」</span>あとは、孔明に、<span data-speaker="隣の子" data-addressee="孔明">「見て来るから、ちょっと、これ、預かっててよ」</span></p>
   <p><span data-speaker="孔明" data-addressee="隣の子">「そりゃ、お前、こんな手で握れば、お前の蛙が、泥だらけになるよ」</span></p>
   <p><span data-speaker="隣の子" data-addressee="孔明">「なってもいい」</span></p>
   <p><span data-speaker="孔明" data-addressee="隣の子">「逃げますよ」</span></p>
