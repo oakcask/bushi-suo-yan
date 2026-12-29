@@ -4,10 +4,10 @@ import csv
 import json
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
-from manuscript import review_text
+from manuscript import parse, review_text
 
 from ruby_corpus import HAN, SCORE_COLUMNS, TABLE, read_table, score, unregistered_table
 
@@ -160,11 +160,36 @@ def recommend(word, decision, category, points, basis):
     return "原則付与"
 
 
+def reading_variants(chapters, word_filter):
+    occurrences = defaultdict(list)
+    for path in chapters:
+        label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
+        try:
+            blocks = parse(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError) as exc:
+            raise ValueError(f"{label} {exc}") from exc
+        for number, block in enumerate(blocks, 2):
+            if block.tag != "p":
+                continue
+            for ruby in block.findall("ruby"):
+                word = ruby.text
+                if word_filter is None or word_filter in word:
+                    occurrences[word].append((ruby[0].text, f"{label}:{number}"))
+
+    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    writer.writerow(["表記", "本文の読み", "位置"])
+    for word, readings in sorted(occurrences.items()):
+        if len({reading for reading, _ in readings}) > 1:
+            for reading, location in readings:
+                writer.writerow([word, reading, location])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chapters", nargs="*", type=Path, help="章ファイル（省略時は全章）")
     parser.add_argument("--all", action="store_true", help="通常・不要・再出も含める")
     parser.add_argument("--word", help="指定文字列を含む表記を全件表示")
+    parser.add_argument("--variants", action="store_true", help="本文で同じ親文字に複数のルビが付く箇所を表示")
     parser.add_argument("--corpus", type=Path, help="指定の作品別集計表だけを使う")
     parser.add_argument("--group", help="比較する収録区分。中国歴史・伝奇、日本歴史・時代、一般小説")
     args = parser.parse_args()
@@ -174,6 +199,14 @@ def main():
         chapters.append(epilogue)
     if not chapters:
         parser.error("章ファイルがありません")
+    if args.variants:
+        if args.all or args.corpus is not None or args.group is not None:
+            parser.error("--variants は --all、--corpus、--group と併用できません")
+        try:
+            reading_variants(chapters, args.word)
+        except ValueError as exc:
+            parser.error(str(exc))
+        return
     entries = load_entries()
     pattern = matcher(entries)
     try:
