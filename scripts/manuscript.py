@@ -106,11 +106,18 @@ def unwrap_addressees(span):
     return ranges
 
 
-def unwrap_speakers(node, number, labels):
+def unwrap_labels(node, number, labels):
     """Flatten editorial spans before ordinary inline validation and rendering."""
     children = list(node)
     node[:] = []
     for span in children:
+        if span.tag == "span" and ("data-source" in span.attrib or "data-form" in span.attrib):
+            require(span.attrib.keys() == {"data-source", "data-form"}
+                    and span.get("data-source").strip() and span.get("data-form") in {"漢文", "書き下し"},
+                    "引用には data-source に出典、data-form に漢文または書き下しを指定してください")
+            require(plain(span).strip(), "引用ラベルには本文が必要です")
+            append_contents(node, span)
+            continue
         if span.tag != "span" or "data-speaker" not in span.attrib:
             node.append(span)
             continue
@@ -178,7 +185,7 @@ def parse(text, title=None, *, labels=None):
                 require(tag == "h1" and not len(node) and (node.text or "").strip(), "先頭に h1 が必要です")
                 require(title is None or node.text == title, f"章題は「{title}」です")
             elif tag == "p" and not notes:
-                unwrap_speakers(node, number, labels)
+                unwrap_labels(node, number, labels)
                 check_inline(node, refs)
             elif tag == "hr" and previous == "p":
                 require(not len(node) and not node.text, "hr は空要素です")

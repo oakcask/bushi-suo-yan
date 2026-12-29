@@ -30,6 +30,28 @@ BIB = """<article lang="ja">
 
 
 class ManuscriptTest(unittest.TestCase):
+    def test_source_labels_preserve_preview_and_speaker_offsets(self):
+        original = '『臣本布衣』'
+        reading = '臣は本より<ruby>布衣<rt>ふい</rt></ruby><span class="footnote">注。</span>にして。'
+        row = (f'<span data-source="出師の表" data-form="漢文">{original}</span>と書き、'
+               f'<span data-source="出師の表" data-form="書き下し">{reading}</span>と読んだ。')
+        markup = ('<article lang="ja">\n  <h1>章</h1>\n  <p>' + row
+                  + '<span data-speaker="甲">「はい」</span></p>\n</article>\n')
+        bare = markup.replace(row, original + 'と書き、' + reading + 'と読んだ。')
+        labels, expected = {}, {}
+        self.assertEqual([ms.ET.tostring(b) for b in ms.preview_blocks(ms.parse(markup, labels=labels))],
+                         [ms.ET.tostring(b) for b in ms.preview_blocks(ms.parse(bare, labels=expected))])
+        self.assertEqual(labels, expected)
+
+    def test_invalid_source_labels(self):
+        for attrs in ('data-source="出師の表"', 'data-form="書き下し"',
+                      'data-source=" " data-form="漢文"', 'data-source="出師の表" data-form="訳"',
+                      'data-source="出師の表" data-form="漢文" data-speaker="孔明"'):
+            with self.subTest(attrs=attrs), self.assertRaisesRegex(ValueError, '引用'):
+                ms.parse(SAMPLE.replace('「はい」', f'<span {attrs}>『臣本布衣』</span>'))
+        with self.assertRaisesRegex(ValueError, '引用'):
+            ms.parse(SAMPLE.replace('「はい」', '<span data-source="出師の表" data-form="漢文"></span>'))
+
     def test_speaker_spans_are_invisible_and_preserve_turns(self):
         speech = '「<ruby>甲<rt>こう</rt></ruby><span class="footnote">注。</span>だ。『乙』も」'
         row = ('前。<span data-speaker="甲" data-addressee="乙">' + speech
