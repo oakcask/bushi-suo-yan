@@ -65,7 +65,48 @@ def check_inline(node, refs):
     require(not re.fullmatch(r"[＊*\s]+", text), "場面転換には hr を使います")
 
 
-def parse(text, title=None):
+def unwrap_speakers(node, number, labels):
+    """Flatten editorial spans before ordinary inline validation and rendering."""
+    children = list(node)
+    node[:] = []
+    for span in children:
+        if span.tag != "span" or "data-speaker" not in span.attrib:
+            node.append(span)
+            continue
+        require(span.attrib.keys() <= {"data-speaker", "data-addressee"}
+                and all(v and not re.search(r"\s", v) for v in span.attrib.values()),
+                "話者・相手には空白のない名前を指定してください")
+        speech = plain(span)
+        require(speech.startswith("「") and speech.endswith("」") and speech[1:-1].strip(),
+                "話者は鉤括弧を含む一発話に指定してください")
+        prefix = plain(node)
+        stack = []
+        combined = prefix + speech
+        for i, char in enumerate(combined):
+            if i == len(prefix):
+                require(not stack, "話者は外側の鉤括弧に指定してください")
+            if char in "「『":
+                stack.append("」" if char == "「" else "』")
+            elif char in "」』":
+                require(stack and stack.pop() == char, "鉤括弧の対応が不正です")
+            if i >= len(prefix) and i < len(combined) - 1:
+                require(stack, "話者の指定は一発話ずつ囲んでください")
+        require(not stack, "発話の鉤括弧が閉じていません")
+        if labels is not None:
+            labels[number, len(prefix)] = dict(span.attrib)
+
+        def append_text(value):
+            if len(node):
+                node[-1].tail = (node[-1].tail or "") + (value or "")
+            else:
+                node.text = (node.text or "") + (value or "")
+
+        append_text(span.text)
+        node.extend(span)
+        append_text(span.tail)
+
+
+def parse(text, title=None, *, labels=None):
     lines = text.removesuffix("\n").split("\n")
     require(len(lines) >= 4 and lines[0] == OPEN and lines[-1] == "</article>",
             f'{OPEN} と </article> で章を囲んでください')
@@ -89,6 +130,7 @@ def parse(text, title=None):
                 require(tag == "h1" and not len(node) and (node.text or "").strip(), "先頭に h1 が必要です")
                 require(title is None or node.text == title, f"章題は「{title}」です")
             elif tag == "p" and not notes:
+                unwrap_speakers(node, number, labels)
                 check_inline(node, refs)
             elif tag == "hr" and previous == "p":
                 require(not len(node) and not node.text, "hr は空要素です")
@@ -111,11 +153,11 @@ def parse(text, title=None):
     return blocks
 
 
-def review_text(path, text):
+def review_text(path, text, *, labels=None):
     if path.suffix != ".xml":
         return text
     rows = [""]
-    for node in parse(text):
+    for node in parse(text, labels=labels):
         rows.append(plain(node) if node.tag == "p" else "＊" if node.tag == "hr" else "")
     return "\n".join(rows + ["", ""])
 

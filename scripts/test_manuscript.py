@@ -30,6 +30,45 @@ BIB = """<article lang="ja">
 
 
 class ManuscriptTest(unittest.TestCase):
+    def test_speaker_spans_are_invisible_and_preserve_turns(self):
+        speech = '「<ruby>甲<rt>こう</rt></ruby><span class="footnote">注。</span>だ。『乙』も」'
+        row = ('前。<span data-speaker="甲" data-addressee="乙">' + speech
+               + '</span>と、<span data-speaker="乙">「はい」</span>「誰だ」後。')
+        markup = SAMPLE.replace('「はい」', row).replace('<a href="#fn1">注1</a>', '')
+        markup = markup.replace('  <aside id="fn1">注1　脚注。</aside>\n', '')
+        bare = markup.replace(row, '前。' + speech + 'と、「はい」「誰だ」後。')
+
+        def rendered(text):
+            return [ms.ET.tostring(block) for block in ms.preview_blocks(ms.parse(text))]
+
+        self.assertEqual(rendered(markup), rendered(bare))
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            path = root / 'chapter.xml'
+            path.write_text(markup)
+            data = extract_source(path, '孔明', root)
+            self.assertEqual(ms.review_text(path, markup), ms.review_text(path, bare))
+            lines = [u for u in data['units'] if u['kind'] == 'dialogue']
+            self.assertEqual([(u['text'], u['voice'], u['addressee']) for u in lines],
+                             [('甲だ。', '甲', '乙'), ('『乙』も', '甲', '乙'),
+                              ('はい', '乙', None), ('誰だ', None, None)])
+            from voice_review import validate_manifest
+            validate_manifest(data, root)
+            lines[0]['voice'] = '乙'
+            with self.assertRaisesRegex(ValueError, '本文の指定'):
+                validate_manifest(data, root)
+
+    def test_invalid_speaker_spans(self):
+        for row in ('<span data-speaker="">「はい」</span>',
+                    '<span data-speaker="甲">はい</span>',
+                    '<span data-speaker="甲">「はい」「いいえ」</span>',
+                    '<span data-speaker="甲" data-other="乙">「はい」</span>',
+                    '「<span data-speaker="甲">「はい」</span>」',
+                    '<span data-speaker="甲">「」</span>'):
+            with self.subTest(row=row), self.assertRaises(ValueError):
+                ms.parse(SAMPLE.replace('「はい」', row))
+
+
     def setUp(self):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)

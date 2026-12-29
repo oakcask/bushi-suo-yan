@@ -282,6 +282,25 @@ class VoiceReviewTests(unittest.TestCase):
         self.assertEqual(register['members'], {'吏': units[3]['tokens']})
         self.assertEqual(register['minor']['polite_rate'], 1)
 
+    def test_comma_blocks_keep_tail_in_density_and_separate_voices(self):
+        units = [make_unit(0, 'narration', '孔明', '雨、雪。'),
+                 make_unit(1, 'dialogue', '孔明', 'あ、'),
+                 make_unit(2, 'dialogue', None, '雨です。'),
+                 make_unit(3, 'dialogue', '孔明', 'い う、'),
+                 make_unit(4, 'dialogue', '孔明', '、、', include=False),
+                 make_unit(5, 'quotation', None, '、、')]
+        rows = vr.chapter_commas({'source': 'a.md', 'units': units}, 4)['rows']
+        total, narration, dialogue, speaker, unknown = rows
+        self.assertEqual((total['chars'], total['commas']), (13, 3))
+        self.assertEqual(narration['per_100'], 25)
+        self.assertEqual(dialogue['histogram'], {0: 1, 1: 1})
+        self.assertEqual(speaker['histogram'], {1: 1})
+        self.assertEqual(speaker['tail_chars'], 1)
+        self.assertEqual(speaker['minus_narration'], 15)
+        self.assertIsNone(unknown['voice'])
+        self.assertEqual(unknown['per_100'], 0)
+        self.assertIsNone(vr.comma_distribution([], 4)['per_100'])
+
     def test_shapes_repeats_and_ambiguous_attribution(self):
         shaped = []
         for i in range(5):
@@ -323,6 +342,7 @@ class VoiceReviewTests(unittest.TestCase):
         self.assertIsNone(report['analyses']['utterances']['dialogue']['style']['macro_silhouette'])
         self.assertIsNone(report['identifiability']['role']['balanced_accuracy'])
         self.assertIn('部分評価', vr.markdown(report))
+        self.assertIn('会話・未ラベル', vr.markdown(report))
         json.dumps(report, ensure_ascii=False)
         with self.assertRaisesRegex(ValueError, '二重'):
             vr.review([manifest, manifest])

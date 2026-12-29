@@ -3,6 +3,7 @@
 
 import argparse
 from collections import Counter, defaultdict
+from copy import deepcopy
 import hashlib
 import heapq
 from importlib.metadata import version
@@ -64,13 +65,14 @@ def relative_source(path, root):
         raise ValueError("本文はリポジトリ内の相対パスで指定してください") from None
 
 
-def split_units(text):
+def split_units(text, labels=None):
     """Keep source spans exact. Outer quotes select kind; inner quotes stay in it."""
     units = []
     stack = []
     kind = "narration"
     scene = 1
     turn = 0
+    label = None
     start = None
     line = 1
     buffer = []
@@ -89,6 +91,10 @@ def split_units(text):
                     "scene": f"scene-{scene}", "kind": kind, "text": clean}
             if kind == "dialogue":
                 unit["turn"] = f"t{turn:05}"
+                if label:
+                    unit["voice"] = label["data-speaker"]
+                    if "data-addressee" in label:
+                        unit["addressee"] = label["data-addressee"]
             units.append(unit)
         start, buffer = None, []
 
@@ -105,11 +111,15 @@ def split_units(text):
             continue
         for j, char in enumerate(row):
             pos = cursor + j
+            if labels and (line, j) in labels:
+                if stack or char != "「":
+                    raise ValueError(f"{line}行目 話者は外側の発話に指定してください")
             if char in OPEN:
                 if not stack:
                     flush()
                     kind = "dialogue" if char == "「" else "quotation"
                     turn += char == "「"
+                    label = labels.get((line, j)) if labels else None
                 else:
                     if start is None:
                         start = pos
@@ -244,13 +254,21 @@ def guess_speakers(units, speakers):
         if not guess:
             continue
         for i in indices:
+            if units[i].get("voice") is not None:
+                continue
             units[i]["guess"] = {"voice": guess[0], "reason": guess[1], "confidence": guess[2]}
+
+
+def source_units(path, text):
+    labels = {}
+    body = review_text(path, text, labels=labels)
+    return split_units(body, labels)
 
 
 def extract_source(path, narrator, root=ROOT, scene_at=(), speakers=None):
     path, name = relative_source(Path(path), root)
     text = path.read_text(encoding="utf-8")
-    units = split_units(review_text(path, text))
+    units = source_units(path, text)
     breaks = sorted(set(scene_at))
     scene, previous = 0, None
     for i, unit in enumerate(units):
@@ -264,10 +282,10 @@ def extract_source(path, narrator, root=ROOT, scene_at=(), speakers=None):
         unit["scene"] = f"scene-{scene}"
     for i, unit in enumerate(units):
         hint = hint_for(unit, units[i + 1] if i + 1 < len(units) else None)
-        unit.update(voice=narrator if unit["kind"] == "narration" else None,
-                    include=unit["kind"] != "quotation" and hint != "漢文")
+        unit.setdefault("voice", narrator if unit["kind"] == "narration" else None)
+        unit["include"] = unit["kind"] != "quotation" and hint != "漢文"
         if unit["kind"] == "dialogue":
-            unit["addressee"] = None
+            unit.setdefault("addressee", None)
         if hint:
             unit["hint"] = hint
     if speakers:
@@ -280,6 +298,10 @@ def load_manifest(path, root=ROOT):
         data = json.loads(Path(path).read_text(encoding="utf-8"))
     except json.JSONDecodeError:
         raise ValueError(f"{path}: ラベルJSONとして読めません。extractの出力を指定してください") from None
+    return validate_manifest(data, root)
+
+
+def validate_manifest(data, root=ROOT):
     if not isinstance(data, dict):
         raise ValueError("ラベルJSONの最上位はオブジェクトにしてください")
     if data.get("schema") != SCHEMA:
@@ -288,7 +310,7 @@ def load_manifest(path, root=ROOT):
     text = source.read_text(encoding="utf-8")
     if digest(text) != data.get("sha256"):
         raise ValueError(f"{name}: 本文が変わっています。extractからやり直してください")
-    expected = split_units(review_text(source, text))
+    expected = source_units(source, text)
     if len(expected) != len(data["units"]):
         raise ValueError(f"{name}: 文の削除・追加はできません。includeで除外してください")
     immutable = ("id", "start", "end", "line", "end_line", "kind", "text")
@@ -298,6 +320,8 @@ def load_manifest(path, root=ROOT):
         if not isinstance(unit.get("include"), bool):
             raise ValueError("includeはtrue/falseで指定してください")
         for key in ("voice", "addressee"):
+            if key in original and unit.get(key) != original[key]:
+                raise ValueError(f"{name}:{original['line']} {key}が本文の指定と異なります")
             if unit.get(key) is not None and (not isinstance(unit[key], str) or not unit[key].strip()):
                 raise ValueError(f"{key}は空でない文字列、またはnullにしてください")
         if not isinstance(unit.get("scene"), str) or not unit["scene"].strip():
@@ -997,6 +1021,36 @@ def minor_register(units, minor):
             "minor": summary(pooled) if pooled else None, "major": summary(others) if others else None}
 
 
+def comma_distribution(units, width):
+    """Count full non-overlapping blocks, retaining the tail in overall rates."""
+    text = "".join("".join(u["text"].split()) for u in units)
+    counts = Counter(text.count("、", i, i + width)
+                     for i in range(0, len(text) - width + 1, width))
+    commas = text.count("、")
+    return {"chars": len(text), "commas": commas,
+            "per_100": 100 * commas / len(text) if text else None,
+            "histogram": dict(sorted(counts.items())), "tail_chars": len(text) % width}
+
+
+def chapter_commas(manifest, width):
+    units = [u for u in manifest["units"] if u["include"] and u["kind"] != "quotation"]
+    narration = [u for u in units if u["kind"] == "narration"]
+    dialogue = [u for u in units if u["kind"] == "dialogue"]
+    voices = {}
+    for u in dialogue:
+        voices.setdefault(u["voice"], []).append(u)
+    rows = []
+    for kind, group in (("all", units), ("narration", narration), ("dialogue", dialogue)):
+        rows.append({"kind": kind, **comma_distribution(group, width)})
+    for voice, group in voices.items():
+        rows.append({"kind": "voice", "voice": voice, **comma_distribution(group, width)})
+    baseline = next(r["per_100"] for r in rows if r["kind"] == "narration")
+    for row in rows:
+        rate = row["per_100"]
+        row["minus_narration"] = rate - baseline if rate is not None and baseline is not None else None
+    return {"source": manifest["source"], "rows": rows}
+
+
 def source_shapes(shaped, sources):
     """Narration and dialogue shape per source, flagged against the other sources."""
     rows = []
@@ -1087,7 +1141,7 @@ def ambiguous_runs(ordered, speakers=None, min_turns=4):
 def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_samples=20000,
            min_voice_tokens=150, match_tokens=150, repeats=30, permutations=20, seed=0,
            focus=None, expect=None, speakers=None, repeat_chars=10, ambiguous_turns=4,
-           cluster_limit=1500, min_group=10, candidate_tokens=8):
+           cluster_limit=1500, min_group=10, candidate_tokens=8, comma_chars=100):
     try:
         from janome.tokenizer import Tokenizer
     except ImportError:
@@ -1180,7 +1234,7 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
                          "match_tokens": match_tokens, "repeats": repeats, "permutations": permutations,
                          "seed": seed, "focus": focus, "repeat_chars": repeat_chars,
                          "ambiguous_turns": ambiguous_turns, "min_group": min_group,
-                         "candidate_tokens": candidate_tokens},
+                         "candidate_tokens": candidate_tokens, "comma_chars": comma_chars},
             "sources": [{"source": m["source"], "sha256": m["sha256"], "scenes": scenes[m["source"]]}
                         for m in manifests],
             "coverage": dict(coverage), "utterance_samples": len(spoken),
@@ -1192,6 +1246,7 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
             "markers": markers(units),
             "expectations": check_expectations(units, shaped, expect) if expect else None,
             "minor_voices": minor_register(units, minor),
+            "commas": [chapter_commas(m, comma_chars) for m in manifests],
             "shapes": source_shapes(shaped, [m["source"] for m in manifests]),
             "repeats": repeated_lines(shaped, repeat_chars),
             "attribution": ambiguous_runs(ordered, speakers, ambiguous_turns),
@@ -1331,6 +1386,20 @@ def markdown(report, limit=40):
                      f"（他章 {f['others_mean']:.3g}±{f['others_sd']:.2g}）。意図した変化か確かめます。")
     if not flagged:
         lines.append("他章の平均から標準偏差の2倍を超えて外れた値はありません（比較できる章が3つ未満なら判定しません）。")
+
+    width = settings["comma_chars"]
+    lines.extend(["", f"### 読点の密度と分布（{width}字区切り）", "",
+                  "各区分の文を本文順につなぎます。分布は「読点数×区間数」。末尾の端数は密度にだけ含めます。"
+                  "話者別は会話の内訳です。短い発話の密度は参考値です。", "",
+                  "| 章 | 区分 | 字数 | 読点 | 100字あたり | 地の文との差 | 分布 | 端数字数 |",
+                  "|---|---|---:|---:|---:|---:|---|---:|"])
+    names = {"all": "全体", "narration": "地の文", "dialogue": "会話"}
+    for chapter in report["commas"]:
+        for row in chapter["rows"]:
+            name = names.get(row["kind"]) or "会話・" + (row["voice"] or "未ラベル")
+            hist = " ".join(f"{n}×{freq}" for n, freq in row["histogram"].items())
+            lines.append(f"| {short(chapter['source'])} | {name} | {row['chars']} | {row['commas']} | "
+                         f"{number(row['per_100'], 2)} | {number(row['minus_narration'], 2)} | {hist or '-'} | {row['tail_chars']} |")
 
     lines.extend(["", f"## 6. 繰り返された文（{settings['repeat_chars']}字以上）: {len(report['repeats'])}件", ""])
     for item in report["repeats"][:limit]:
@@ -1478,10 +1547,11 @@ def main():
     to.add_argument("--clear-addressee", action="store_true")
     label.add_argument("--accept-guesses", choices=("high", "low", "all"),
                        help="voiceがnullの単位に推定話者を入れる")
-    report = commands.add_parser("report", help="確認済みの外部ラベルから評価する")
+    report = commands.add_parser("report", help="本文XMLまたは外部ラベルから評価する")
     report.add_argument("manifests", nargs="+")
     report.add_argument("-o", "--output", help="Markdown出力先。省略時は標準出力")
     report.add_argument("--json", dest="json_output", help="数値・クラスタ・出典のJSON出力先")
+    report.add_argument("--comma-chars", type=int, default=100, help="読点分布の区間字数")
     report.add_argument("--window-tokens", type=int, default=80)
     report.add_argument("--min-tokens", type=int, default=5)
     report.add_argument("--clusters", type=int, default=3)
@@ -1535,6 +1605,7 @@ def main():
                 include=args.include, scene=args.scene,
                 addressee=None if args.clear_addressee else (args.addressee if args.addressee is not None else UNSET),
                 accept=args.accept_guesses)
+            validate_manifest(deepcopy(data))
             write_output(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n",
                          [ROOT / data["source"]])
             print(f"{changed}単位を更新しました。")
@@ -1548,7 +1619,7 @@ def main():
             if remove and not args.apply:
                 print("--applyを付けると削除します。")
         else:
-            if min(args.window_tokens, args.min_tokens, args.max_samples, args.min_voice_tokens,
+            if min(args.comma_chars, args.window_tokens, args.min_tokens, args.max_samples, args.min_voice_tokens,
                    args.match_tokens, args.repeats, args.repeat_chars, args.ambiguous_turns,
                    args.min_group) < 1 or args.candidate_tokens < 0 or \
                     args.clusters < 0 or args.permutations < 0:
@@ -1557,14 +1628,16 @@ def main():
                 raise ValueError("空のマスクは指定できません")
             if args.output and args.json_output and Path(args.output).resolve() == Path(args.json_output).resolve():
                 raise ValueError("MarkdownとJSONは別の出力先にしてください")
-            result = review([load_manifest(p) for p in args.manifests], args.window_tokens,
+            manifests = [extract_source(p, "歴史家" if Path(p).name == "epilogue.xml" else "孔明")
+                         if Path(p).suffix == ".xml" else load_manifest(p) for p in args.manifests]
+            result = review(manifests, args.window_tokens,
                             args.min_tokens, args.mask, args.clusters, args.max_samples,
                             min_voice_tokens=args.min_voice_tokens, match_tokens=args.match_tokens,
                             repeats=args.repeats, permutations=args.permutations, seed=args.seed,
                             focus=args.focus, expect=load_expectations(args.expect) if args.expect else None,
                             speakers=parse_speakers(args.speakers), repeat_chars=args.repeat_chars,
                             ambiguous_turns=args.ambiguous_turns, min_group=args.min_group,
-                            candidate_tokens=args.candidate_tokens)
+                            candidate_tokens=args.candidate_tokens, comma_chars=args.comma_chars)
             protected = args.manifests + [ROOT / s["source"] for s in result["sources"]]
             if args.expect:
                 protected.append(args.expect)
