@@ -17,7 +17,7 @@ BIBLIOGRAPHY = 'bibliography'
 BACK_MATTER = {
     'afterword': 'あとがき',
     BIBLIOGRAPHY: '参考文献',
-    'ai-use': '生成AIの利用について',
+    'ai-use': '生成的人工知能の利用について',
 }
 
 

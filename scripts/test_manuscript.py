@@ -100,13 +100,13 @@ class ManuscriptTest(unittest.TestCase):
         index = self.index.read_text(encoding='utf-8') + '## 終章\n- [終章](epilogue.xml)\n'
         (self.root / 'docs/ideas/README.md').write_text(index.replace('.xml', '.md'), encoding='utf-8')
         for stem, title in [('epilogue', '終章'), ('afterword', 'あとがき'),
-                            ('ai-use', '生成AIの利用について')]:
+                            ('ai-use', '生成的人工知能の利用について')]:
             (folder / f'{stem}.xml').write_text(SAMPLE.replace('第一章　遺命', title), encoding='utf-8')
         (folder / 'bibliography.xml').write_text(BIB, encoding='utf-8')
         index += '## 巻末\n'
         afterword = '- [あとがき](afterword.xml)\n'
         bibliography = '- [参考文献](bibliography.xml)\n'
-        ai_use = '- [生成AIの利用について](ai-use.xml)\n'
+        ai_use = '- [生成的人工知能の利用について](ai-use.xml)\n'
         self.index.write_text(index + afterword + ai_use + bibliography, encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'README'):
             ms.validate(self.root)
@@ -126,7 +126,7 @@ class ManuscriptTest(unittest.TestCase):
         bibliography_page = (out / 'bibliography.html').read_text(encoding='utf-8')
         self.assertNotIn('rel="next"', bibliography_page)
         ai_page = (out / 'ai-use.html').read_text(encoding='utf-8')
-        self.assertIn('<h1>生成AIの利用について</h1>', ai_page)
+        self.assertIn('<h1>生成的人工知能の利用について</h1>', ai_page)
 
     def test_bibliography_structure(self):
         with self.assertRaises(ValueError):

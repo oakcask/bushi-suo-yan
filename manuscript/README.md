@@ -34,4 +34,4 @@
 
 - [あとがき](afterword.xml)
 - [参考文献](bibliography.xml)
-- [生成AIの利用について](ai-use.xml)
+- [生成的人工知能の利用について](ai-use.xml)
