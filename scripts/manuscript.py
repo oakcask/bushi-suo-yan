@@ -114,18 +114,25 @@ def unwrap_speakers(node, number, labels):
         if span.tag != "span" or "data-speaker" not in span.attrib:
             node.append(span)
             continue
-        require(span.attrib.keys() <= {"data-speaker", "data-addressee"}
+        unquoted = span.get("class") == "unquoted"
+        require("class" not in span.attrib or unquoted, '話者ラベルの class は unquoted のみです')
+        require(span.attrib.keys() <= {"data-speaker", "data-addressee", "class"}
                 and all(v and not re.search(r"\s", v) for v in span.attrib.values()),
                 "話者・相手には空白のない名前を指定してください")
         if "data-addressee" in span.attrib:
             span.set("data-addressee", canonical_addressee(span.get("data-addressee")))
         ranges = unwrap_addressees(span)
         speech = plain(span)
-        require(speech.startswith("「") and speech.endswith("」") and speech[1:-1].strip(),
-                "話者は鉤括弧を含む一発話に指定してください")
+        if unquoted:
+            require(speech.strip() and speech == speech.strip() and not re.search("[「」『』]", speech),
+                    "地の文中の発話は鉤括弧を含めず、発話部分だけを囲んでください")
+        else:
+            require(speech.startswith("「") and speech.endswith("」") and speech[1:-1].strip(),
+                    "話者は鉤括弧を含む一発話に指定してください")
         prefix = plain(node)
         stack = []
-        boundaries = {1, len(speech) - 1}
+        margin = 0 if unquoted else 1
+        boundaries = {margin, len(speech) - margin}
         combined = prefix + speech
         for i, char in enumerate(combined):
             if i == len(prefix):
@@ -134,15 +141,15 @@ def unwrap_speakers(node, number, labels):
                 stack.append("」" if char == "「" else "』")
             elif char in "」』":
                 require(stack and stack.pop() == char, "鉤括弧の対応が不正です")
-            if i >= len(prefix) and len(stack) == 1 and char in SENTENCE_END:
+            if i >= len(prefix) and len(stack) == margin and char in SENTENCE_END:
                 boundaries.add(i - len(prefix) + 1)
-            if i >= len(prefix) and i < len(combined) - 1:
+            if not unquoted and i >= len(prefix) and i < len(combined) - 1:
                 require(stack, "話者の指定は一発話ずつ囲んでください")
         require(not stack, "発話の鉤括弧が閉じていません")
         require(all(a in boundaries and b in boundaries for a, b, _ in ranges),
                 "発話内の相手は文単位で指定してください")
         if labels is not None:
-            labels[number, len(prefix)] = dict(span.attrib, ranges=ranges)
+            labels[number, len(prefix)] = dict(span.attrib, ranges=ranges, length=len(speech))
 
         append_contents(node, span)
 

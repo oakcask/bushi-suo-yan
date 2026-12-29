@@ -65,7 +65,7 @@ def relative_source(path, root):
 
 
 def split_units(text, labels=None):
-    """Keep source spans exact. Outer quotes select kind; inner quotes stay in it."""
+    """Keep exact spans for outer quotes and explicitly marked unquoted speech."""
     units = []
     stack = []
     kind = "narration"
@@ -73,6 +73,7 @@ def split_units(text, labels=None):
     turn = 0
     label = None
     turn_start = None
+    unquoted_end = None
     start = None
     line = 1
     buffer = []
@@ -114,16 +115,24 @@ def split_units(text, labels=None):
             continue
         for j, char in enumerate(row):
             pos = cursor + j
-            if labels and (line, j) in labels:
-                if stack or char != "「":
-                    raise ValueError(f"{line}行目 話者は外側の発話に指定してください")
+            current = labels.get((line, j)) if labels else None
+            unquoted = current and current.get("class") == "unquoted"
+            if current and (stack or unquoted_end is not None or (not unquoted and char != "「")):
+                raise ValueError(f"{line}行目 話者は外側の発話に指定してください")
+            if unquoted:
+                flush()
+                kind = "dialogue"
+                turn += 1
+                turn_start = pos
+                label = current
+                unquoted_end = pos + current["length"]
             if char in OPEN:
                 if not stack:
                     flush()
                     kind = "dialogue" if char == "「" else "quotation"
                     turn += char == "「"
                     turn_start = pos
-                    label = labels.get((line, j)) if labels else None
+                    label = current
                 else:
                     if start is None:
                         start = pos
@@ -147,7 +156,11 @@ def split_units(text, labels=None):
                     start = pos
                 buffer.append(char)
                 # Do not split nested quoted titles or citations at punctuation.
-                if char in END and len(stack) <= 1:
+                if pos + 1 == unquoted_end:
+                    flush()
+                    kind = "narration"
+                    unquoted_end = None
+                elif char in END and len(stack) <= 1:
                     flush()
         cursor += len(row)
         line += 1

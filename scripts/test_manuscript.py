@@ -58,6 +58,42 @@ class ManuscriptTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, '本文の指定'):
                 validate_manifest(data, root)
 
+    def test_unquoted_speech_keeps_rendering_offsets_and_turns(self):
+        from voice_review import validate_manifest
+        phrase = '<ruby>先<rt>さき</rt></ruby>に<span class="footnote">注。</span><em>届けた</em>。読んだか'
+        row = ('彼は、<span class="unquoted" data-speaker="甲" data-addressee="乙">' + phrase
+               + '</span>、と訊くと、<span class="unquoted" data-speaker="乙">はい</span>と答えた。'
+               '<span data-speaker="甲">「よし」</span>「何だ」')
+        plain = '彼は、' + phrase + '、と訊くと、はいと答えた。「よし」「何だ」'
+        markup = f'<article lang="ja">\n  <h1>章</h1>\n  <p>{row}</p>\n</article>\n'
+        bare = markup.replace(row, plain)
+        self.assertEqual([ms.ET.tostring(b) for b in ms.preview_blocks(ms.parse(markup))],
+                         [ms.ET.tostring(b) for b in ms.preview_blocks(ms.parse(bare))])
+        self.path.write_text(markup, encoding='utf-8')
+        text = ms.review_text(self.path, bare)
+        self.assertEqual(ms.review_text(self.path, markup), text)
+        data = extract_source(self.path, '語り手', self.root)
+        validate_manifest(data, self.root)
+        units = data['units']
+        self.assertEqual([text[u['start']:u['end']] for u in units], [u['text'] for u in units])
+        self.assertEqual([(u['text'], u['voice'], u.get('addressee')) for u in units], [
+            ('彼は、', '語り手', None), ('先に届けた。', '甲', '乙'), ('読んだか', '甲', '乙'),
+            ('、と訊くと、', '語り手', None), ('はい', '乙', None), ('と答えた。', '語り手', None),
+            ('よし', '甲', None), ('何だ', None, None)])
+        self.assertEqual([u['turn'] for u in units if u['kind'] == 'dialogue'],
+                         ['t00001', 't00001', 't00002', 't00003', 't00004'])
+
+    def test_unquoted_adjacent_turns_and_change_of_addressee(self):
+        row = ('<span class="unquoted" data-speaker="甲" data-addressee="乙">待て。'
+               '<span data-addressee="丙">行け。</span></span>'
+               '<span class="unquoted" data-speaker="丙">はい</span>')
+        self.path.write_text(SAMPLE.replace('「はい」', row), encoding='utf-8')
+        units = extract_source(self.path, '孔明', self.root)['units']
+        self.assertEqual([(u['text'], u['addressee'], u['turn']) for u in units if u['kind'] == 'dialogue'],
+                         [('待て。', '乙', 't00001'), ('行け。', '丙', 't00001'), ('はい', None, 't00002')])
+        with self.assertRaisesRegex(ValueError, '文単位'):
+            ms.parse(SAMPLE.replace('「はい」', row.replace('待て。', '待て、')))
+
     def test_change_of_addressee_preserves_one_turn(self):
         row = ('<span data-speaker="趙雲">「<span data-addressee="軍吏">記せ。</span>'
                '<span data-addressee="潘恭"><ruby>甲<rt>よろい</rt></ruby>だ。待てるか</span>」</span>')
@@ -94,6 +130,11 @@ class ManuscriptTest(unittest.TestCase):
                     '<span data-speaker="甲" data-addressee="乙,">「はい」</span>',
                     '<span data-speaker="甲">「<span data-addressee="乙,,丙">はい</span>」</span>',
                     '<span data-speaker="甲">はい</span>',
+                    '<span class="unquoted" data-speaker="甲"></span>',
+                    '<span class="unquoted" data-speaker="甲">「はい」</span>',
+                    '<span class="unquoted" data-speaker="甲">『引用』</span>',
+                    '「<span class="unquoted" data-speaker="甲">はい</span>」',
+                    '<span class="other" data-speaker="甲">「はい」</span>',
                     '<span data-speaker="甲">「はい」「いいえ」</span>',
                     '<span data-speaker="甲" data-other="乙">「はい」</span>',
                     '「<span data-speaker="甲">「はい」</span>」',
