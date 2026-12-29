@@ -16,14 +16,13 @@ import re
 import shutil
 import statistics
 
-from manuscript import review_text
+from manuscript import SENTENCE_END as END, review_text
 
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKDIR = ".voice-review"
 SCHEMA = "voice-review/v1"
 EXPECT_SCHEMA = "voice-review-expect/v1"
-END = "。！？!?"
 OPEN = {"「": "」", "『": "』"}
 CHANNELS = ("style", "lexical", "role")
 CHANNEL_NAMES = {"style": "語形・構文", "lexical": "語彙", "role": "役割語"}
@@ -73,6 +72,7 @@ def split_units(text, labels=None):
     scene = 1
     turn = 0
     label = None
+    turn_start = None
     start = None
     line = 1
     buffer = []
@@ -95,6 +95,9 @@ def split_units(text, labels=None):
                     unit["voice"] = label["data-speaker"]
                     if "data-addressee" in label:
                         unit["addressee"] = label["data-addressee"]
+                    for left, right, name in label.get("ranges", ()):
+                        if left <= a - turn_start < right:
+                            unit["addressee"] = name
             units.append(unit)
         start, buffer = None, []
 
@@ -119,6 +122,7 @@ def split_units(text, labels=None):
                     flush()
                     kind = "dialogue" if char == "「" else "quotation"
                     turn += char == "「"
+                    turn_start = pos
                     label = labels.get((line, j)) if labels else None
                 else:
                     if start is None:

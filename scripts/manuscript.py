@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY_URL = "https://github.com/oakcask/bushi-suo-yan"
 PREVIEW_URL = "https://oakcask.github.io/bushi-suo-yan/"
+SENTENCE_END = "。！？!?"
 OPEN = '<article lang="ja">'
 BIBLIOGRAPHY = 'bibliography'
 BACK_MATTER = {
@@ -65,6 +66,37 @@ def check_inline(node, refs):
     require(not re.fullmatch(r"[＊*\s]+", text), "場面転換には hr を使います")
 
 
+def append_contents(node, span):
+    """Unwrap a span while retaining mixed text, inline markup and tail."""
+    def append_text(value):
+        if len(node):
+            node[-1].tail = (node[-1].tail or "") + (value or "")
+        else:
+            node.text = (node.text or "") + (value or "")
+
+    append_text(span.text)
+    node.extend(span)
+    append_text(span.tail)
+
+
+def unwrap_addressees(span):
+    ranges = []
+    children = list(span)
+    span[:] = []
+    for child in children:
+        if child.tag != "span" or "data-addressee" not in child.attrib:
+            span.append(child)
+            continue
+        name = child.get("data-addressee")
+        text = plain(child)
+        require(len(child.attrib) == 1 and name and not re.search(r"\s", name)
+                and text.strip(), "相手の指定には名前と発話の文が必要です")
+        start = len(plain(span))
+        ranges.append((start, start + len(text), name))
+        append_contents(span, child)
+    return ranges
+
+
 def unwrap_speakers(node, number, labels):
     """Flatten editorial spans before ordinary inline validation and rendering."""
     children = list(node)
@@ -76,11 +108,13 @@ def unwrap_speakers(node, number, labels):
         require(span.attrib.keys() <= {"data-speaker", "data-addressee"}
                 and all(v and not re.search(r"\s", v) for v in span.attrib.values()),
                 "話者・相手には空白のない名前を指定してください")
+        ranges = unwrap_addressees(span)
         speech = plain(span)
         require(speech.startswith("「") and speech.endswith("」") and speech[1:-1].strip(),
                 "話者は鉤括弧を含む一発話に指定してください")
         prefix = plain(node)
         stack = []
+        boundaries = {1, len(speech) - 1}
         combined = prefix + speech
         for i, char in enumerate(combined):
             if i == len(prefix):
@@ -89,21 +123,17 @@ def unwrap_speakers(node, number, labels):
                 stack.append("」" if char == "「" else "』")
             elif char in "」』":
                 require(stack and stack.pop() == char, "鉤括弧の対応が不正です")
+            if i >= len(prefix) and len(stack) == 1 and char in SENTENCE_END:
+                boundaries.add(i - len(prefix) + 1)
             if i >= len(prefix) and i < len(combined) - 1:
                 require(stack, "話者の指定は一発話ずつ囲んでください")
         require(not stack, "発話の鉤括弧が閉じていません")
+        require(all(a in boundaries and b in boundaries for a, b, _ in ranges),
+                "発話内の相手は文単位で指定してください")
         if labels is not None:
-            labels[number, len(prefix)] = dict(span.attrib)
+            labels[number, len(prefix)] = dict(span.attrib, ranges=ranges)
 
-        def append_text(value):
-            if len(node):
-                node[-1].tail = (node[-1].tail or "") + (value or "")
-            else:
-                node.text = (node.text or "") + (value or "")
-
-        append_text(span.text)
-        node.extend(span)
-        append_text(span.tail)
+        append_contents(node, span)
 
 
 def parse(text, title=None, *, labels=None):

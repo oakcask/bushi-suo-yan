@@ -58,6 +58,20 @@ class ManuscriptTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, '本文の指定'):
                 validate_manifest(data, root)
 
+    def test_change_of_addressee_preserves_one_turn(self):
+        row = ('<span data-speaker="趙雲">「<span data-addressee="軍吏">記せ。</span>'
+               '<span data-addressee="潘恭"><ruby>甲<rt>よろい</rt></ruby>だ。待てるか</span>」</span>')
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / 'chapter.xml'
+            path.write_text(SAMPLE.replace('「はい」', '前。' + row))
+            units = extract_source(path, '孔明', path.parent)['units']
+            dialogue = [u for u in units if u['kind'] == 'dialogue']
+            self.assertEqual({u['turn'] for u in dialogue}, {'t00001'})
+            self.assertEqual([(u['text'], u['addressee']) for u in dialogue],
+                             [('記せ。', '軍吏'), ('甲だ。', '潘恭'), ('待てるか', '潘恭')])
+        with self.assertRaisesRegex(ValueError, '文単位'):
+            ms.parse(SAMPLE.replace('「はい」', row.replace('記せ。', '記せ、')))
+
     def test_invalid_speaker_spans(self):
         for row in ('<span data-speaker="">「はい」</span>',
                     '<span data-speaker="甲">はい</span>',
