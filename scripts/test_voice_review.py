@@ -282,6 +282,27 @@ class VoiceReviewTests(unittest.TestCase):
         self.assertEqual(register['members'], {'吏': units[3]['tokens']})
         self.assertEqual(register['minor']['polite_rate'], 1)
 
+    def test_addressee_sets_in_markers_and_expectations(self):
+        units = [make_unit(i, 'dialogue', '孔明', '頼む。', turn=str(i // 2), tokens=2,
+                           addressee=a, features={'role': {'register|plain': 1}})
+                 for i, a in enumerate(['蔣琬,楊儀', '楊儀,蔣琬'] * 2 + ['楊儀,蔣琬,楊儀', '蔣琬'])]
+        table = {r['addressee']: (r['utterances'], r['sentences']) for r in vr.markers(units)}
+        self.assertEqual(table, {'楊儀,蔣琬': (3, 5), '蔣琬': (1, 1)})
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'voice.md').touch()
+            path = root / 'expect.json'
+            rules = {'蔣琬,楊儀': {'polite_min': 1}}
+            expect = {'schema': vr.EXPECT_SCHEMA,
+                      'voices': {'孔明': {'source': 'voice.md', 'by_addressee': rules}}}
+            path.write_text(json.dumps(expect), encoding='utf-8')
+            found = vr.check_expectations(units, units, vr.load_expectations(path, root))
+            self.assertEqual([(f['addressee'], f['value']) for f in found], [('楊儀,蔣琬', '0%（5文）')])
+            rules['楊儀,蔣琬'] = {'polite_min': 0}
+            path.write_text(json.dumps(expect), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, '重複'):
+                vr.load_expectations(path, root)
+
     def test_comma_blocks_keep_tail_in_density_and_separate_voices(self):
         units = [make_unit(0, 'narration', '孔明', '雨、雪。'),
                  make_unit(1, 'dialogue', '孔明', 'あ、'),

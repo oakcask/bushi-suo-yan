@@ -173,8 +173,8 @@
   <p>ふと、太子の声で、問われたような気がした。</p>
   <p>丞相は、いまのところを、どうお読みになりますか。</p>
   <p>器を置いた。</p>
-  <p><span data-speaker="孔明" data-addressee="宮中の吏">「もとの詔は、もう、出ましたか」</span></p>
-  <p><span data-speaker="宮中の吏" data-addressee="孔明">「今朝出ました」</span></p>
+  <p><span data-speaker="孔明" data-addressee="詔の取次">「もとの詔は、もう、出ましたか」</span></p>
+  <p><span data-speaker="詔の取次" data-addressee="孔明">「今朝出ました」</span></p>
   <hr />
   <p>四月。成都からの返書を、人に見せて、ここを、と指さすだけで用の足りる一行に、孔明は、なお爪でしるしをつけていた。</p>
   <p>もう、家へ帰って田に出ている者もあると、楊洪から言って来た。</p>

@@ -16,7 +16,7 @@ import re
 import shutil
 import statistics
 
-from manuscript import SENTENCE_END as END, review_text
+from manuscript import SENTENCE_END as END, canonical_addressee, review_text
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -324,10 +324,12 @@ def validate_manifest(data, root=ROOT):
         if not isinstance(unit.get("include"), bool):
             raise ValueError("includeはtrue/falseで指定してください")
         for key in ("voice", "addressee"):
-            if key in original and unit.get(key) != original[key]:
-                raise ValueError(f"{name}:{original['line']} {key}が本文の指定と異なります")
             if unit.get(key) is not None and (not isinstance(unit[key], str) or not unit[key].strip()):
                 raise ValueError(f"{key}は空でない文字列、またはnullにしてください")
+            if key == "addressee" and key in unit:
+                unit[key] = canonical_addressee(unit[key])
+            if key in original and unit.get(key) != original[key]:
+                raise ValueError(f"{name}:{original['line']} {key}が本文の指定と異なります")
         if not isinstance(unit.get("scene"), str) or not unit["scene"].strip():
             raise ValueError("sceneは空でない文字列にしてください")
         unit["source"] = name
@@ -373,7 +375,7 @@ def apply_label(data, lines=None, kind="all", voice=UNSET, include=None, scene=N
         if scene is not None:
             unit["scene"] = scene
         if addressee is not UNSET and unit["kind"] == "dialogue":
-            unit["addressee"] = addressee
+            unit["addressee"] = canonical_addressee(addressee)
         changed += before != tuple(unit.get(k) for k in ("voice", "include", "scene", "addressee"))
     return changed
 
@@ -878,7 +880,7 @@ def markers(units):
     for u in units:
         if u["kind"] != "dialogue":
             continue
-        key = (u.get("original_voice") or u["voice"], u["source"], u.get("addressee"))
+        key = (u.get("original_voice") or u["voice"], u["source"], canonical_addressee(u.get("addressee")))
         row = table.setdefault(key, {"turns": set(), "sentences": 0, "tokens": 0, "polite": 0, "plain": 0,
                                      "self": Counter(), "address": Counter(), "ending": Counter(),
                                      "interjection": Counter(), "honorific": Counter()})
@@ -928,8 +930,17 @@ def load_expectations(path, root=ROOT):
             reference = value.get("source")
             if not isinstance(reference, str) or not (root / reference.split("#", 1)[0]).is_file():
                 raise ValueError(f"{name}.sourceに根拠の口調資料（リポジトリ内のパス）を指定してください")
-            for addressee, sub in value.get("by_addressee", {}).items():
-                rule(sub, f"{name}.by_addressee.{addressee}", True)
+            if "by_addressee" in value:
+                groups = {}
+                if not isinstance(value["by_addressee"], dict):
+                    raise ValueError(f"{name}.by_addresseeはオブジェクトにしてください")
+                for addressee, sub in value["by_addressee"].items():
+                    group = canonical_addressee(addressee)
+                    if group in groups:
+                        raise ValueError(f"{name}.by_addresseeで同じ相手が重複しています: {group}")
+                    rule(sub, f"{name}.by_addressee.{addressee}", True)
+                    groups[group] = sub
+                value["by_addressee"] = groups
 
     voices = data.get("voices", {})
     if not isinstance(voices, dict):
@@ -962,10 +973,11 @@ def check_expectations(units, shaped, expect):
         if u["kind"] != "dialogue":
             continue
         voice = u.get("original_voice") or u["voice"]
-        rule = rule_for(expect, voice, u.get("addressee"))
+        addressee = canonical_addressee(u.get("addressee"))
+        rule = rule_for(expect, voice, addressee)
         if not rule:
             continue
-        place = {"voice": voice, "source": u["source"], "line": u["line"], "addressee": u.get("addressee")}
+        place = {"voice": voice, "source": u["source"], "line": u["line"], "addressee": addressee}
         role = u["features"]["role"]
         for family, label in (("self", "自称"), ("address", "対称")):
             if family in rule:
@@ -977,7 +989,7 @@ def check_expectations(units, shaped, expect):
             if word in u["text"]:
                 found.append({**place, "check": "避ける語", "value": word, "text": u["text"]})
         if "polite_min" in rule or "polite_max" in rule:
-            entry = polite[(voice, u["source"], u.get("addressee"))]
+            entry = polite[(voice, u["source"], addressee)]
             entry[0] += role.get("register|polite", 0)
             entry[1] += role.get("register|polite", 0) + role.get("register|plain", 0)
             entry[2] = entry[2] or rule
@@ -992,7 +1004,8 @@ def check_expectations(units, shaped, expect):
         for word in expect.get("avoid_all", []):
             if word in u["text"]:
                 found.append({"voice": u.get("voice"), "source": u["source"], "line": u["line"],
-                              "addressee": u.get("addressee"), "check": "全体で避ける語", "value": word,
+                              "addressee": canonical_addressee(u.get("addressee")),
+                              "check": "全体で避ける語", "value": word,
                               "text": u["text"]})
     return sorted(found, key=lambda f: (f["source"], f["line"] or 0, f["check"]))
 

@@ -72,8 +72,27 @@ class ManuscriptTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '文単位'):
             ms.parse(SAMPLE.replace('「はい」', row.replace('記せ。', '記せ、')))
 
+    def test_simultaneous_addressees_match_by_membership(self):
+        from voice_review import validate_manifest
+        row = ('<span data-speaker="孔明" data-addressee="蔣琬,楊儀">「二人とも。'
+               '<span data-addressee="蔣琬">こちらへ。</span>'
+               '<span data-addressee="楊儀,蔣琬,楊儀">頼みます</span>」</span>')
+        self.path.write_text(SAMPLE.replace('「はい」', row), encoding='utf-8')
+        data = extract_source(self.path, '孔明', self.root)
+        dialogue = [u for u in data['units'] if u['kind'] == 'dialogue']
+        self.assertEqual([u['addressee'] for u in dialogue], ['楊儀,蔣琬', '蔣琬', '楊儀,蔣琬'])
+        self.assertEqual(len({u['turn'] for u in dialogue}), 1)
+        dialogue[0]['addressee'] = '蔣琬,楊儀'
+        validate_manifest(data, self.root)
+        self.assertEqual(dialogue[0]['addressee'], '楊儀,蔣琬')
+        dialogue[0]['addressee'] = '楊儀'
+        with self.assertRaisesRegex(ValueError, '本文の指定'):
+            validate_manifest(data, self.root)
+
     def test_invalid_speaker_spans(self):
         for row in ('<span data-speaker="">「はい」</span>',
+                    '<span data-speaker="甲" data-addressee="乙,">「はい」</span>',
+                    '<span data-speaker="甲">「<span data-addressee="乙,,丙">はい</span>」</span>',
                     '<span data-speaker="甲">はい</span>',
                     '<span data-speaker="甲">「はい」「いいえ」</span>',
                     '<span data-speaker="甲" data-other="乙">「はい」</span>',

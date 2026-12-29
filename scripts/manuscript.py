@@ -79,6 +79,15 @@ def append_contents(node, span):
     append_text(span.tail)
 
 
+def canonical_addressee(value):
+    """Represent simultaneous listeners as one unordered set."""
+    if value is None:
+        return None
+    names = {name.strip() for name in value.split(",")}
+    require("" not in names, "addressee に空の名前は指定できません")
+    return ",".join(sorted(names))
+
+
 def unwrap_addressees(span):
     ranges = []
     children = list(span)
@@ -92,7 +101,7 @@ def unwrap_addressees(span):
         require(len(child.attrib) == 1 and name and not re.search(r"\s", name)
                 and text.strip(), "相手の指定には名前と発話の文が必要です")
         start = len(plain(span))
-        ranges.append((start, start + len(text), name))
+        ranges.append((start, start + len(text), canonical_addressee(name)))
         append_contents(span, child)
     return ranges
 
@@ -108,6 +117,8 @@ def unwrap_speakers(node, number, labels):
         require(span.attrib.keys() <= {"data-speaker", "data-addressee"}
                 and all(v and not re.search(r"\s", v) for v in span.attrib.values()),
                 "話者・相手には空白のない名前を指定してください")
+        if "data-addressee" in span.attrib:
+            span.set("data-addressee", canonical_addressee(span.get("data-addressee")))
         ranges = unwrap_addressees(span)
         speech = plain(span)
         require(speech.startswith("「") and speech.endswith("」") and speech[1:-1].strip(),

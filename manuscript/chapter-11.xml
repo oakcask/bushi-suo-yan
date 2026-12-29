@@ -249,7 +249,7 @@
   <p><span data-speaker="孔明" data-addressee="隣の父親">「どっちから笑ったのでしょうね」</span></p>
   <p><span data-speaker="隣の父親" data-addressee="孔明">「そりゃあ」</span></p>
   <p>むこうが、鋤の先へついた土をまじまじ見る。こっちも、上を向いて考えたが、どうも、両方いっしょのような気がする。</p>
-  <p><span data-speaker="隣の子" data-addressee="隣の父親,孔明">「おおい。あったよ。いっぱい、あったよう」</span>と、子供が戻って来た。</p>
+  <p><span data-speaker="隣の子" data-addressee="孔明,隣の父親">「おおい。あったよ。いっぱい、あったよう」</span>と、子供が戻って来た。</p>
   <p><span data-speaker="隣の父親" data-addressee="隣の子">「どうだ。どこから、出ている」</span></p>
   <p><span data-speaker="隣の子" data-addressee="隣の父親">「ここんとこ。ほら、黒いのと、小っちゃいのと、三つ。これ、みんな、まだ、鼻のとこしか、出してなかったんだよ」</span></p>
   <p><span data-speaker="隣の父親" data-addressee="隣の子">「よしよし。水はどうだ」</span></p>
