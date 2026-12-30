@@ -4,7 +4,12 @@ import unittest
 from unittest.mock import patch
 
 from ruby_corpus import Evidence
+from ruby_joyo import outside
 from ruby_review import JOYO, load_entries, main, matcher, recommend, review
+
+
+def chapter(body):
+    return f'<article lang="ja">\n  <h1>第一章　仮</h1>\n  <p>{body}</p>\n</article>\n'
 
 
 class RubyReviewTest(unittest.TestCase):
@@ -82,8 +87,7 @@ class RubyReviewTest(unittest.TestCase):
         ev.add("あまあし")
         table = {"雨脚": {("甲", "一"): ev}}
         with (patch("sys.argv", ["ruby_review.py", "sample.xml"]),
-              patch("pathlib.Path.read_text", return_value=""),
-              patch("ruby_review.review_text", return_value="雨脚。水。雨脚。鄭。"),
+              patch("pathlib.Path.read_text", return_value=chapter("雨脚。水。雨脚。鄭。")),
               patch("ruby_review.load_entries", return_value={}),
               patch("ruby_review.read_table", return_value={}),
               patch("ruby_review.unregistered_table", return_value=table),
@@ -92,6 +96,64 @@ class RubyReviewTest(unittest.TestCase):
         rows = csv.DictReader(io.StringIO(output.getvalue()), delimiter="\t")
         self.assertEqual([(r["表記"], r["単語帳の読み"], r["推奨判定"]) for r in rows],
                          [("雨脚", "", "原則付与"), ("鄭", "", "付与を優先検討")])
+
+    def hyogai(self, body, *options):
+        with (patch("sys.argv", ["ruby_review.py", "--hyogai", "sample.xml", *options]),
+              patch("pathlib.Path.read_text", return_value=chapter(body)),
+              patch("ruby_review.load_entries", return_value=self.entries),
+              patch("ruby_review.read_table", return_value={}),
+              patch("ruby_review.unregistered_table", return_value={}),
+              patch("sys.stdout", new_callable=io.StringIO) as output):
+            main()
+        return list(csv.DictReader(io.StringIO(output.getvalue()), delimiter="\t"))
+
+    def test_joyo_readings_and_appendix(self):
+        for base, rt in [("事", "こと"), ("事", "ジ"), ("如", "にょ"), ("今朝", "けさ"),
+                         ("明日", "あす"), ("一人", "ひとり"), ("手紙", "てがみ"), ("魚河岸", "うおがし"),
+                         ("学校", "がっこう"), ("時々", "ときどき"), ("読", "よ"),
+                         ("剥", "は"), ("全", "まっと"), ("鄭", "てい")]:
+            self.assertFalse(outside(base, rt), (base, rt))
+        for base, rt in [("事", "つか"), ("如", "ごと"), ("報", "しら"), ("明日", "あした"),
+                         ("御", "お"), ("為", "な"), ("降", "くだ"), ("口説", "くど")]:
+            self.assertTrue(outside(base, rt), (base, rt))
+
+    def test_hyogai_first_per_reading_and_chapter(self):
+        body = "事に従い、これに事うること父の如くせよ。事えて、事える。"
+        rows = self.hyogai(body, "second.xml")
+        self.assertEqual([(r["位置"], r["単語帳の読み"], r["推奨判定"]) for r in rows],
+                         [(f"{p}.xml:3:{i}", rt, "原則付与") for p in ("sample", "second")
+                          for i, rt in [(9, "事《つか》"), (16, "如《ごと》")]])
+        self.assertEqual(recommend("事うる", "初出", "word", 0, "読み照合", hyogai=True), "原則付与")
+
+    def test_hyogai_existing_ruby_and_later_marker(self):
+        body = ('<span class="footnote">事うる。</span><em>今</em><br />'
+                '<span data-speaker="孔明">「<ruby>事<rt>つか</rt></ruby>えて、事うる」</span>')
+        self.assertEqual(self.hyogai(body), [])
+        rows = self.hyogai(body, "--all", "--word", "事")
+        self.assertEqual([(r["位置"], r["本文ルビ"], r["表外読み"]) for r in rows],
+                         [("sample.xml:3:4", "事《つか》", "付与済み"), ("sample.xml:3:8", "", "再出")])
+        rows = self.hyogai("為すなかれ。<ruby>為<rt>な</rt></ruby>さずんば。")
+        self.assertEqual([r["表記"] for r in rows], ["為す"])
+
+    def test_hyogai_keeps_unresolved_context_and_respects_exclusions(self):
+        self.entries["報せ"]["status"] = "pending"
+        self.entries["仮名"] = dict(status="documented", category="word", segments=[dict(text="仮名")])
+        rows = self.hyogai("雨が降った。敵に降った。孔明。成都。軍司馬。仮名。報せ。預ける。")
+        self.assertEqual([(r["表記"], r["表外読み"], r["推奨判定"]) for r in rows],
+                         [("降っ", "要文脈", "保留")]*2)
+
+    def test_hyogai_new_reading_and_partial_ruby(self):
+        self.entries["父さん"] = dict(status="documented", category="word", segments=[
+            dict(text="父", reading="とう"), dict(text="さん")])
+        self.assertEqual(self.hyogai("父さん。<ruby>父<rt>とう</rt></ruby>さん。", "--all"), [])
+        self.entries["海と空"] = dict(status="documented", category="word", segments=[
+            dict(text="海", reading="うみ"), dict(text="と"), dict(text="空", reading="うつろ")])
+        rows = self.hyogai("<ruby>海<rt>うみ</rt></ruby>と空。")
+        self.assertEqual([(r["表記"], r["表外読み"]) for r in rows], [("海と空", "初出")])
+
+    def test_hyogai_incompatible_with_variants(self):
+        with patch("sys.stderr", new_callable=io.StringIO), self.assertRaises(SystemExit):
+            self.hyogai("事うる。", "--variants")
 
     def test_ambiguous(self):
         rows = self.rows("案の上。文の案。甲を。甲未支給。蕭定公。蕭定。")

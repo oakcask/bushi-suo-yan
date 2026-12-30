@@ -10628,11 +10628,11 @@
       "category": "word",
       "status": "documented",
       "references": [],
-      "note": "",
+      "note": "「つか」は「事うる」「事え」「事える」で照合する。",
       "segments": [
         {
           "text": "事",
-          "reading": "つか"
+          "reading": "こと"
         }
       ]
     },
@@ -27472,14 +27472,12 @@
       "surface": "如何",
       "category": "word",
       "status": "documented",
-      "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
-      ],
-      "note": "",
+      "references": [],
+      "note": "問い掛けの「いかが」。「いか」「いかん」などと区別する。",
       "segments": [
         {
           "text": "如何",
-          "reading": "いか"
+          "reading": "いかが"
         }
       ]
     },
@@ -34356,14 +34354,12 @@
       "surface": "従い",
       "category": "word",
       "status": "documented",
-      "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
-      ],
-      "note": "",
+      "references": [],
+      "note": "「従いて来た」の「つ」は「従いて」で照合する。",
       "segments": [
         {
           "text": "従",
-          "reading": "つ"
+          "reading": "したが"
         },
         {
           "text": "い"
@@ -75843,14 +75839,12 @@
       "surface": "除ける",
       "category": "word",
       "status": "documented",
-      "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
-      ],
-      "note": "",
+      "references": [],
+      "note": "物をどかす意。「のぞける」「よける」と区別する。",
       "segments": [
         {
           "text": "除",
-          "reading": "のぞ"
+          "reading": "の"
         },
         {
           "text": "ける"
@@ -77389,13 +77383,13 @@
       "category": "word",
       "status": "documented",
       "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
+        "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html"
       ],
       "note": "",
       "segments": [
         {
           "text": "預",
-          "reading": "あづ"
+          "reading": "あず"
         },
         {
           "text": "け"
@@ -77407,13 +77401,13 @@
       "category": "word",
       "status": "documented",
       "references": [
-        "https://pypi.org/project/Janome/0.6.0/"
+        "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html"
       ],
       "note": "",
       "segments": [
         {
           "text": "預",
-          "reading": "あづ"
+          "reading": "あず"
         },
         {
           "text": "ける"
@@ -79926,6 +79920,265 @@
         },
         {
           "text": "に"
+        }
+      ]
+    },
+    {
+      "surface": "事うる",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "「事之如父」の書き下し。名詞の「事」と区別する。",
+      "segments": [
+        {
+          "text": "事",
+          "reading": "つか"
+        },
+        {
+          "text": "うる"
+        }
+      ]
+    },
+    {
+      "surface": "従いて",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "後について行く意。",
+      "segments": [
+        {
+          "text": "従",
+          "reading": "つ"
+        },
+        {
+          "text": "いて"
+        }
+      ]
+    },
+    {
+      "surface": "固より",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "初めから、の意。",
+      "segments": [
+        {
+          "text": "固",
+          "reading": "もと"
+        },
+        {
+          "text": "より"
+        }
+      ]
+    },
+    {
+      "surface": "急いた",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "「気の急いた」など。急いだ（いそいだ）と区別する。",
+      "segments": [
+        {
+          "text": "急",
+          "reading": "せ"
+        },
+        {
+          "text": "いた"
+        }
+      ]
+    },
+    {
+      "surface": "陥ち",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "城が落ちる意。",
+      "segments": [
+        {
+          "text": "陥",
+          "reading": "お"
+        },
+        {
+          "text": "ち"
+        }
+      ]
+    },
+    {
+      "surface": "旨そう",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "食べ物の味をいう。",
+      "segments": [
+        {
+          "text": "旨",
+          "reading": "うま"
+        },
+        {
+          "text": "そう"
+        }
+      ]
+    },
+    {
+      "surface": "お出で",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "来訪などの敬語。",
+      "segments": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "出",
+          "reading": "い"
+        },
+        {
+          "text": "で"
+        }
+      ]
+    },
+    {
+      "surface": "お側",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "人のすぐ近く。",
+      "segments": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "側",
+          "reading": "そば"
+        }
+      ]
+    },
+    {
+      "surface": "お暇",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "退出する意。空き時間なら「ひま」。",
+      "segments": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "暇",
+          "reading": "いとま"
+        }
+      ]
+    },
+    {
+      "surface": "発ち",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "出発する意。",
+      "segments": [
+        {
+          "text": "発",
+          "reading": "た"
+        },
+        {
+          "text": "ち"
+        }
+      ]
+    },
+    {
+      "surface": "御立ち",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "出立の敬語。",
+      "segments": [
+        {
+          "text": "御",
+          "reading": "お"
+        },
+        {
+          "text": "立ち"
+        }
+      ]
+    },
+    {
+      "surface": "抑も",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "送り仮名を含めて「そもそも」。",
+      "segments": [
+        {
+          "text": "抑",
+          "reading": "そもそ"
+        },
+        {
+          "text": "も"
+        }
+      ]
+    },
+    {
+      "surface": "仰います",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "発言の敬語。空を仰いだ場合と区別する。",
+      "segments": [
+        {
+          "text": "仰",
+          "reading": "おっしゃ"
+        },
+        {
+          "text": "います"
+        }
+      ]
+    },
+    {
+      "surface": "退がっ",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "「しりぞく」と送り仮名で区別する。",
+      "segments": [
+        {
+          "text": "退",
+          "reading": "さ"
+        },
+        {
+          "text": "がっ"
+        }
+      ]
+    },
+    {
+      "surface": "終い",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "物事の終わり。",
+      "segments": [
+        {
+          "text": "終",
+          "reading": "しま"
+        },
+        {
+          "text": "い"
+        }
+      ]
+    },
+    {
+      "surface": "敢て",
+      "category": "word",
+      "status": "documented",
+      "references": [],
+      "note": "「敢えて」と同じ読み。",
+      "segments": [
+        {
+          "text": "敢",
+          "reading": "あえ"
+        },
+        {
+          "text": "て"
         }
       ]
     }
