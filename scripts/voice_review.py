@@ -33,7 +33,7 @@ UNSET = object()
 # Observation lexicons: they record which forms a line uses. Character targets are
 # never defined here; they come from an expectations file written from docs/voices.
 SELF = {"私", "わたし", "わたくし", "わし", "おれ", "俺", "ぼく", "僕", "拙者", "それがし", "臣",
-        "朕", "孤", "余", "予", "われ", "われら", "われわれ", "私ども", "手前", "小生", "あたし", "おいら"}
+        "朕", "孤", "余", "予", "われ", "われら", "われわれ", "私ども", "手前", "小生", "あたし", "おいら", "あっし"}
 ADDRESS = {"君", "あなた", "あんた", "おまえ", "お前", "貴殿", "貴公", "そち", "そなた", "汝", "おぬし",
            "御辺", "ご辺", "先生", "丞相", "将軍", "陛下", "殿下", "わが君", "主公", "若様", "旦那様",
            "叔父上", "兄上", "父上", "家兄", "足下", "閣下", "殿"}
@@ -43,6 +43,24 @@ HONORIFIC = {"おっしゃる", "仰る", "仰せ", "申す", "申し上げる",
 INTERJECTION = {"はあ", "ええ", "うむ", "おい", "なに", "いや", "はい", "さあ", "ほう", "おや", "なあ",
                 "ねえ", "ああ", "うん", "さよう", "いいえ", "なるほど", "こら", "まあ", "いえ"}
 POLITE = {"です", "ます", "ござる"}
+# (surface, lemma) -> audible form. Keep this independent of politeness and
+# speaker identity. A shared lemma can hide distinctions such as 下すっ/下さっ.
+VARIANTS = {
+    ("下すっ", "下さる"): "くだすっ", ("くだすっ", "くださる"): "くだすっ",
+    ("なすっ", "なさる"): "なすっ", ("なせえ", "なさる"): "なせえ",
+    ("おくんなさい", "くださる"): "おくんなさい",
+    ("ねえ", "ない"): "ねえ（否定）", ("なけりゃ", "ない"): "なけりゃ",
+    ("なきゃ", "ない"): "なきゃ", ("にゃ", "にゃ"): "にゃ",
+    ("ここん", "ここの"): "ここん", ("そりゃ", "そりゃ"): "そりゃ",
+    ("そりゃあ", "そりゃあ"): "そりゃ", ("こりゃ", "こりゃ"): "こりゃ",
+    ("ありゃ", "ありゃ"): "ありゃ", ("ありゃ", "ある"): "ありゃ（ある）",
+    ("てる", "てる"): "てる", ("てりゃ", "てる"): "てりゃ",
+    ("ちゃ", "ちゃ"): "ちゃ", ("小っちゃい", "小さい"): "ちっちゃい",
+    ("ちっちゃい", "ちっちゃい"): "ちっちゃい", ("やし", "やし"): "やし（否定）",
+    ("まする", "ます"): "まする", ("なんだ", "ぬ"): "ませなんだ",
+    ("なん", "ぬ"): "なんだろう（否定）",
+}
+VARIANT_NAMES = set(VARIANTS.values()) | {"ちまう", "ちゃう", "しゅう", "仮定の縮約"}
 PUNCT = "、。，．！？!?…‥・「」『』（）()—―〜～ 　"
 KUNDOKU = re.compile(r"たま[えいうわ]|べし|べからず|ゆえん|ごとし|もって|すなわち|則ち|ずして|んや|"
                      r"せしむ|いわく|曰く|なり(?=[。、]|$)|而|乃|矣|也|焉")
@@ -410,7 +428,7 @@ CONTEXTUAL_FORMS = (
     (re.compile(r"よう(?=ござ|芽が出)"), "よい", "形容詞:自立", "形容詞・アウオ段:連用ゴザイ接続"),
     (re.compile(r"(?:て|で|、)(おくれ)(?=[、。よ]|$)"), "くれる", "動詞:非自立", "一段:命令ｅ"),
     (re.compile(r"(?<=ました)や(?=な[。！？]?$)"), "や", "助詞:終助詞", "*:*"),
-    (re.compile(r"(?<=足り)やし(?=ませ)"), "やし", "助詞:係助詞", "*:*"),
+    (re.compile(r"(?<=[て来り])やし(?=ません|ない)"), "やし", "助詞:係助詞", "*:*"),
     (re.compile(r"(?<=おいで)よう(?=[。！？]?$)"), "よ", "助詞:終助詞", "*:*"),
     (re.compile(r"(?<=お)運び(?=下すっ)"), "運ぶ", "動詞:自立", "五段・バ行:連用形"),
     (re.compile(r"(?<=お)きき(?=下すっ)"), "きく", "動詞:自立", "五段・カ行イ音便:連用形"),
@@ -493,6 +511,29 @@ def sentence_ending(grammatical):
     return "/".join(reversed(tail))
 
 
+def speech_variant(tokens, i):
+    """Use token boundaries and grammar to disambiguate colloquial spellings."""
+    t = tokens[i]
+    surface, base = t["surface"], t["base"]
+    if t["detail"] == "動詞:非自立" and base in {"ちまう", "ちゃう"}:
+        return base
+    if t["pos"] == "形容詞" and surface.endswith("しゅう") and base.endswith("しい"):
+        return "しゅう"
+    if surface == "ねえ" and t["pos"] != "助動詞":
+        return None
+    if surface == "にゃ" and (not i or tokens[i - 1]["pos"] not in {"名詞", "動詞", "助動詞"}):
+        return None
+    if surface == "ちゃ" and t["pos"] != "助詞":
+        return None
+    if surface == "てる" and t["detail"] != "動詞:非自立":
+        return None
+    if (surface, base) in VARIANTS:
+        return VARIANTS[surface, base]
+    if "仮定縮約" in t["inflection"] or t["inflection"].endswith(":口語仮定形"):
+        return "仮定の縮約"
+    return None
+
+
 def role_features(tokens):
     role = Counter()
     grammatical = [t for t in tokens if t["pos"] != "記号"]
@@ -505,6 +546,9 @@ def role_features(tokens):
             role["address|" + t["surface"]] += 1
         if t["base"] in HONORIFIC:
             role["honorific|" + t["base"]] += 1
+        variant = speech_variant(tokens, i)
+        if variant:
+            role["variant|" + variant] += 1
         # A listed word counts as an interjection only when it opens the line and stands alone.
         standalone = i == 0 and (len(tokens) == 1 or tokens[1]["pos"] == "記号")
         if t["pos"] == "感動詞" or (standalone and t["surface"] in INTERJECTION):
@@ -955,7 +999,7 @@ def markers(units):
         key = (u.get("original_voice") or u["voice"], u["source"], canonical_addressee(u.get("addressee")))
         row = table.setdefault(key, {"turns": set(), "sentences": 0, "tokens": 0, "polite": 0, "plain": 0,
                                      "self": Counter(), "address": Counter(), "ending": Counter(),
-                                     "interjection": Counter(), "honorific": Counter()})
+                                     "interjection": Counter(), "honorific": Counter(), "variant": Counter()})
         row["turns"].add(turn_key(u))
         row["sentences"] += 1
         row["tokens"] += u["tokens"]
@@ -971,8 +1015,29 @@ def markers(units):
         result.append({"voice": voice, "source": source, "addressee": addressee,
                        "utterances": len(row["turns"]), "sentences": row["sentences"], "tokens": row["tokens"],
                        "polite_rate": row["polite"] / registered if registered else None,
-                       **{f: row[f].most_common() for f in ("self", "address", "ending", "interjection", "honorific")}})
+                       **{f: row[f].most_common() for f in ("self", "address", "ending", "interjection",
+                                                            "honorific", "variant")}})
     return sorted(result, key=lambda r: (r["voice"], r["source"], r["addressee"] or ""))
+
+
+def variant_examples(shaped):
+    """Retain short, unlabelled and minor voices, without pooling them."""
+    totals = Counter()
+    hits = defaultdict(list)
+    for u in shaped:
+        group = (u["kind"], u["voice"], u["source"], canonical_addressee(u.get("addressee")))
+        totals[group] += 1
+        for key, count in u["features"]["role"].items():
+            if key.startswith("variant|"):
+                hits[(key.split("|", 1)[1], group)].append(
+                    {"line": u["line"], "text": u["text"], "count": count})
+    rows = []
+    for (variant, group), examples in hits.items():
+        kind, voice, source, addressee = group
+        rows.append({"variant": variant, "kind": kind, "voice": voice, "source": source,
+                     "addressee": addressee, "sentences": totals[group], "examples": examples})
+    return sorted(rows, key=lambda r: (r["variant"], r["kind"] != "narration", r["voice"] or "",
+                                       r["source"], r["addressee"] or ""))
 
 
 def load_expectations(path, root=ROOT):
@@ -987,14 +1052,17 @@ def load_expectations(path, root=ROOT):
     def rule(value, name, nested):
         if not isinstance(value, dict):
             raise ValueError(f"{name}はオブジェクトにしてください")
-        allowed = {"self", "address", "avoid", "polite_min", "polite_max"} | (
+        allowed = {"self", "address", "avoid", "avoid_variants", "polite_min", "polite_max"} | (
             set() if nested else {"source", "by_addressee"})
         unknown = set(value) - allowed
         if unknown:
             raise ValueError(f"{name}: 未対応の項目 {sorted(unknown)}")
-        for key in ("self", "address", "avoid"):
+        for key in ("self", "address", "avoid", "avoid_variants"):
             if key in value:
                 words(value[key], f"{name}.{key}")
+        unknown_variants = set(value.get("avoid_variants", [])) - VARIANT_NAMES
+        if unknown_variants:
+            raise ValueError(f"{name}.avoid_variants: 未対応の語形 {sorted(unknown_variants)}")
         for key in ("polite_min", "polite_max"):
             if key in value and (not isinstance(value[key], (int, float)) or not 0 <= value[key] <= 1):
                 raise ValueError(f"{name}.{key}は0から1の数にしてください")
@@ -1060,6 +1128,9 @@ def check_expectations(units, shaped, expect):
         for word in rule.get("avoid", []):
             if word in u["text"]:
                 found.append({**place, "check": "避ける語", "value": word, "text": u["text"]})
+        for variant in rule.get("avoid_variants", []):
+            if "variant|" + variant in role:
+                found.append({**place, "check": "避ける語形", "value": variant, "text": u["text"]})
         if "polite_min" in rule or "polite_max" in rule:
             entry = polite[(voice, u["source"], addressee)]
             entry[0] += role.get("register|polite", 0)
@@ -1315,7 +1386,7 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
     return {"schema": SCHEMA, "analyzer": {"name": "Janome", "version": version("Janome"),
             "dictionary": f"bundled IPADIC + {USER_DICTIONARY.name}",
             "dictionary_sha256": hashlib.sha256(USER_DICTIONARY.read_bytes()).hexdigest(),
-            "features": "tfidf-family-l2/v3"},
+            "features": "tfidf-family-l2/v4"},
             "settings": {"window_tokens": window_tokens, "min_tokens": min_tokens, "masks": list(masks),
                          "clusters": clusters, "min_voice_tokens": min_voice_tokens,
                          "match_tokens": match_tokens, "repeats": repeats, "permutations": permutations,
@@ -1331,6 +1402,7 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
             "identifiability": {c: identifiability(windows, c, permutations, seed) for c in CHANNELS},
             "matched": matched_distances(pooled, focus_profile, match_tokens, repeats, seed),
             "markers": markers(units),
+            "variants": variant_examples(shaped),
             "expectations": check_expectations(units, shaped, expect) if expect else None,
             "minor_voices": minor_register(units, minor),
             "commas": [chapter_commas(m, comma_chars) for m in manifests],
@@ -1433,6 +1505,29 @@ def markdown(report, limit=40):
             lines.append(f"| {row['voice']} | {short(row['source'])} | {row['addressee'] or '-'} | {row['utterances']} | "
                          f"{rate(row['polite_rate'])} | {top(row['self'], 3)} | {top(row['address'], 3)} | "
                          f"{top(row['ending'], 4)} | {top(row['interjection'], 2)} |")
+    lines.extend(["", "### 訛り・縮約と敬語の言い回し", "",
+                  "同じ語形を地の文と会話で見比べます。該当文数の分母はその章・声・相手の文数です。"
+                  "身分や土地柄、相手との親しさ、引用や物真似の有無を本文で確かめます。", ""])
+    by_variant = defaultdict(list)
+    for row in report["variants"]:
+        by_variant[row["variant"]].append(row)
+    if not by_variant:
+        lines.append("登録した語形の該当例なし。")
+    for variant, rows in by_variant.items():
+        counts = Counter()
+        for row in rows:
+            counts[row["kind"]] += len(row["examples"])
+        lines.extend([f"#### {variant}（地の文{counts['narration']}文・会話{counts['dialogue']}文）", ""])
+        for row in rows:
+            voice = row["voice"] or "未ラベル"
+            who = f"地の文・{voice}" if row["kind"] == "narration" else f"会話・{voice}→{row['addressee'] or '未指定'}"
+            examples = row["examples"]
+            lines.append(f"- [{who}] {short(row['source'])} （{len(examples)}/{row['sentences']}文）")
+            for example in examples[:limit]:
+                lines.append(f"  - {row['source']}:{example['line']} {example['text']}")
+            if len(examples) > limit:
+                lines.append(f"  - ほか{len(examples) - limit}文はJSONを参照")
+        lines.append("")
     if report["expectations"] is not None:
         found = report["expectations"]
         lines.extend(["", f"### 口調の期待値との照合: {len(found)}件", "",

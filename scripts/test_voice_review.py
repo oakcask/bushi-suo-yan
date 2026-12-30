@@ -75,6 +75,80 @@ class VoiceReviewTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertIn(expected, {t['base'] for t in vr.tokenize(text, tk, ())})
 
+    def test_variants_distinguish_honorifics_without_losing_their_lemma(self):
+        tk = vr.make_tokenizer()
+        text = 'その自分を訪ねて、先帝が、三度まで、草廬に足をお運び下すったのである。'
+        a, b = [featured(s, tk)['features'] for s in (text, text.replace('下すっ', '下さっ'))]
+        for family in ('style', 'lexical'):
+            self.assertEqual(a[family], b[family])
+        self.assertEqual(a['role']['honorific|下さる'], 1)
+        self.assertEqual(a['role'] - b['role'], Counter({'variant|くだすっ': 1}))
+        self.assertFalse(b['role'] - a['role'])
+        x, y = vr.vectorize([a['role'], b['role']])
+        self.assertGreater(vr.distance(x, y), 0)
+        masked = vr.tokenize(text, tk, ('下すっ',))
+        self.assertNotIn('variant|くだすっ', vr.role_features(masked))
+
+    def test_variants_use_grammatical_context(self):
+        tk = vr.make_tokenizer()
+        for text, expected in [
+            ('よう、来てくだすった。', ['くだすっ']),
+            ('お話し下すって結構です。', ['くだすっ']),
+            ('御覧なせえ。', ['なせえ']), ('どいておくんなさいよ。', ['おくんなさい']),
+            ('第一になすって下さいまし。', ['なすっ']),
+            ('わけにゃいかねえかね。', ['にゃ', 'ねえ（否定）']),
+            ('お二人が、顔を合わせりゃあ、足りやしませんや。', ['仮定の縮約', 'やし（否定）']),
+            ('よろしゅうございますか。', ['しゅう']), ('いたしませなんだ。', ['ませなんだ']),
+            ('おっしゃらなんだろうか。', ['なんだろう（否定）']),
+            ('小っちゃいのと、三つ。', ['ちっちゃい']),
+            ('逃がしちゃ、だめだよ。', ['ちゃ']), ('出しちまって。', ['ちまう']),
+            ('ねえ、君。', []), ('あるのにねえ', []), ('そうだねえ。', []),
+            ('ぐにゃぐにゃとしたもの。', []), ('猫がにゃあと鳴いた。', []),
+            ('がしゃん、と、音がした。', []),
+            ('なんだ。', []), ('やしの木。', []), ('御覧なさい。', []), ('獄へ下されました。', []),
+        ]:
+            with self.subTest(text=text):
+                role = featured(text, tk)['features']['role']
+                self.assertEqual([k.split('|')[1] for k in role if k.startswith('variant|')], expected)
+                self.assertTrue(set(expected) <= vr.VARIANT_NAMES)
+        self.assertEqual(featured('あっしが。', tk)['features']['role']['self|あっし'], 1)
+
+    def test_variant_passages_and_addressee_rules(self):
+        units = [make_unit(0, 'narration', '甲', '足をお運び下すったのである。'),
+                 make_unit(1, 'dialogue', '甲', '来て下すった。', addressee='乙'),
+                 make_unit(2, 'dialogue', '甲', '来て下さった。', addressee='乙'),
+                 make_unit(3, 'dialogue', '甲', '来てくだすった。', addressee='丙'),
+                 make_unit(4, 'dialogue', None, 'なせえ。'),
+                 make_unit(5, 'dialogue', '甲', '御覧なせえ。', include=False),
+                 make_unit(6, 'quotation', None, 'なせえ。')]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'voice.md').touch()
+            path = root / 'expect.json'
+            rule = {'source': 'voice.md', 'avoid_variants': ['くだすっ'],
+                    'by_addressee': {'丙': {'avoid_variants': []}}}
+            expect = {'schema': vr.EXPECT_SCHEMA, 'voices': {'甲': rule}}
+            path.write_text(json.dumps(expect), encoding='utf-8')
+            loaded = vr.load_expectations(path, root)
+            rule['avoid_variants'] = ['未登録']
+            path.write_text(json.dumps(expect), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, '未対応の語形'):
+                vr.load_expectations(path, root)
+        report = vr.review([{'source': 'a.md', 'sha256': 'x', 'units': units}], expect=loaded)
+        self.assertEqual(report['pooled_voices'], ['甲'])
+        self.assertEqual([(r['kind'], r['voice'], r['addressee'], r['sentences'], r['examples'][0]['line'])
+                          for r in report['variants']],
+                         [('narration', '甲', None, 1, 1), ('dialogue', '甲', '丙', 1, 4),
+                          ('dialogue', '甲', '乙', 2, 2), ('dialogue', None, None, 1, 5)])
+        self.assertEqual([(r['line'], r['value']) for r in report['expectations']], [(2, 'くだすっ')])
+        self.assertEqual(report['markers'][0]['variant'], [('くだすっ', 1)])
+        md = vr.markdown(report)
+        self.assertIn('くだすっ（地の文1文・会話2文）', md)
+        self.assertIn('地の文・甲', md)
+        self.assertIn('会話・甲→乙', md)
+        self.assertIn('a.md:5 なせえ。', md)
+        json.dumps(report, ensure_ascii=False)
+
     def test_inline_nested_and_multiline_quotes_keep_exact_spans(self):
         text = '# 章\n彼は「『書』を読む。\nよいか」と言った。\n\n  ＊\n『引用。』\n'
         units = vr.split_units(text)
