@@ -10,7 +10,7 @@ from shutil import copyfile
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-REPOSITORY_URL = "https://github.com/oakcask/bushi-suo-yan"
+REPOSITORY_URL = "https://github.com/oakcask/buzhi-suo-yan"
 PREVIEW_URL = "https://oakcask.github.io/bushi-suo-yan/"
 SENTENCE_END = "。！？!?"
 OPEN = '<article lang="ja">'

@@ -189,7 +189,7 @@ class ManuscriptTest(unittest.TestCase):
             self.assertEqual((out / asset).read_bytes(), (self.path.parent / asset).read_bytes())
         toc = (out / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="chapter-01.html"', toc)
-        self.assertIn('<h1><a href="https://github.com/oakcask/bushi-suo-yan">不知所言</a></h1>', toc)
+        self.assertIn('<h1><a href="https://github.com/oakcask/buzhi-suo-yan">不知所言</a></h1>', toc)
         self.assertIn('property="og:type" content="website"', toc)
         self.assertIn('property="og:url" content="https://oakcask.github.io/bushi-suo-yan/"', toc)
         html = (out / "chapter-01.html").read_text(encoding="utf-8")
