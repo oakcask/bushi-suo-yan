@@ -31,6 +31,50 @@ def featured(text, tk, **fields):
 
 
 class VoiceReviewTests(unittest.TestCase):
+    def test_manuscript_tokenizer_recovers_honorifics_and_colloquial_endings(self):
+        tk = vr.make_tokenizer()
+        examples = {
+            '足をお運び下すったのである。': ('運ぶ', '下さる'),
+            'お話し下すって結構です。': ('下さる', 'て'),
+            'どうぞ下さりませ。': ('下さる', 'ます'),
+            '返事をなされたのか。': ('なさる', 'た'),
+            '第一になすって下さいまし。': ('なさる', '下さる'),
+            '御覧なせえ。': ('なさる',),
+            'どいておくんなさいよ。': ('くださる',),
+            '立っておいででした。': ('おいで', 'です'),
+            'おられまする。': ('おる', 'ます'),
+            '消してもようございますね。': ('よい', 'ござる'),
+            'それが、いたしませなんだ。': ('いたす', 'ます', 'ぬ'),
+            'ずらして貰うわけにゃいかねえかね。': ('貰う', 'にゃ', 'いく', 'ない', 'か', 'ね'),
+        }
+        for text, expected in examples.items():
+            with self.subTest(text=text):
+                tokens = vr.tokenize(text, tk, ())
+                self.assertEqual(''.join(t['surface'] for t in tokens), text)
+                self.assertTrue(set(expected) <= {t['base'] for t in tokens})
+        role = vr.role_features(vr.tokenize('足をお運び下すったのである。', tk, ()))
+        self.assertEqual(role['honorific|下さる'], 1)
+        role = vr.role_features(vr.tokenize('お別れは、いたしませなんだ。', tk, ()))
+        self.assertEqual(role['register|polite'], 1)
+        self.assertNotIn('ending|だ', role)
+        role = vr.role_features(vr.tokenize('おいでになりました。', tk, ()))
+        self.assertEqual(role['honorific|おいでになる'], 1)
+
+    def test_manuscript_tokenizer_preserves_other_uses_of_matching_spellings(self):
+        tk = vr.make_tokenizer()
+        for text, expected in (
+            ('においで中身は知れている。', 'におい'),
+            ('ねえ、君。', 'ねえ'),
+            ('返してやる穀が、あるのにねえ', 'ねえ'),
+            ('そうか。なんだ。', 'だ'),
+            ('到着がおくれた。', 'おくれる'),
+            ('獄へ下されました。', '下す'),
+            ('よろしゅうございますか。', 'よろしい'),
+            ('お召し物を。', 'お召し物'),
+        ):
+            with self.subTest(text=text):
+                self.assertIn(expected, {t['base'] for t in vr.tokenize(text, tk, ())})
+
     def test_inline_nested_and_multiline_quotes_keep_exact_spans(self):
         text = '# 章\n彼は「『書』を読む。\nよいか」と言った。\n\n  ＊\n『引用。』\n'
         units = vr.split_units(text)

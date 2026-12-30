@@ -21,6 +21,7 @@ from manuscript import SENTENCE_END as END, canonical_addressee, review_text
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKDIR = ".voice-review"
+USER_DICTIONARY = Path(__file__).resolve().with_name("voice-review-dictionary.csv")
 SCHEMA = "voice-review/v1"
 EXPECT_SCHEMA = "voice-review-expect/v1"
 OPEN = {"「": "」", "『": "』"}
@@ -38,7 +39,7 @@ ADDRESS = {"君", "あなた", "あんた", "おまえ", "お前", "貴殿", "�
            "叔父上", "兄上", "父上", "家兄", "足下", "閣下", "殿"}
 HONORIFIC = {"おっしゃる", "仰る", "仰せ", "申す", "申し上げる", "参る", "まいる", "いたす", "致す",
              "存ずる", "存じる", "下さる", "くださる", "なさる", "承る", "伺う", "賜る", "給う",
-             "たまう", "召す", "おる", "おいでになる", "ござる", "願う"}
+             "たまう", "召す", "おる", "いらっしゃる", "仰せる", "ござる", "願う"}
 INTERJECTION = {"はあ", "ええ", "うむ", "おい", "なに", "いや", "はい", "さあ", "ほう", "おや", "なあ",
                 "ねえ", "ああ", "うん", "さよう", "いいえ", "なるほど", "こら", "まあ", "いえ"}
 POLITE = {"です", "ます", "ござる"}
@@ -393,6 +394,58 @@ def apply_label(data, lines=None, kind="all", voice=UNSET, include=None, scene=N
     return changed
 
 
+def make_tokenizer():
+    try:
+        from janome.tokenizer import Tokenizer
+    except ImportError:
+        raise ValueError("Janomeが必要です。scripts/voice-review-requirements.txtをインストールしてください") from None
+    return Tokenizer(str(USER_DICTIONARY), udic_type="ipadic")
+
+
+# These spellings can also represent unrelated words. Match their local grammar
+# before replacing the dictionary's reading.
+CONTEXTUAL_FORMS = (
+    (re.compile(r"(?<=ませ)なんだ"), "ぬ", "助動詞:*", "特殊・ヌ:過去"),
+    (re.compile(r"(?<=おっしゃら)なん(?=だろ)"), "ぬ", "助動詞:*", "特殊・ヌ:連用形"),
+    (re.compile(r"よう(?=ござ|芽が出)"), "よい", "形容詞:自立", "形容詞・アウオ段:連用ゴザイ接続"),
+    (re.compile(r"(?:て|で|、)(おくれ)(?=[、。よ]|$)"), "くれる", "動詞:非自立", "一段:命令ｅ"),
+    (re.compile(r"(?<=ました)や(?=な[。！？]?$)"), "や", "助詞:終助詞", "*:*"),
+    (re.compile(r"(?<=足り)やし(?=ませ)"), "やし", "助詞:係助詞", "*:*"),
+    (re.compile(r"(?<=おいで)よう(?=[。！？]?$)"), "よ", "助詞:終助詞", "*:*"),
+    (re.compile(r"(?<=お)運び(?=下すっ)"), "運ぶ", "動詞:自立", "五段・バ行:連用形"),
+    (re.compile(r"(?<=お)きき(?=下すっ)"), "きく", "動詞:自立", "五段・カ行イ音便:連用形"),
+    (re.compile(r"(?<=恥を)おかかせ(?=申す)"), "かかせる", "動詞:自立", "一段:連用形"),
+    (re.compile(r"(?:ここに|兵が|二人|つもりで|寝て)(おり)(?=ます)"),
+     "おる", "動詞:自立", "五段・ラ行:連用形"),
+)
+
+
+def apply_contextual_forms(text, tokens, spans):
+    matches = [(match, base, detail, inflection)
+               for pattern, base, detail, inflection in CONTEXTUAL_FORMS
+               for match in pattern.finditer(text)]
+    if not matches:
+        return tokens
+    starts = {start: i for i, (start, _) in enumerate(spans)}
+    ends = {end: i + 1 for i, (_, end) in enumerate(spans)}
+    replacements = {}
+    for match, base, detail, inflection in matches:
+        start, end = match.span(match.re.groups)
+        first, stop = starts.get(start), ends.get(end)
+        if first is None or stop is None or any(t["masked"] for t in tokens[first:stop]):
+            continue
+        replacements[first] = (stop, {
+            "surface": text[start:end], "base": base, "pos": detail.split(":")[0],
+            "detail": detail, "proper": False, "masked": False, "inflection": inflection,
+        })
+    result = []
+    i = 0
+    while i < len(tokens):
+        i, token = replacements.get(i, (i + 1, tokens[i]))
+        result.append(token)
+    return result
+
+
 def tokenize(text, tokenizer, masks):
     # Longest matches first; labels themselves never enter feature extraction.
     masked_ranges = []
@@ -409,6 +462,7 @@ def tokenize(text, tokenizer, masks):
 
         text = re.sub(pattern, replace, text)
     result = []
+    spans = []
     offset = 0
     for t in tokenizer.tokenize(text):
         begin, offset = offset, offset + len(t.surface)
@@ -416,11 +470,12 @@ def tokenize(text, tokenizer, masks):
             continue
         pos = t.part_of_speech.split(",")
         masked = any(begin < end and offset > start for start, end in masked_ranges)
+        spans.append((begin, offset))
         result.append({"surface": t.surface, "base": t.base_form if t.base_form != "*" else t.surface,
                        "pos": pos[0], "detail": ":".join(pos[:2]),
                        "proper": "固有名詞" in pos or "数" in pos or masked, "masked": masked,
                        "inflection": t.infl_type + ":" + t.infl_form})
-    return result
+    return apply_contextual_forms(text, result, spans)
 
 
 def sentence_ending(grammatical):
@@ -454,6 +509,10 @@ def role_features(tokens):
         standalone = i == 0 and (len(tokens) == 1 or tokens[1]["pos"] == "記号")
         if t["pos"] == "感動詞" or (standalone and t["surface"] in INTERJECTION):
             role["interjection|" + t["surface"]] += 1
+    for first, particle, verb in zip(grammatical, grammatical[1:], grammatical[2:]):
+        if not any(t["masked"] for t in (first, particle, verb)) and (
+                first["base"], particle["surface"], verb["base"]) == ("おいで", "に", "なる"):
+            role["honorific|おいでになる"] += 1
     if grammatical:
         role["ending|" + sentence_ending(grammatical)] += 1
         polite = any(t["base"] in POLITE and t["pos"] in {"助動詞", "動詞"} for t in grammatical)
@@ -1172,11 +1231,7 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
            min_voice_tokens=150, match_tokens=150, repeats=30, permutations=20, seed=0,
            focus=None, expect=None, speakers=None, repeat_chars=10, ambiguous_turns=4,
            cluster_limit=1500, min_group=10, candidate_tokens=8, comma_chars=100):
-    try:
-        from janome.tokenizer import Tokenizer
-    except ImportError:
-        raise ValueError("Janomeが必要です。scripts/voice-review-requirements.txtをインストールしてください") from None
-    tokenizer = Tokenizer()
+    tokenizer = make_tokenizer()
     units, shaped, ordered, seen = [], [], {}, set()
     coverage = Counter(total=0, labelled=0, unlabelled=0, excluded=0, empty=0, hinted=0, accepted_guesses=0)
     scenes = Counter()
@@ -1258,7 +1313,9 @@ def review(manifests, window_tokens=80, min_tokens=5, masks=(), clusters=3, max_
         warnings.append("場面が1つしかない本文があります（" + ", ".join(single) +
                         "）。題材・相手の違いが声の差に混ざります。extract --scene-at または label --scene で分けてください。")
     return {"schema": SCHEMA, "analyzer": {"name": "Janome", "version": version("Janome"),
-            "dictionary": "bundled IPADIC", "features": "tfidf-family-l2/v2"},
+            "dictionary": f"bundled IPADIC + {USER_DICTIONARY.name}",
+            "dictionary_sha256": hashlib.sha256(USER_DICTIONARY.read_bytes()).hexdigest(),
+            "features": "tfidf-family-l2/v3"},
             "settings": {"window_tokens": window_tokens, "min_tokens": min_tokens, "masks": list(masks),
                          "clusters": clusters, "min_voice_tokens": min_voice_tokens,
                          "match_tokens": match_tokens, "repeats": repeats, "permutations": permutations,
@@ -1303,7 +1360,7 @@ def markdown(report, limit=40):
 
     settings = report["settings"]
     lines = ["# 声のレビュー（試作）", "", "本文は変更していません。数値は見直す場所を探すための参考です。", "",
-             "## 集計範囲", "", f"- 形態素解析: Janome {report['analyzer']['version']}",
+             "## 集計範囲", "", f"- 形態素解析: Janome {report['analyzer']['version']}（{report['analyzer']['dictionary']}）",
              f"- 発話・文: {report['utterance_samples']}件 / 集約標本: {report['window_samples']}件",
              f"- ラベル集計: {json.dumps(report['coverage'], ensure_ascii=False)}",
              f"- 集約時に不足して除いた末尾: {report['discarded_tail_tokens']}形態素",
