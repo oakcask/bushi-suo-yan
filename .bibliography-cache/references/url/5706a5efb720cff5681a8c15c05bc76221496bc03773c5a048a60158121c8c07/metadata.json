@@ -15,12 +15,12 @@
   "publisher": "",
   "source_published_at": null,
   "source_updated_at": null,
-  "accessed_at": "2026-11-09",
-  "fetched_at": "2026-11-09T14:55:33.539561+00:00",
-  "valid_until": "2027-05-08",
+  "accessed_at": "2027-01-02",
+  "fetched_at": "2027-01-02T09:31:22Z",
+  "valid_until": "2027-07-01",
   "freshness_policy": "scholarly-default",
   "citation_styles": {
-    "markdown": "陳壽撰・裴松之注『三國志』巻35、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷35)（確認：2026-11-01）。",
+    "markdown": "陳壽撰・裴松之注『三國志』巻35、維基文庫。[電子本文](https://zh.wikisource.org/wiki/三國志/卷35)（確認：2027-01-02）。",
     "apa": "",
     "bibtex": ""
   },
@@ -75,5 +75,9 @@
   "armor_terms_verification": {
     "scope": "巻35諸葛亮伝所収の出師表に「今南方已定，兵甲已足」を確認。",
     "limits": "維基文庫の公開電子本文で語形を確認。刊本校勘および日本語読みの検証ではない。"
+  },
+  "afterword_verification": {
+    "scope": "諸葛亮伝本文は袁術の署任、玄が劉表を頼ったことと死亡を記す。裴注引『献帝春秋』では劉表の上奏、朱皓の劉繇への援兵要請、玄の西城退却と住民による殺害を記す。朝廷が朱皓を代任に派遣したことと、朱皓が兵を求めたことを区別する。",
+    "limits": "維基文庫の電子本文と裴注を照合。陳舜臣の小説の本文は対象外。"
   }
 }
