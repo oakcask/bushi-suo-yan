@@ -29,5 +29,12 @@
       "https://zh.wikisource.org/wiki/資治通鑑/卷061"
     ],
     "confidence": "high"
+  },
+  "zhu_hao_comparison": {
+    "accessed_at": "2027-01-02",
+    "fetched_at": "2027-01-02T09:59:53Z",
+    "freshness_policy": "scholarly-default",
+    "valid_until": "2027-07-01",
+    "scope": "興平二年の条に朱皓の玄攻撃・笮融による朱皓殺害・笮融敗死を収める。"
   }
 }

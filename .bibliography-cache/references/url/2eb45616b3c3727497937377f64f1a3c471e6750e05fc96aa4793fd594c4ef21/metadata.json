@@ -27,5 +27,12 @@
       "https://ja.wikipedia.org/wiki/%E6%9C%B1%E7%9A%93"
     ],
     "confidence": "medium"
+  },
+  "zhu_hao_comparison": {
+    "accessed_at": "2027-01-02",
+    "fetched_at": "2027-01-02T09:59:53Z",
+    "freshness_policy": "web-page",
+    "valid_until": "2027-04-02",
+    "scope": "日本語版の版番号98861438を参照。玄討伐の勅命、笮融による扇動、玄の死後に朱皓が就任したとの叙述は諸葛亮伝注引『献帝春秋』の記載と区別する。"
   }
 }
